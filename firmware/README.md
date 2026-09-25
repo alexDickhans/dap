@@ -46,7 +46,7 @@ Configure & Build
 export DAP_REPO=/path/to/dap_repo
 export BR2_EXTERNAL="${DAP_REPO}/firmware/buildroot-external"
 
-make dap_cm3 defconfig
+make dap_cm3_defconfig
 make -j"$(nproc)"
 ```
 
@@ -60,9 +60,9 @@ Dev Image (SSH)
 
 ```bash
 make dap_cm3_defconfig
-support/kconfig/merge_conflict.sh -m .config \
+support/kconfig/mere_config.sh.sh -m .config \
     "${BR2_EXTERNAL}/configs/dap_cm3_dev.config"
-make oldefconfig
+make olddefconfig
 make -j"${nproc}"
 ```
 
