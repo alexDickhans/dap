@@ -60,7 +60,7 @@ Dev Image (SSH)
 
 ```bash
 make dap_cm3_defconfig
-support/kconfig/mere_config.sh.sh -m .config \
+support/kconfig/merge_config.sh.sh -m .config \
     "${BR2_EXTERNAL}/configs/dap_cm3_dev.config"
 make olddefconfig
 make -j"${nproc}"
@@ -86,4 +86,4 @@ CMake projects can use the toolchain file inside the SDK. Keep app cod eoutside 
 link against the SDK sysroot so ABI matches the rootfs.
 
 
-See `buildroot-external/board/dap/cm3/readme.txt` for board-level notes.
+See `buildroot-external/board/dap/cm3/readme.md` for board-level notes.
