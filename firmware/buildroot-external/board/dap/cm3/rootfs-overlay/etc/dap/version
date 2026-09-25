@@ -1,0 +1,2 @@
+dap-rootfs 0.1.0-dev
+# Bump when cutting flashable images. Written into the rootfs overlay.
