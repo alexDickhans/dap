@@ -3,7 +3,7 @@
 Radxa CM3 (RK3566 / Cortex-A55) OS bring up starts and lives here.
 
 
-Host Dependincies
+Dependincies
 -----------------
 
 Debian:
@@ -12,7 +12,7 @@ Debian:
 sudo apt update
 sudo apt install -y \
     build-essential git make gcc g++ gpg \
-    which sed awk binutils diffutils findutils \
+    sed awk binutils diffutils findutils \
     gzip bzip2 perl tar cpio unzip rsync file bc \
     wget curl python3 \
     libncurses-dev
@@ -60,7 +60,7 @@ Dev Image (SSH)
 
 ```bash
 make dap_cm3_defconfig
-support/kconfig/merge_config.sh.sh -m .config \
+support/kconfig/merge_config.sh -m .config \
     "${BR2_EXTERNAL}/configs/dap_cm3_dev.config"
 make olddefconfig
 make -j"${nproc}"
@@ -77,12 +77,12 @@ make sdk
 On your machine / CI:
 
 ```bash
-mkdir -p ~/dap.sdk && tar -C ~/dap-sdk -xzf output/images/*_sdk-buildroot.tar.gz
+mkdir -p ~/dap.sdk && tar -C ~/dap.sdk -xzf output/images/*_sdk-buildroot.tar.gz
 # follow the SDK's relocate / env script, then e.g.:
 #   aarch64-buildroot-linux-gnu-gcc -o hello hello.c
 ```
 
-CMake projects can use the toolchain file inside the SDK. Keep app cod eoutside the Buildroot until you package it;
+CMake projects can use the toolchain file inside the SDK. Keep app code outside the Buildroot until you package it;
 link against the SDK sysroot so ABI matches the rootfs.
 
 
