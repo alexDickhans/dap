@@ -1,4 +1,4 @@
-DAP -- Radxa CM3 Board Directory
+DAP - Radxa CM3 Board Directory
 ================================
 
 Target: Radxa CM3 (RK3566 4x Cortex-A55)
