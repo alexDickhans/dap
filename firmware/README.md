@@ -1,5 +1,4 @@
-# DAP Firmware -- Buildroot External Tree
-========================================
+# DAP Firmware - Buildroot External Tree
 
 Radxa CM3 (RK3566 / Cortex-A55) OS bring up starts and lives here.
 
