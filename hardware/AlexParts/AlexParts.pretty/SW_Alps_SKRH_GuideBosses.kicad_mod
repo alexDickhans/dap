@@ -1,0 +1,326 @@
+(footprint "SW_Alps_SKRH_GuideBosses"
+	(version 20240108)
+	(generator "sj1_pj619_kgen")
+	(layer "F.Cu")
+	(descr "Alps Alpine SKRH series 4-direction switch with center push, SMD, with guide-boss holes (SKRHABE010, SKRHADE010), land pattern from Alps SKRH catalog (Update 2510) Land Dimensions, https://tech.alpsalpine.com/cms.media/product_catalog_mu_02_skrh_en_34aeb8c2e3.pdf")
+	(tags "Alps SKRH navigation switch 4-way 5-way joystick tact center push SMD")
+	(property "Reference" "REF**"
+		(at 0 -6.35 0)
+		(layer "F.SilkS")
+		(uuid "5850321c-444f-4647-8679-ed53f9daba39")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Alps_SKRH_GuideBosses"
+		(at 0 6.35 0)
+		(layer "F.Fab")
+		(uuid "a85e3058-e8e1-4be8-a43d-3b058e2fb070")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2.875 -3.75)
+			(xy 3.675 -3.75)
+			(xy 3.675 3.75)
+			(xy -3.675 3.75)
+			(xy -3.675 -2.95)
+			(xy -2.875 -3.75)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "d2fa0b86-2b8b-4762-8d1d-17b563f705da")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "1ff907f7-c024-48cc-a157-fc757c1639da")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "706fd843-487f-4e7c-a18f-dd494ce48e9a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(fp_text user "A"
+		(at -2.3 -1.425 0)
+		(layer "F.Fab")
+		(uuid "ad03948f-94f0-4ce9-bbaf-30b82cd398b9")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "Ctr"
+		(at -2.3 0 0)
+		(layer "F.Fab")
+		(uuid "0b08d75c-82b6-401d-bfb5-15367fd75f49")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "C"
+		(at -2.3 1.425 0)
+		(layer "F.Fab")
+		(uuid "9f86bbcd-b061-4332-8eca-cdf23a6b9f03")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "B"
+		(at 2.3 -1.425 0)
+		(layer "F.Fab")
+		(uuid "a24781cc-6436-4c21-ba0a-58e2a5a8f3b2")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "Com"
+		(at 2.3 0 0)
+		(layer "F.Fab")
+		(uuid "67426797-93ad-4c82-9569-296c1d281c2f")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "D"
+		(at 2.3 1.425 0)
+		(layer "F.Fab")
+		(uuid "b27443eb-e70d-4a10-8f61-bff310f7cd23")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_line
+		(start -3.785 -3.86)
+		(end -1.26 -3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be8c5fb1-9da5-4686-b1ed-dda85a4e431a")
+	)
+	(fp_line
+		(start 1.26 -3.86)
+		(end 3.785 -3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e3a79d5e-dab4-4b26-8776-0bfc6d5606c4")
+	)
+	(fp_line
+		(start 3.785 -3.86)
+		(end 3.785 -2.185)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45000026-ecd5-4f48-a972-ce4b3c61fec4")
+	)
+	(fp_line
+		(start 3.785 2.185)
+		(end 3.785 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f04018f0-3bb5-4550-88c9-41723edb78ca")
+	)
+	(fp_line
+		(start -3.785 3.86)
+		(end -1.26 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e12e279f-e29a-421d-b07f-79d8d9a80170")
+	)
+	(fp_line
+		(start 1.26 3.86)
+		(end 3.785 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef28eb32-534b-4036-ab41-0d295f074b97")
+	)
+	(fp_line
+		(start -3.785 -3.86)
+		(end -3.785 -2.185)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "171400a9-a740-4a36-8152-8f845e328bd6")
+	)
+	(fp_line
+		(start -3.785 2.185)
+		(end -3.785 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7d27bd64-ee20-4297-824f-8b46593f0d38")
+	)
+	(fp_poly
+		(pts
+			(xy -4.55 -1.425)
+			(xy -5.15 -1.825)
+			(xy -5.15 -1.025)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "75841142-c20b-42e2-9411-e11ff1ba461b")
+	)
+	(fp_poly
+		(pts
+			(xy -4.75 -4.25)
+			(xy -1.5 -4.25)
+			(xy -1.5 -5.45)
+			(xy 1.5 -5.45)
+			(xy 1.5 -4.25)
+			(xy 4.75 -4.25)
+			(xy 4.75 4.25)
+			(xy 1.5 4.25)
+			(xy 1.5 5.45)
+			(xy -1.5 5.45)
+			(xy -1.5 4.25)
+			(xy -4.75 4.25)
+			(xy -4.75 -4.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "cd1b9630-1b27-4b42-b9e4-37e03b186823")
+	)
+	(pad "1" smd rect
+		(at -3.575 -1.425)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "145f52a8-2e21-41e7-a233-b5ccedb4bc05")
+	)
+	(pad "2" smd rect
+		(at -3.575 0)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "977fa27d-a9b7-4880-95d4-5ceadf35fe59")
+	)
+	(pad "3" smd rect
+		(at -3.575 1.425)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b3921435-a4ec-4320-922d-ba6bdc3d2a1e")
+	)
+	(pad "4" smd rect
+		(at 3.575 -1.425)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "557658ff-23b3-4d90-a6ee-2ffef109432a")
+	)
+	(pad "5" smd rect
+		(at 3.575 0)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d4eb8cfa-98ec-45c7-9365-898ffd8bce9f")
+	)
+	(pad "6" smd rect
+		(at 3.575 1.425)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e7edc2fa-963f-42dd-bb2a-64e985741936")
+	)
+	(pad "" smd rect
+		(at 0 -4.05)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "61be1c30-970e-4f59-8e27-387abb613596")
+	)
+	(pad "" smd rect
+		(at 0 4.05)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d3acca2f-f138-4741-82c6-c73a465d782e")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -1.9)
+		(size 0.75 0.75)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e8ff3dab-3bbb-4010-9fb3-b9f4a9a73b33")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 1.9)
+		(size 1.05 1.05)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "13e09213-3bf8-47ee-ab21-fc6f329990dd")
+	)
+	(model "${KIPRJMOD}/AlexParts/AlexParts.3dshapes/SKRHAB.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

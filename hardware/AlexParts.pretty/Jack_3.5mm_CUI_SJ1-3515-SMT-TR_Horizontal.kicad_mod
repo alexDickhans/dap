@@ -1,0 +1,314 @@
+(footprint "Jack_3.5mm_CUI_SJ1-3515-SMT-TR_Horizontal"
+	(version 20240108)
+	(generator "sj1_pj619_kgen")
+	(layer "F.Cu")
+	(descr "TRS 3.5mm stereo audio jack, horizontal, surface mount, tip and ring switches, Same Sky (CUI Devices) SJ1-3515-SMT-TR (also -GR/-BE/-PI colours), land pattern from datasheet SJ1-351X-SMT rev 1.09 recommended PCB layout, https://www.sameskydevices.com/product/resource/sj1-351x-smt.pdf")
+	(tags "TRS audio jack stereo 3.5mm horizontal SMD SMT CUI SameSky SJ1-3515-SMT SJ1-351X-SMT")
+	(property "Reference" "REF**"
+		(at 0 7.3 0)
+		(layer "F.SilkS")
+		(uuid "b1de12f0-34fc-4fe0-8908-9facd5d0a387")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Jack_3.5mm_CUI_SJ1-3515-SMT-TR_Horizontal"
+		(at 0 8.5 0)
+		(layer "F.Fab")
+		(uuid "d19670af-6663-4e9c-b832-fc158eb4f56a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -4.5 -6)
+			(xy -2.5 -6)
+			(xy -2.5 -9)
+			(xy 2.5 -9)
+			(xy 2.5 -6)
+			(xy 5 -6)
+			(xy 5 6)
+			(xy -4.5 6)
+			(xy -4.5 -6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "99bfd7b1-d9ee-4749-a717-82d8f0148036")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c49acebe-3a7c-4c4d-a40e-5104d975cd03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "1 S"
+		(at 5.1 -3.2 0)
+		(layer "F.Fab")
+		(uuid "58886d41-7dbb-4e61-838e-789bc2194a3c")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "11 RN"
+		(at 5.1 0.1 0)
+		(layer "F.Fab")
+		(uuid "0289e8d6-da72-4535-8ec3-d7ee663d9697")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "3 R"
+		(at 5.1 3 0)
+		(layer "F.Fab")
+		(uuid "e7f5ce15-15f6-4adb-a410-b0273357e28d")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "10 TN"
+		(at -4.6 -1.1 0)
+		(layer "F.Fab")
+		(uuid "31209a98-4de4-4ab3-b1d5-68a24d5a178e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "2 T"
+		(at -4.6 3.3 0)
+		(layer "F.Fab")
+		(uuid "af9dcdb0-8219-4b9f-b2fc-0e43619d92d0")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -7.5 -6)
+		(end 7.5 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "cd356866-af4d-485c-b7c1-7e659fc7c0d1")
+	)
+	(fp_text user "Connector edge (board edge)"
+		(at 0 -5.4 0)
+		(layer "Dwgs.User")
+		(uuid "bfe5f996-4735-47ca-b6f8-1cbb88830a42")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -4.61 -5.8)
+		(end -4.61 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45b9e37f-6139-4613-b39a-5aad9a5d62b6")
+	)
+	(fp_line
+		(start -4.61 -0.09)
+		(end -4.61 2.04)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b677f72-ed98-49c9-8dc3-27a8c486952a")
+	)
+	(fp_line
+		(start -4.61 4.56)
+		(end -4.61 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e42e820-6471-4f8f-9291-8406c35fe8fa")
+	)
+	(fp_line
+		(start -4.61 6.11)
+		(end 5.11 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "092e0ab2-a9b4-4e38-960f-a25e18b6e311")
+	)
+	(fp_line
+		(start 5.11 -5.8)
+		(end 5.11 -4.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92269957-ed0b-47f2-b937-cdc7ced2c06b")
+	)
+	(fp_line
+		(start 5.11 -1.94)
+		(end 5.11 -0.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ef4b427-5a45-4cf2-8e9e-df704dc41f69")
+	)
+	(fp_line
+		(start 5.11 1.11)
+		(end 5.11 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47958f0a-acfb-4002-b1fe-9778fba90499")
+	)
+	(fp_line
+		(start 5.11 4.01)
+		(end 5.11 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "22e9d38f-6813-4849-aadb-25100917a59e")
+	)
+	(fp_poly
+		(pts
+			(xy 5.1 -4.5)
+			(xy 4.7 -5.1)
+			(xy 5.5 -5.1)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "52eeaf2c-a7a8-49cc-91a9-6d4a179096e2")
+	)
+	(fp_poly
+		(pts
+			(xy -3 -9.5)
+			(xy 3 -9.5)
+			(xy 3 -6.5)
+			(xy 5.5 -6.5)
+			(xy 5.5 -4.7)
+			(xy 7.1 -4.7)
+			(xy 7.1 4.25)
+			(xy 5.5 4.25)
+			(xy 5.5 6.5)
+			(xy -5 6.5)
+			(xy -5 4.8)
+			(xy -6.6 4.8)
+			(xy -6.6 -2.35)
+			(xy -5 -2.35)
+			(xy -5 -6.5)
+			(xy -3 -6.5)
+			(xy -3 -9.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "f81cf8d1-36c2-405a-9ea0-38054ac51ef6")
+	)
+	(pad "1" smd rect
+		(at 5.1 -3.2)
+		(size 3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "aa9b418c-d69c-4137-8805-40526d0df02a")
+	)
+	(pad "11" smd rect
+		(at 5.1 0.1)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "2ad0c3d9-10d6-4539-a4da-76d349215726")
+	)
+	(pad "3" smd rect
+		(at 5.1 3)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "060f2d9a-529b-4d65-933c-4b169faa125b")
+	)
+	(pad "10" smd rect
+		(at -4.6 -1.1)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e6bc8ebb-3add-4bda-a6c2-3b53ce09e049")
+	)
+	(pad "2" smd rect
+		(at -4.6 3.3)
+		(size 3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "afa905ae-4a19-4beb-bd18-d6db8c896cac")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -3)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9a3a26ae-c9e9-48e8-bf8d-5d93b04cdb3b")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 3)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f38134fe-1c70-4066-ad5f-74585ccc8ef0")
+	)
+	(model "${KIPRJMOD}/AlexParts/AlexParts.3dshapes/Same_Sky_SJ1-3515-SMT-TR.step"
+		(offset
+			(xyz 0 9 2.55)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 180)
+		)
+	)
+)

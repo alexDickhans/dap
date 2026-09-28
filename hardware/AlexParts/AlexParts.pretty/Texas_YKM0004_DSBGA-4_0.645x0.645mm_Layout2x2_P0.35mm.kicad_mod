@@ -1,0 +1,279 @@
+(footprint "Texas_YKM0004_DSBGA-4_0.645x0.645mm_Layout2x2_P0.35mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Texas Instruments DSBGA-4 YKM0004, 0.645x0.645mm body, 2x2 layout, 0.35mm pitch, SMD (preferred): mask opening 0.18, metal extends 0.04 min under mask, paste 0.21mm square R0.05, max height 0.495mm (TI SNVS798Q p.43-45), https://www.ti.com/lit/ds/symlink/lp5907.pdf")
+	(tags "DSBGA BGA 4 0.35 YKM0004 LP5907")
+	(property "Reference" "REF**"
+		(at 0 -1.59 0)
+		(layer "F.SilkS")
+		(uuid "b8a03216-9206-483c-9c40-fc1482b9086f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Texas_YKM0004_DSBGA-4_0.645x0.645mm_Layout2x2_P0.35mm"
+		(at 0 1.59 0)
+		(layer "F.Fab")
+		(uuid "9215181a-5951-46e3-9f2a-e6e99c79d043")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lp5907.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9a8f022-0fc0-4a2a-a474-bd5c7e533936")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6eb291e-7261-40d0-8887-dc08097a79a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.565 0.565)
+		(end -0.565 -0.365)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "66afb401-5a2d-4455-9b7e-3993397570ea")
+	)
+	(fp_line
+		(start -0.365 -0.565)
+		(end 0.565 -0.565)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d8c5bdba-8411-43fb-9818-26bfc7fcda55")
+	)
+	(fp_line
+		(start 0.565 -0.565)
+		(end 0.565 0.565)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0789fa4-96ca-495c-943b-038dcfcf3c20")
+	)
+	(fp_line
+		(start 0.565 0.565)
+		(end -0.565 0.565)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35d3b7f5-2be2-4a10-b28f-1cb5988af0c0")
+	)
+	(fp_poly
+		(pts
+			(xy -0.565 -0.565) (xy -0.815 -0.565) (xy -0.565 -0.815)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "803879c5-9b12-435d-be87-5c94a0e1f773")
+	)
+	(fp_line
+		(start -0.59 -0.59)
+		(end 0.59 -0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "22458d96-8b5e-41b9-b97d-69effc5e0aa3")
+	)
+	(fp_line
+		(start -0.59 0.59)
+		(end -0.59 -0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "06968ea7-8b1b-4f14-93b2-d165e9a2f0b8")
+	)
+	(fp_line
+		(start 0.59 -0.59)
+		(end 0.59 0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4866ef17-9d68-4fd9-ba9a-3d5c94a47d25")
+	)
+	(fp_line
+		(start 0.59 0.59)
+		(end -0.59 0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5881dcf5-c4d9-418a-9049-0a51effac965")
+	)
+	(fp_line
+		(start -0.3225 -0.1625)
+		(end -0.1625 -0.3225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "616d373c-6903-4731-94cd-791524660866")
+	)
+	(fp_line
+		(start -0.3225 0.3225)
+		(end -0.3225 -0.1625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b7e9272-92b3-419b-9f7b-978d3655cad7")
+	)
+	(fp_line
+		(start -0.1625 -0.3225)
+		(end 0.3225 -0.3225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "071124af-6def-49e8-99df-10c8b2cd33eb")
+	)
+	(fp_line
+		(start 0.3225 -0.3225)
+		(end 0.3225 0.3225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "485ee7fe-321f-45d6-b51d-4505ef8e798e")
+	)
+	(fp_line
+		(start 0.3225 0.3225)
+		(end -0.3225 0.3225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e6069112-f5eb-48a7-a372-e394b1f9af2a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d761aa2d-e944-4044-a933-ef23ca1587a9")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0225)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -0.175 -0.175)
+		(size 0.21 0.21)
+		(layers "F.Paste")
+		(roundrect_rratio 0.2381)
+		(uuid "837e35e3-9c9f-4b1c-8fe1-b7712248ad2f")
+	)
+	(pad "" smd roundrect
+		(at -0.175 0.175)
+		(size 0.21 0.21)
+		(layers "F.Paste")
+		(roundrect_rratio 0.2381)
+		(uuid "a6db7fcf-02b9-49b6-a17a-f5256ff1d41c")
+	)
+	(pad "" smd roundrect
+		(at 0.175 -0.175)
+		(size 0.21 0.21)
+		(layers "F.Paste")
+		(roundrect_rratio 0.2381)
+		(uuid "82920c4c-ad96-41db-a967-653a6e74655c")
+	)
+	(pad "" smd roundrect
+		(at 0.175 0.175)
+		(size 0.21 0.21)
+		(layers "F.Paste")
+		(roundrect_rratio 0.2381)
+		(uuid "07c25fda-ef0e-4d5c-aa3a-dfd14cd62ad4")
+	)
+	(pad "A1" smd circle
+		(at -0.175 -0.175)
+		(size 0.26 0.26)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin -0.04)
+		(uuid "32224da4-4382-4186-89c1-37a2e9d40dcb")
+	)
+	(pad "A2" smd circle
+		(at 0.175 -0.175)
+		(size 0.26 0.26)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin -0.04)
+		(uuid "0b14ee98-a3d4-4d25-ba5a-6acd203be924")
+	)
+	(pad "B1" smd circle
+		(at -0.175 0.175)
+		(size 0.26 0.26)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin -0.04)
+		(uuid "b67eb275-a54e-438b-a271-80d1e4d993ca")
+	)
+	(pad "B2" smd circle
+		(at 0.175 0.175)
+		(size 0.26 0.26)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin -0.04)
+		(uuid "bc4d16d4-4e12-41b9-a933-c636aa35ab97")
+	)
+	(model "${KIPRJMOD}/AlexParts/AlexParts.3dshapes/Texas_YKM0004_DSBGA-4_0.645x0.645mm_Layout2x2_P0.35mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

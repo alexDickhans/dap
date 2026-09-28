@@ -1,0 +1,144 @@
+(footprint "Oscillator_SMD_SCTF_SX3M-4Pin_3.2x2.5mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SCTF SX3M (3CM series) 4-pin SMD crystal oscillator, 3.2x2.5x0.95mm, pads 1.2x0.95mm at 2.2x1.75mm (SCTF datasheet rev 05/12/2026 p.4, solder pad layout), https://datasheet.lcsc.com/datasheet/pdf/b2ab9bc57b3cb3682e9a86a5a5fb3e86.pdf?productCode=C2901591")
+	(tags "SMD SMT crystal oscillator 3225 SCTF SX3M")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "05310514-2098-4983-9c3b-f72d540b5aa8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Oscillator_SMD_SCTF_SX3M-4Pin_3.2x2.5mm"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "2a0d5876-5372-4194-b122-0c315e3fde0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b2ab9bc57b3cb3682e9a86a5a5fb3e86.pdf?productCode=C2901591"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b14f76de-15a9-47ad-93f6-21fa76068443")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71108806-c36c-4570-a2db-515f36aedd44")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.96 -1.61)
+		(end -1.96 1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f9efb67-6ac6-4a16-a890-a996a1b7f7cb")
+	)
+	(fp_line
+		(start -1.96 1.61)
+		(end 1.96 1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7684b3c2-3762-4028-a701-e1ed9d25f28e")
+	)
+	(fp_rect
+		(start -1.95 -1.6)
+		(end 1.95 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "46a36790-aa03-49f8-8743-f026afe662fc")
+	)
+	(fp_poly
+		(pts
+			(xy -1.6 -1.25) (xy -1.6 0.625) (xy -0.975 1.25) (xy 1.6 1.25) (xy 1.6 -1.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2590e1b5-2fff-4862-b332-34db130c2d44")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2c45cc86-3e6d-4578-9c61-0b685c506acd")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.1 0.875)
+		(size 1.2 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4cda8b82-85b6-4cce-837b-b50a228bb498")
+	)
+	(pad "2" smd rect
+		(at 1.1 0.875)
+		(size 1.2 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3cafd03a-0e28-4617-a68f-bc35afdf5199")
+	)
+	(pad "3" smd rect
+		(at 1.1 -0.875)
+		(size 1.2 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "20b75dc5-3bf4-42e2-879e-fe76be078608")
+	)
+	(pad "4" smd rect
+		(at -1.1 -0.875)
+		(size 1.2 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f05a4bd8-2559-4c68-84c7-ac3bc36c8fa7")
+	)
+	(model "${KIPRJMOD}/AlexParts/AlexParts.3dshapes/Oscillator_SMD_SCTF_SX3M-4Pin_3.2x2.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

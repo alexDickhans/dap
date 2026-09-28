@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "AlexParts")(type "KiCad")(uri "${KIPRJMOD}/AlexParts/AlexParts.pretty")(options "")(descr "Alex's verified parts (merged master library)"))
+)
