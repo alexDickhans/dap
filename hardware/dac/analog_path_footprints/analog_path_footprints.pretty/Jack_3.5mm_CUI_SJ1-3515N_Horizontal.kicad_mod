@@ -1,0 +1,252 @@
+(footprint "Jack_3.5mm_CUI_SJ1-3515N_Horizontal"
+	(version 20240108)
+	(generator "sj1_pj619_kgen")
+	(layer "F.Cu")
+	(descr "TRS 3.5mm stereo audio jack, horizontal, through-hole, non-threaded Ø6.0 nose (no nut), tip and ring switches, Same Sky (CUI Devices) SJ1-3515N, land pattern from datasheet SJ1-351XN rev 1.07 (09/12/2024) recommended PCB layout, https://www.sameskydevices.com/product/resource/sj1-351xn.pdf")
+	(tags "TRS audio jack stereo 3.5mm horizontal non-threaded CUI SameSky SJ1-3515N SJ1-351XN")
+	(property "Reference" "REF**"
+		(at 5.15 -7.25 0)
+		(layer "F.SilkS")
+		(uuid "315a3431-da91-4bd5-8daa-7a54474506e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Jack_3.5mm_CUI_SJ1-3515N_Horizontal"
+		(at 5.15 6.85 0)
+		(layer "F.Fab")
+		(uuid "7ff1e48a-4abf-4261-9621-b155de569d45")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -1.8 -5.95)
+			(xy 12.1 -5.95)
+			(xy 12.1 5.55)
+			(xy -1.8 5.55)
+			(xy -1.8 3)
+			(xy -5.4 3)
+			(xy -5.4 -3)
+			(xy -1.8 -3)
+			(xy -1.8 -5.95)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "ea4dbc15-1060-4660-ab71-5e1b0b25825b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.15 0 0)
+		(layer "F.Fab")
+		(uuid "10a60729-ce10-4ba7-acb9-ba9b394aeb70")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "1 S"
+		(at 0 1.9 0)
+		(layer "F.Fab")
+		(uuid "1d5429e7-6166-49a2-a1f7-63a7c3abc569")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "2 T"
+		(at 3.5 3.2 0)
+		(layer "F.Fab")
+		(uuid "05c1e1ca-212b-43f5-aea1-a0dc21255139")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "5 RN"
+		(at 6.6 -1.2 0)
+		(layer "F.Fab")
+		(uuid "f1940038-f05a-454d-be7d-a04d04458cc4")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "3 R"
+		(at 8.3 -3.7 0)
+		(layer "F.Fab")
+		(uuid "11dcb18d-ed65-4513-8581-4a479a1a7fbf")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "4 TN"
+		(at 11.1 2.3 0)
+		(layer "F.Fab")
+		(uuid "833ea1f5-f789-48a0-908b-76e6ca17c4a4")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -1.8 -6.95)
+		(end -1.8 6.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "bb5a8bda-5875-4e9e-b3d4-8108e8d31206")
+	)
+	(fp_text user "Body front face (board/panel edge)"
+		(at -2.7 0 90)
+		(layer "Dwgs.User")
+		(uuid "a2445a4e-5d0b-4cab-8e86-5a8221532073")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -1.6 -6.06)
+		(end 12.21 -6.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45d9a695-70c5-472f-b6f4-ab9b16d4e27a")
+	)
+	(fp_line
+		(start 12.21 -6.06)
+		(end 12.21 5.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee16c497-ca67-42c9-a634-c153e81e66f8")
+	)
+	(fp_line
+		(start -1.6 5.66)
+		(end 10.09 5.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "37c89dbd-339e-4d85-82a2-385814023909")
+	)
+	(fp_poly
+		(pts
+			(xy 0 -6.31)
+			(xy -0.4 -6.91)
+			(xy 0.4 -6.91)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "a7b2bb06-443c-43f3-a975-cea4bb33d9f1")
+	)
+	(fp_poly
+		(pts
+			(xy -5.9 -3.5)
+			(xy -2.3 -3.5)
+			(xy -2.3 -6.45)
+			(xy 12.6 -6.45)
+			(xy 12.6 6.05)
+			(xy -2.3 6.05)
+			(xy -2.3 3.5)
+			(xy -5.9 3.5)
+			(xy -5.9 -3.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "3909c259-d898-4dda-8419-1cd25694772f")
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 1.5 2.5)
+		(drill oval 1 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a15f58cb-ad8e-4204-b8a3-abda2731a55a")
+	)
+	(pad "2" thru_hole oval
+		(at 3.5 4.5)
+		(size 2.5 1.5)
+		(drill oval 2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "097b25c0-5b97-4c7b-9743-f618c5e9d25c")
+	)
+	(pad "5" thru_hole oval
+		(at 6.6 -2.5)
+		(size 2.5 1.5)
+		(drill oval 2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1138171d-0cc9-4921-ba0d-0e3cf109e764")
+	)
+	(pad "3" thru_hole oval
+		(at 8.3 -5)
+		(size 2.5 1.5)
+		(drill oval 2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "01e41ef0-2033-499b-8928-f72c537ac433")
+	)
+	(pad "4" thru_hole oval
+		(at 11.1 4.2)
+		(size 1.5 2.5)
+		(drill oval 1 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6ba63fd1-4f9b-42a7-9657-16f41514c1ad")
+	)
+	(model "${KIPRJMOD}/analog_path_footprints/analog_path_footprints.3dshapes/Same_Sky_SJ1-3515N.step"
+		(offset
+			(xyz 5.15 0.2 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)
