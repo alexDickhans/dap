@@ -662,6 +662,17 @@
 		)
 		(uuid "53d8e397-c663-4320-b624-fce9f648365f")
 	)
+	(hierarchical_label "i2s{bclk ws sd}"
+		(shape input)
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4a8bcdfc-315b-44e3-9b70-bb3ed66a5361")
+	)
 	(hierarchical_label "{l+ l-}"
 		(shape output)
 		(at 200.66 74.93 0)

@@ -640,11 +640,27 @@
     ],
     [
       "4fed7b00-df2f-4da0-84ba-4c9771576a66",
-      "mute + dc protect + jacks"
+      "mute + jacks"
     ],
     [
       "5a4d1696-cd92-4818-b4d1-d64a68945325",
-      "hp amp"
+      "left hp amp"
+    ],
+    [
+      "10681817-5497-4000-9bdf-17955dc5ac7f",
+      "right dc protect"
+    ],
+    [
+      "f80eb131-b8ae-4d1f-8100-76e6856f9f92",
+      "left dc protect"
+    ],
+    [
+      "6ed228a1-8306-4239-8672-1cf9030c8956",
+      "right hp amp"
+    ],
+    [
+      "328d5df6-cc69-4be1-942d-108440cce2be",
+      "connector interface"
     ]
   ],
   "text_variables": {}
