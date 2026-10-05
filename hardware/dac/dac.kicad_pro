@@ -661,6 +661,10 @@
     [
       "328d5df6-cc69-4be1-942d-108440cce2be",
       "connector interface"
+    ],
+    [
+      "c1253e7a-c4e3-4631-8d1f-ce5b8eab5247",
+      "clock"
     ]
   ],
   "text_variables": {}

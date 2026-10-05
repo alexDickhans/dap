@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ea95360d-92cc-4d21-a52e-c3ba46265ca4")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "mclk_dac"
+		(shape output)
+		(at 152.4 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "379794ef-1a38-436a-821e-48ca538258ba")
+	)
+)

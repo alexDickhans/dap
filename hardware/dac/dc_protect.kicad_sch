@@ -5,4 +5,26 @@
 	(uuid "0d3f9ebe-1a36-4566-b64b-c7506ceeace0")
 	(paper "A4")
 	(lib_symbols)
+	(hierarchical_label "in"
+		(shape input)
+		(at 99.06 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2de14139-58f1-4055-8e84-04272ec67139")
+	)
+	(hierarchical_label "hp_en"
+		(shape output)
+		(at 99.06 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "471ae8b4-d3dd-4ddb-89da-7cea4f400279")
+	)
 )

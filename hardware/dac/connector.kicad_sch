@@ -772,6 +772,12 @@
 		(color 0 0 0 0)
 		(uuid "6cd05436-d4e6-43a1-85c4-80c03021da72")
 	)
+	(junction
+		(at 118.11 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd79a0fa-86b9-46eb-934d-def933d108cd")
+	)
 	(wire
 		(pts
 			(xy 92.71 134.62) (xy 92.71 135.89)
@@ -781,6 +787,16 @@
 			(type default)
 		)
 		(uuid "055e1d56-799f-42eb-b3ec-44e17a2d97b0")
+	)
+	(wire
+		(pts
+			(xy 118.11 115.57) (xy 118.11 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05f6db53-bc70-479a-ab43-357a664300f9")
 	)
 	(wire
 		(pts
@@ -834,6 +850,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 115.57) (xy 118.11 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87849296-959d-4a31-9679-249a3d9d970d")
+	)
+	(wire
+		(pts
 			(xy 91.44 115.57) (xy 99.06 115.57)
 		)
 		(stroke
@@ -841,6 +867,16 @@
 			(type default)
 		)
 		(uuid "886c2fc4-b043-4e31-9ab7-9e1ba1a74180")
+	)
+	(wire
+		(pts
+			(xy 125.73 100.33) (xy 125.73 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e706435-ccd8-4509-bc30-0e4a1a555943")
 	)
 	(wire
 		(pts
@@ -854,6 +890,26 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 115.57) (xy 125.73 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b289aace-4071-4149-bfd9-bc3abf9ba11b")
+	)
+	(wire
+		(pts
+			(xy 111.76 115.57) (xy 111.76 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b96a35a0-79f0-4ec6-97a0-732d72090156")
+	)
+	(wire
+		(pts
 			(xy 87.63 134.62) (xy 87.63 135.89)
 		)
 		(stroke
@@ -861,6 +917,16 @@
 			(type default)
 		)
 		(uuid "d4137739-8438-4b81-91b4-136abcef585d")
+	)
+	(wire
+		(pts
+			(xy 125.73 115.57) (xy 125.73 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e23ecb07-f82f-489f-a5fd-caf8b7ee38b0")
 	)
 	(wire
 		(pts
@@ -884,6 +950,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 100.33) (xy 111.76 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f807e909-1cc9-49b7-b3fe-69461d5f7878")
+	)
+	(wire
+		(pts
 			(xy 91.44 115.57) (xy 91.44 118.11)
 		)
 		(stroke
@@ -892,9 +968,20 @@
 		)
 		(uuid "f84a26f4-0003-40d7-88e9-d3d14437ab6e")
 	)
+	(hierarchical_label "plug_det"
+		(shape output)
+		(at 139.7 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3590a746-c7c3-4585-8a71-b4643562b85e")
+	)
 	(hierarchical_label "i2c{sda scl}"
 		(shape output)
-		(at 139.7 93.98 0)
+		(at 139.7 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -913,6 +1000,17 @@
 			(justify left)
 		)
 		(uuid "a4c21594-a9a8-47ab-9069-5ddd2ed81b06")
+	)
+	(hierarchical_label "audio_en"
+		(shape output)
+		(at 139.7 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd82b115-3bd6-44a4-b53b-5a16fe56df36")
 	)
 	(symbol
 		(lib_id "Simulation_SPICE:VDC")
@@ -1020,7 +1118,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23d78c35-d887-4066-bb2e-7a8cc7071f79")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR022"
 			(at 85.09 104.14 0)
 			(effects
 				(font
@@ -1070,7 +1168,7 @@
 		(instances
 			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
-					(reference "#PWR04")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -1086,7 +1184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d44d111-8ea5-4a5d-acfe-8e6d018c8059")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR025"
 			(at 92.71 142.24 0)
 			(effects
 				(font
@@ -1136,7 +1234,169 @@
 		(instances
 			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
-					(reference "#PWR010")
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VDC")
+		(at 111.76 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4235b4fb-0a9c-4379-8316-dfd6a024ee49")
+		(property "Reference" "V3"
+			(at 119.38 107.8202 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.5"
+			(at 116.84 107.8202 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Voltage source, DC"
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e52d674e-2d3b-4465-a581-30a7ae0495eb")
+		)
+		(pin "1"
+			(uuid "3d85b35c-e65d-4145-93a4-b2f803cdcd1d")
+		)
+		(instances
+			(project "dac"
+				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
+					(reference "V3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-12VA")
+		(at 125.73 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "598b587e-05ac-434d-a5aa-7aff607c8ca8")
+		(property "Reference" "#PWR029"
+			(at 125.73 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-4V5A"
+			(at 125.73 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-12VA\""
+			(at 125.73 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d671489b-e549-4869-ac52-10bb323f58ba")
+		)
+		(instances
+			(project "dac"
+				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -1152,7 +1412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7dbf9fdb-39d7-44e3-b636-3f30694c6155")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR026"
 			(at 99.06 104.14 0)
 			(effects
 				(font
@@ -1202,7 +1462,7 @@
 		(instances
 			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
-					(reference "#PWR05")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -1218,7 +1478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7dd84314-32c2-4dbc-b227-b25bf3d64651")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR023"
 			(at 87.63 142.24 0)
 			(effects
 				(font
@@ -1268,7 +1528,7 @@
 		(instances
 			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
-					(reference "#PWR06")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -1371,6 +1631,168 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:VDC")
+		(at 125.73 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d781d32-6952-401d-aa4f-cb9fe9a4217e")
+		(property "Reference" "V4"
+			(at 133.35 108.0798 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.5"
+			(at 130.81 108.0798 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+			(at 125.73 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Voltage source, DC"
+			(at 125.73 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 125.73 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 125.73 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 125.73 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "14ccb88d-c7da-4658-bde1-d65087c680bc")
+		)
+		(pin "1"
+			(uuid "f100cdad-d13b-44e4-b649-abec9789919c")
+		)
+		(instances
+			(project "dac"
+				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
+					(reference "V4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12VA")
+		(at 111.76 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9f29a2c-142b-46ec-8e6f-6d6ccaaa87d7")
+		(property "Reference" "#PWR027"
+			(at 111.76 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+4V5A"
+			(at 111.76 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12VA\""
+			(at 111.76 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a67e549c-6482-40bf-943f-250bb47754b1")
+		)
+		(instances
+			(project "dac"
+				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDA")
 		(at 91.44 118.11 0)
 		(unit 1)
@@ -1380,7 +1802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0ea76af-ae9f-4ec5-bfa7-68b7fda471a0")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR024"
 			(at 91.44 124.46 0)
 			(effects
 				(font
@@ -1430,7 +1852,7 @@
 		(instances
 			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
-					(reference "#PWR07")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -1446,7 +1868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4f261cc-23a1-4b3c-a0e7-6d65ebefe332")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR021"
 			(at 82.55 142.24 0)
 			(effects
 				(font
@@ -1496,7 +1918,73 @@
 		(instances
 			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
-					(reference "#PWR08")
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 118.11 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1177d67-4fee-40e6-9112-d768e7562073")
+		(property "Reference" "#PWR028"
+			(at 118.11 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 118.11 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 118.11 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c52e45a3-f5aa-4c99-a499-9a1633fc8f0c")
+		)
+		(instances
+			(project "dac"
+				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
