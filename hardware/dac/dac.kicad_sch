@@ -721,6 +721,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 64.77) (xy 62.23 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04b7e808-b54b-4232-995b-b9f79e107709")
+	)
+	(wire
+		(pts
 			(xy 90.17 147.32) (xy 87.63 147.32)
 		)
 		(stroke
@@ -838,6 +848,16 @@
 			(type default)
 		)
 		(uuid "4267280a-7fd1-4cea-a685-b3e722b60e8e")
+	)
+	(wire
+		(pts
+			(xy 59.69 77.47) (xy 59.69 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45353895-909e-40ae-97bf-433c2960f663")
 	)
 	(bus
 		(pts
@@ -978,6 +998,16 @@
 			(type default)
 		)
 		(uuid "890d1b00-ed0f-45ba-be8c-c3cbbbb13313")
+	)
+	(wire
+		(pts
+			(xy 36.83 77.47) (xy 59.69 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89d9c490-7359-4989-9f06-61e0d270939a")
 	)
 	(wire
 		(pts
@@ -1796,7 +1826,7 @@
 	)
 	(sheet
 		(at 16.51 48.26)
-		(size 20.32 27.94)
+		(size 20.32 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1820,7 +1850,7 @@
 			)
 		)
 		(property "Sheetfile" "connector.kicad_sch"
-			(at 16.51 76.7846 0)
+			(at 16.51 79.3246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1911,6 +1941,16 @@
 		(pin "sel_iem" output
 			(at 36.83 72.39 0)
 			(uuid "46b03e52-f336-4fb5-a5b3-090f87284040")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "clk_en" output
+			(at 36.83 77.47 0)
+			(uuid "3e04cb5d-45c8-4f89-aa8a-ef13a3be49af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2453,6 +2493,16 @@
 		(pin "~{dac_en}" input
 			(at 62.23 57.15 180)
 			(uuid "902e623a-1177-43d6-9fd6-0558c149e2a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "clk_en" input
+			(at 62.23 64.77 180)
+			(uuid "07a1605f-c674-4520-bbdc-c7b06f2a4408")
 			(effects
 				(font
 					(size 1.27 1.27)

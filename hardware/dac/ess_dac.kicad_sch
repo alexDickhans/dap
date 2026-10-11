@@ -3154,6 +3154,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 101.6) (xy 81.28 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acad1174-09c4-4bdb-ba93-059d2bac20a6")
+	)
+	(wire
+		(pts
 			(xy 140.97 54.61) (xy 139.7 54.61)
 		)
 		(stroke
@@ -3685,6 +3695,17 @@
 			(justify right)
 		)
 		(uuid "e6668820-1c50-4a8a-9bbf-3ec299f0487c")
+	)
+	(hierarchical_label "clk_en"
+		(shape input)
+		(at 74.93 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f2c75f92-3afa-4afa-9ba9-0f38fc1c8b0c")
 	)
 	(hierarchical_label "~{dac_en}"
 		(shape input)
@@ -6773,6 +6794,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "en" input
+			(at 81.28 101.6 180)
+			(uuid "e585293d-a550-433d-8b02-dd2930803ef3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
