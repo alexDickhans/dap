@@ -2184,16 +2184,6 @@
 		)
 		(uuid "0837206f-3671-473c-a132-cfac038eab3e")
 	)
-	(wire
-		(pts
-			(xy 27.94 66.04) (xy 31.75 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15efa996-6213-4e64-96e4-80b22126877f")
-	)
 	(bus
 		(pts
 			(xy 45.72 109.22) (xy 44.45 109.22)
@@ -2246,16 +2236,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 68.58) (xy 31.75 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45cbd4ef-a8ea-442b-a873-745e9b5c5604")
-	)
-	(wire
-		(pts
 			(xy 27.94 88.9) (xy 31.75 88.9)
 		)
 		(stroke
@@ -2273,6 +2253,16 @@
 			(type default)
 		)
 		(uuid "4799fdeb-317c-4a0e-b259-352b8d7521f0")
+	)
+	(wire
+		(pts
+			(xy 31.75 66.04) (xy 27.94 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56a65081-88ca-4d57-9d98-98ab76b09653")
 	)
 	(wire
 		(pts
@@ -2363,6 +2353,16 @@
 			(type default)
 		)
 		(uuid "7935677f-1564-4bc4-aaa8-999d5197d1c1")
+	)
+	(wire
+		(pts
+			(xy 31.75 68.58) (xy 27.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "875affd2-40b0-4705-a430-e8ae03ce8ab0")
 	)
 	(wire
 		(pts
@@ -3240,7 +3240,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal"
 			(at 22.86 101.6 0)
 			(effects
 				(font
@@ -4120,7 +4120,7 @@
 			(uuid "276a65c9-8576-4f12-9818-24f8f07bf456")
 		)
 		(instances
-			(project ""
+			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
 					(reference "#PWR074")
 					(unit 1)
@@ -4712,7 +4712,7 @@
 			(uuid "a5133185-2cf8-414d-9741-98ebf3cba63b")
 		)
 		(instances
-			(project ""
+			(project "dac"
 				(path "/993aab23-cfe6-4488-aff3-9ef374162d0f/328d5df6-cc69-4be1-942d-108440cce2be"
 					(reference "#PWR075")
 					(unit 1)

@@ -408,6 +408,47 @@
     "subpart_first_id": 65,
     "subpart_id_separator": 0
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "f3a8877d-6656-4e9e-b626-9cb36798c6e8",
+      "Root"
+    ],
+    [
+      "58f80872-3475-4944-831a-c4e908a8aa71",
+      "usb c"
+    ],
+    [
+      "27c8bcb2-e46d-4803-a310-c913eb3fc0f3",
+      "power"
+    ],
+    [
+      "a8330057-9059-46a8-a008-8a6f44134d68",
+      "screen"
+    ],
+    [
+      "79a765a1-cbe3-42f4-a49a-d6b5e5217595",
+      "battery"
+    ],
+    [
+      "d6f59d95-5fed-465a-b542-8c5e09d7ee8f",
+      "digital power"
+    ],
+    [
+      "8210eb8c-3f49-4240-8042-7bb48d91afd9",
+      "sd card"
+    ],
+    [
+      "7c6392ec-2c5b-46d3-a551-cab6ffd08c90",
+      "sob"
+    ],
+    [
+      "ead7c42b-4c7b-43d7-9b85-62372365c011",
+      "low-voltage analog"
+    ],
+    [
+      "2b2efe7e-f5e1-44c2-b32a-5d63db8cc4b4",
+      "high voltage analog"
+    ]
+  ],
   "text_variables": {}
 }

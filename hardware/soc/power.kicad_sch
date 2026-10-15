@@ -1,0 +1,176 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7f4b8277-2f31-4c14-936f-5c2820e660fe")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 186.69 19.05)
+		(size 34.29 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2b2efe7e-f5e1-44c2-b32a-5d63db8cc4b4")
+		(property "Sheetname" "high voltage analog"
+			(at 186.69 18.3384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hv_analog.kicad_sch"
+			(at 186.69 45.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 52.07 19.05)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "79a765a1-cbe3-42f4-a49a-d6b5e5217595")
+		(property "Sheetname" "battery"
+			(at 52.07 18.3384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery.kicad_sch"
+			(at 52.07 45.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 99.06 19.05)
+		(size 43.18 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d6f59d95-5fed-465a-b542-8c5e09d7ee8f")
+		(property "Sheetname" "digital power"
+			(at 99.06 18.3384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5v_boost.kicad_sch"
+			(at 99.06 45.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 146.05 19.05)
+		(size 36.83 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ead7c42b-4c7b-43d7-9b85-62372365c011")
+		(property "Sheetname" "low-voltage analog"
+			(at 146.05 18.3384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog_power.kicad_sch"
+			(at 146.05 45.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "10")
+				)
+			)
+		)
+	)
+)

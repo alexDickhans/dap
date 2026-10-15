@@ -2,9 +2,219 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid f3a8877d-6656-4e9e-b626-9cb36798c6e8)
+	(uuid "f3a8877d-6656-4e9e-b626-9cb36798c6e8")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 69.85 66.04)
+		(size 22.86 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "27c8bcb2-e46d-4803-a310-c913eb3fc0f3")
+		(property "Sheetname" "power"
+			(at 69.85 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 69.85 90.7546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 66.04)
+		(size 21.59 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "58f80872-3475-4944-831a-c4e908a8aa71")
+		(property "Sheetname" "usb c"
+			(at 43.18 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_c.kicad_sch"
+			(at 43.18 90.7546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 66.04)
+		(size 24.13 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7c6392ec-2c5b-46d3-a551-cab6ffd08c90")
+		(property "Sheetname" "sob"
+			(at 151.13 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uc.kicad_sch"
+			(at 151.13 90.7546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 66.04)
+		(size 24.13 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8210eb8c-3f49-4240-8042-7bb48d91afd9")
+		(property "Sheetname" "sd card"
+			(at 123.19 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sdcard.kicad_sch"
+			(at 123.19 90.7546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 66.04)
+		(size 22.86 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a8330057-9059-46a8-a008-8a6f44134d68")
+		(property "Sheetname" "screen"
+			(at 96.52 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "screen.kicad_sch"
+			(at 96.52 90.7546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

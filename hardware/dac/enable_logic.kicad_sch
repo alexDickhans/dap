@@ -1302,7 +1302,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 102.87) (xy 203.2 102.87)
+			(xy 190.5 102.87) (xy 201.93 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1512,7 +1512,7 @@
 	)
 	(hierarchical_label "~{mute}"
 		(shape output)
-		(at 203.2 102.87 0)
+		(at 201.93 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
