@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "f9f5f020-87e9-4934-8bf7-aabc73430c93")
 	(paper "A4")
+	(title_block
+		(comment 1 "Designed by Alex Dickhans and William Ender")
+	)
 	(lib_symbols
 		(symbol "Converter_DCDC:TPS61022"
 			(exclude_from_sim no)

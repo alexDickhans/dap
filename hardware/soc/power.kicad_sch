@@ -4,9 +4,13 @@
 	(generator_version "9.0")
 	(uuid "7f4b8277-2f31-4c14-936f-5c2820e660fe")
 	(paper "A4")
+	(title_block
+		(title "power tree")
+		(comment 1 "Designed by Alex Dickhans and William Ender")
+	)
 	(lib_symbols)
 	(sheet
-		(at 186.69 19.05)
+		(at 187.96 80.01)
 		(size 34.29 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +26,7 @@
 		)
 		(uuid "2b2efe7e-f5e1-44c2-b32a-5d63db8cc4b4")
 		(property "Sheetname" "high voltage analog"
-			(at 186.69 18.3384 0)
+			(at 187.96 79.2984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31,7 +35,7 @@
 			)
 		)
 		(property "Sheetfile" "hv_analog.kicad_sch"
-			(at 186.69 45.0346 0)
+			(at 187.96 105.9946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -48,7 +52,7 @@
 		)
 	)
 	(sheet
-		(at 52.07 19.05)
+		(at 53.34 80.01)
 		(size 40.64 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -64,7 +68,7 @@
 		)
 		(uuid "79a765a1-cbe3-42f4-a49a-d6b5e5217595")
 		(property "Sheetname" "battery"
-			(at 52.07 18.3384 0)
+			(at 53.34 79.2984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73,7 +77,7 @@
 			)
 		)
 		(property "Sheetfile" "battery.kicad_sch"
-			(at 52.07 45.0346 0)
+			(at 53.34 105.9946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -82,7 +86,7 @@
 			)
 		)
 		(pin "i2c{sda scl}" bidirectional
-			(at 52.07 24.13 180)
+			(at 53.34 85.09 180)
 			(uuid "5fa4ea80-ae34-4dbc-837d-82f17488893a")
 			(effects
 				(font
@@ -92,7 +96,7 @@
 			)
 		)
 		(pin "usb{d+ d-}" bidirectional
-			(at 52.07 26.67 180)
+			(at 53.34 87.63 180)
 			(uuid "e6d69c40-f1de-4fcf-85ae-c1a826bcc9a5")
 			(effects
 				(font
@@ -102,7 +106,7 @@
 			)
 		)
 		(pin "~{chg_int}" input
-			(at 52.07 29.21 180)
+			(at 53.34 90.17 180)
 			(uuid "2b6047e6-77c5-4c37-83db-ae973239a419")
 			(effects
 				(font
@@ -112,7 +116,7 @@
 			)
 		)
 		(pin "fuel_gauge_alert" output
-			(at 52.07 31.75 180)
+			(at 53.34 92.71 180)
 			(uuid "91d9d21d-641e-415d-aecd-217749d49797")
 			(effects
 				(font
@@ -130,7 +134,7 @@
 		)
 	)
 	(sheet
-		(at 99.06 19.05)
+		(at 100.33 80.01)
 		(size 43.18 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -146,7 +150,7 @@
 		)
 		(uuid "d6f59d95-5fed-465a-b542-8c5e09d7ee8f")
 		(property "Sheetname" "digital power"
-			(at 99.06 18.3384 0)
+			(at 100.33 79.2984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -155,7 +159,7 @@
 			)
 		)
 		(property "Sheetfile" "5v_boost.kicad_sch"
-			(at 99.06 45.0346 0)
+			(at 100.33 105.9946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -172,7 +176,7 @@
 		)
 	)
 	(sheet
-		(at 146.05 19.05)
+		(at 147.32 80.01)
 		(size 36.83 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -188,7 +192,7 @@
 		)
 		(uuid "ead7c42b-4c7b-43d7-9b85-62372365c011")
 		(property "Sheetname" "low-voltage analog"
-			(at 146.05 18.3384 0)
+			(at 147.32 79.2984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -197,7 +201,7 @@
 			)
 		)
 		(property "Sheetfile" "analog_power.kicad_sch"
-			(at 146.05 45.0346 0)
+			(at 147.32 105.9946 0)
 			(effects
 				(font
 					(size 1.27 1.27)

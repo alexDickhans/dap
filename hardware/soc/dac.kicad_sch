@@ -4,5 +4,8 @@
 	(generator_version "9.0")
 	(uuid "8b70d99c-e803-4ebd-a912-f1545997cf1a")
 	(paper "A4")
+	(title_block
+		(comment 1 "Designed by Alex Dickhans and William Ender")
+	)
 	(lib_symbols)
 )

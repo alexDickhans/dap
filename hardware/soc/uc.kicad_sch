@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "80ce9eba-5e77-49d3-8401-826fccfa1f78")
 	(paper "A4")
+	(title_block
+		(comment 1 "Designed by Alex Dickhans and William Ender")
+	)
 	(lib_symbols
 		(symbol "power:+3V3"
 			(power)

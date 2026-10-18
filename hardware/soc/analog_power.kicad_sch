@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "fb62b5e1-0c37-43b6-832e-b6fe5344bdb6")
 	(paper "A4")
+	(title_block
+		(comment 1 "Designed by Alex Dickhans and William Ender")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
