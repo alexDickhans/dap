@@ -448,6 +448,18 @@
     [
       "2b2efe7e-f5e1-44c2-b32a-5d63db8cc4b4",
       "high voltage analog"
+    ],
+    [
+      "b203b282-e6e3-46cf-ac8c-181e29755430",
+      "backlight driver"
+    ],
+    [
+      "8239bc6b-9e91-45a4-b323-8296a5284055",
+      "DAC Interface"
+    ],
+    [
+      "9299dc04-f5ff-4877-b08b-ecd484240cb0",
+      "IO Interface"
     ]
   ],
   "text_variables": {}

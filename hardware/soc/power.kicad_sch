@@ -81,6 +81,46 @@
 				(justify left top)
 			)
 		)
+		(pin "i2c{sda scl}" bidirectional
+			(at 52.07 24.13 180)
+			(uuid "5fa4ea80-ae34-4dbc-837d-82f17488893a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "usb{d+ d-}" bidirectional
+			(at 52.07 26.67 180)
+			(uuid "e6d69c40-f1de-4fcf-85ae-c1a826bcc9a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{chg_int}" input
+			(at 52.07 29.21 180)
+			(uuid "2b6047e6-77c5-4c37-83db-ae973239a419")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "fuel_gauge_alert" output
+			(at 52.07 31.75 180)
+			(uuid "91d9d21d-641e-415d-aecd-217749d49797")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
