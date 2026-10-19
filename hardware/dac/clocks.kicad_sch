@@ -994,6 +994,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "crystal oscillator for dac communication + output"
+		(exclude_from_sim no)
+		(at 150.876 75.946 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0786dc11-8cc1-4d39-96d9-3bdef7601757")
+	)
+	(text "ferrite bead + dedicated ldo to reduce noise \nbackpropagation to other power sections"
+		(exclude_from_sim no)
+		(at 51.054 73.914 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2ecb3853-52b9-4d2d-a75b-91731d039c39")
+	)
 	(junction
 		(at 87.63 102.87)
 		(diameter 0)

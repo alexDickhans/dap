@@ -1082,6 +1082,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "supply voltage rails to op-amps"
+		(exclude_from_sim no)
+		(at 248.158 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "18c5b539-797e-4945-8a49-b27be86bea34")
+	)
 	(junction
 		(at 190.5 71.12)
 		(diameter 0)
@@ -1356,7 +1366,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 19.05) (xy 144.78 20.32)
+			(xy 247.65 31.75) (xy 247.65 33.02)
 		)
 		(stroke
 			(width 0)
@@ -1506,7 +1516,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 35.56) (xy 144.78 36.83)
+			(xy 247.65 48.26) (xy 247.65 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2061,7 +2071,7 @@
 	)
 	(symbol
 		(lib_id "analog_path_footprints:OPA1612xD")
-		(at 147.32 27.94 0)
+		(at 250.19 40.64 0)
 		(unit 3)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2070,7 +2080,7 @@
 		(fields_autoplaced yes)
 		(uuid "1882b250-8570-4e28-8fe8-ef27335e334e")
 		(property "Reference" "U2"
-			(at 146.05 26.6699 0)
+			(at 248.92 39.3699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2079,7 +2089,7 @@
 			)
 		)
 		(property "Value" "OPA1612xD"
-			(at 146.05 29.2099 0)
+			(at 248.92 41.9099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2088,7 +2098,7 @@
 			)
 		)
 		(property "Footprint" "analog_path_footprints:TI_D0008A_SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2097,7 +2107,7 @@
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/analog_path_footprints/datasheets/OPA1611_OPA1612_SBOS450C.pdf"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2106,7 +2116,7 @@
 			)
 		)
 		(property "Description" "Dual SoundPlus high-performance bipolar-input audio op amp, 1.1 nV/rtHz, 40 MHz GBW, SOIC-8 D (OPA1612AID, OPA1612AIDR)"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2115,7 +2125,7 @@
 			)
 		)
 		(property "Sim.Library" "${KIPRJMOD}/analog_path_footprints/spice/OPA1612_dual.lib"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2124,7 +2134,7 @@
 			)
 		)
 		(property "Sim.Name" "OPA1612_DUAL"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2133,7 +2143,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2142,7 +2152,7 @@
 			)
 		)
 		(property "Sim.Pins" "3=INA+ 2=INA- 1=OUTA 5=INB+ 6=INB- 7=OUTB 8=VCC 4=VEE"
-			(at 147.32 27.94 0)
+			(at 250.19 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2590,7 +2600,7 @@
 	)
 	(symbol
 		(lib_id "power:-12VA")
-		(at 144.78 36.83 180)
+		(at 247.65 49.53 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2599,7 +2609,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e4bbfcf-86b7-444c-93b7-7997931a3334")
 		(property "Reference" "#PWR03"
-			(at 144.78 33.02 0)
+			(at 247.65 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2608,7 +2618,7 @@
 			)
 		)
 		(property "Value" "-4V5A"
-			(at 144.78 41.91 0)
+			(at 247.65 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2616,7 +2626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 36.83 0)
+			(at 247.65 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2625,7 +2635,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 36.83 0)
+			(at 247.65 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2634,7 +2644,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-12VA\""
-			(at 144.78 36.83 0)
+			(at 247.65 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2879,7 +2889,7 @@
 	)
 	(symbol
 		(lib_id "power:+12VA")
-		(at 144.78 19.05 0)
+		(at 247.65 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2888,7 +2898,7 @@
 		(fields_autoplaced yes)
 		(uuid "9faf69d7-76ff-4abf-addb-e4fa25ea4cbf")
 		(property "Reference" "#PWR02"
-			(at 144.78 22.86 0)
+			(at 247.65 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2897,7 +2907,7 @@
 			)
 		)
 		(property "Value" "+4V5A"
-			(at 144.78 13.97 0)
+			(at 247.65 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2905,7 +2915,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 19.05 0)
+			(at 247.65 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2914,7 +2924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 19.05 0)
+			(at 247.65 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2923,7 +2933,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12VA\""
-			(at 144.78 19.05 0)
+			(at 247.65 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
