@@ -8379,10 +8379,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2f957f57-5b25-4fa0-b58e-d4ca6d23ddb2")
 		(property "Reference" "R17"
-			(at 134.62 90.17 90)
+			(at 131.064 94.488 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -8390,7 +8389,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 134.62 92.71 90)
+			(at 134.62 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8447,10 +8446,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3b04eec3-531c-4234-90e5-53308369bbc0")
 		(property "Reference" "R18"
-			(at 134.62 92.71 90)
+			(at 131.064 97.028 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -8458,7 +8456,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 134.62 95.25 90)
+			(at 134.62 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8515,10 +8513,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4f3adf0f-5cf2-42e9-abf0-8061edcf6e53")
 		(property "Reference" "R15"
-			(at 134.62 100.33 90)
+			(at 131.064 104.648 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -8526,7 +8523,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 134.62 102.87 90)
+			(at 134.62 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8742,10 +8739,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "779b4834-d58a-464f-84e2-ccba43472291")
 		(property "Reference" "R14"
-			(at 134.62 97.79 90)
+			(at 131.064 102.108 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -8753,7 +8749,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 134.62 100.33 90)
+			(at 134.62 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8878,10 +8874,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a05d2d9c-2121-49c0-9311-04f453b1e7ef")
 		(property "Reference" "R13"
-			(at 134.62 95.25 90)
+			(at 131.064 99.568 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -8889,7 +8884,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 134.62 97.79 90)
+			(at 134.62 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9013,10 +9008,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d8f1f30a-fce3-4606-92ac-505adb57fa61")
 		(property "Reference" "R16"
-			(at 134.62 102.87 90)
+			(at 131.064 106.934 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -9024,7 +9018,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 134.62 105.41 90)
+			(at 134.62 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
