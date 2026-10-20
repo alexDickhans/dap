@@ -6090,7 +6090,7 @@
 	)
 	(hierarchical_label "i2s{bclk ws sd}"
 		(shape output)
-		(at 43.18 82.55 180)
+		(at 43.18 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -6143,7 +6143,7 @@
 		)
 		(uuid "773bede4-1cd4-47f6-8d90-6ea5e307d1f3")
 	)
-	(hierarchical_label "dac_en"
+	(hierarchical_label "~{dac_en}"
 		(shape output)
 		(at 81.28 137.16 0)
 		(effects

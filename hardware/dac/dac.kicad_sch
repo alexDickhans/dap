@@ -1918,7 +1918,7 @@
 				(justify right)
 			)
 		)
-		(pin "dac_en" output
+		(pin "~{dac_en}" output
 			(at 36.83 57.15 0)
 			(uuid "6b4746d0-358c-40ac-aa61-2d43d528a997")
 			(effects

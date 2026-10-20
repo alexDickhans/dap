@@ -2086,7 +2086,7 @@
 		)
 		(uuid "f45224a4-3fde-4f22-94de-1314288657b5")
 	)
-	(hierarchical_label "dac_en"
+	(hierarchical_label "~{dac_en}"
 		(shape input)
 		(at 137.16 95.25 0)
 		(effects

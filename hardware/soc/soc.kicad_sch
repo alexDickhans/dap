@@ -504,16 +504,6 @@
 				(justify left top)
 			)
 		)
-		(pin "input{i2c}" input
-			(at 170.18 90.17 0)
-			(uuid "96227a5e-42e6-420c-bb45-d9d73053fb3d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "{dsi}" input
 			(at 133.35 106.68 270)
 			(uuid "2985d1d4-af0b-4a74-aa9c-1739962e2694")
@@ -522,16 +512,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "audio{i2c}" input
-			(at 170.18 60.96 0)
-			(uuid "32a32e78-9a41-4580-a09e-f5608d8f2398")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "blacklight_pwm" output
@@ -544,7 +524,7 @@
 				(justify left)
 			)
 		)
-		(pin "dac_en" output
+		(pin "~{dac_en}" output
 			(at 170.18 73.66 0)
 			(uuid "a829f585-ab9f-4f8b-bc6c-a34696cceb9d")
 			(effects
@@ -684,6 +664,26 @@
 				(justify left)
 			)
 		)
+		(pin "audio{i2c}" input
+			(at 170.18 60.96 0)
+			(uuid "7a0825a7-8496-4ce2-9ed4-454702e4d643")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "input{i2c}" input
+			(at 170.18 90.17 0)
+			(uuid "1dc2306d-17fd-4331-a23f-7c5b5d2a789c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8"
@@ -726,16 +726,6 @@
 				(justify left top)
 			)
 		)
-		(pin "i2c{sda scl}" bidirectional
-			(at 172.72 60.96 180)
-			(uuid "ef4cf4d1-faf8-4c41-a1af-0186817a00d2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "sel_iem" input
 			(at 172.72 66.04 180)
 			(uuid "d194d93b-0bdd-4aad-8eff-e156d3d29322")
@@ -746,7 +736,7 @@
 				(justify left)
 			)
 		)
-		(pin "dac_en" input
+		(pin "~{dac_en}" input
 			(at 172.72 73.66 180)
 			(uuid "7fae82cb-73d2-4ec9-8ae8-ff3882f1c36b")
 			(effects
@@ -769,16 +759,6 @@
 		(pin "hp_en" input
 			(at 172.72 63.5 180)
 			(uuid "acbbea6a-2562-40de-9f93-ad13c2c324b6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "i2s{bclk ws sd}" output
-			(at 172.72 58.42 180)
-			(uuid "70f4dbcc-79ec-4776-8761-8c394ad49d29")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -819,6 +799,26 @@
 		(pin "~{mute}" input
 			(at 172.72 76.2 180)
 			(uuid "72d26bef-552c-4bac-bd9b-7578e2587d27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "i2c{sda scl}" bidirectional
+			(at 172.72 60.96 180)
+			(uuid "23694219-9eaa-4cf6-8775-6c0923cc36a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "i2s{bclk ws sd}" output
+			(at 172.72 58.42 180)
+			(uuid "8ca5ce02-9733-4bdb-9d69-e8620234065d")
 			(effects
 				(font
 					(size 1.27 1.27)

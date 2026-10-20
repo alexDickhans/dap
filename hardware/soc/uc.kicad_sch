@@ -6638,7 +6638,7 @@
 	)
 	(text "Don't connect to internal PMIC I2C"
 		(exclude_from_sim no)
-		(at 297.942 220.98 0)
+		(at 435.102 204.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6660,7 +6660,7 @@
 	)
 	(text "pcie unused"
 		(exclude_from_sim no)
-		(at 303.784 109.728 0)
+		(at 110.744 159.258 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6669,37 +6669,37 @@
 		(uuid "d654b86f-57d8-4805-a896-6b50f75aea42")
 	)
 	(junction
-		(at 397.51 240.03)
+		(at 534.67 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a852033-b230-4eec-8d7e-4e8645b4b77e")
 	)
 	(junction
-		(at 309.88 242.57)
+		(at 447.04 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d0294ec-f2bb-4d84-aca7-1a898f216f6c")
 	)
 	(junction
-		(at 313.69 240.03)
+		(at 450.85 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "676e73b8-df3d-43b3-98d9-dec73cbd9d96")
 	)
 	(junction
-		(at 309.88 229.87)
+		(at 447.04 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73e5cfa8-1574-4f33-9483-4a54f07cbff7")
 	)
 	(junction
-		(at 393.7 242.57)
+		(at 530.86 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79328a36-0ab7-41d7-a978-465f344cdc51")
 	)
 	(junction
-		(at 393.7 228.6)
+		(at 530.86 212.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80087b97-6163-48b6-b9e3-e4278318d609")
@@ -6717,11 +6717,11 @@
 		(uuid "071f0272-9ce7-457c-a25f-39d709e8d123")
 	)
 	(no_connect
-		(at 326.39 245.11)
+		(at 463.55 228.6)
 		(uuid "07a5dba1-14fd-40b1-9ea3-e05311b6b226")
 	)
 	(no_connect
-		(at 377.19 245.11)
+		(at 514.35 228.6)
 		(uuid "08c5c342-62f5-4efe-8796-38f22a069e3d")
 	)
 	(no_connect
@@ -6741,6 +6741,10 @@
 		(uuid "126f730b-bbe4-4a7e-85d4-7f2ea1ec254e")
 	)
 	(no_connect
+		(at 163.83 135.89)
+		(uuid "18692562-50f1-45a8-995f-d89ca60f913c")
+	)
+	(no_connect
 		(at 279.4 142.24)
 		(uuid "1f701e31-a5c8-4509-aee5-b578c240e19d")
 	)
@@ -6757,12 +6761,24 @@
 		(uuid "2546a9dc-c1d8-4228-920a-6d2cd101d7db")
 	)
 	(no_connect
-		(at 326.39 237.49)
+		(at 463.55 220.98)
 		(uuid "3736e529-1c1c-48da-9805-3c0916314eaa")
 	)
 	(no_connect
-		(at 350.52 133.35)
+		(at 92.71 138.43)
+		(uuid "382f8342-19c2-4b2c-ac37-0f27355ffefc")
+	)
+	(no_connect
+		(at 92.71 135.89)
+		(uuid "396072a8-958d-4fd1-a151-93732637a2f0")
+	)
+	(no_connect
+		(at 157.48 182.88)
 		(uuid "3b54760f-07c4-4b8b-9237-9cae4deecd0f")
+	)
+	(no_connect
+		(at 163.83 143.51)
+		(uuid "3b852829-95a8-444b-bafb-5f8eee13a623")
 	)
 	(no_connect
 		(at 267.97 96.52)
@@ -6777,6 +6793,10 @@
 		(uuid "40db0f48-f084-44ac-8490-0fe929974799")
 	)
 	(no_connect
+		(at 163.83 125.73)
+		(uuid "439ec446-0a2b-412d-bee4-7c169ec48d36")
+	)
+	(no_connect
 		(at 279.4 144.78)
 		(uuid "47e2a6de-8799-4f68-911e-04dd68a14c50")
 	)
@@ -6785,12 +6805,16 @@
 		(uuid "4a6171a7-0918-4c7d-8411-4fa987fbc542")
 	)
 	(no_connect
-		(at 377.19 252.73)
+		(at 514.35 236.22)
 		(uuid "4d3a8519-8fd9-4642-abe8-96fdbd3680da")
 	)
 	(no_connect
 		(at 186.69 71.12)
 		(uuid "4f0be725-bcec-422e-94a3-a32af4b02ada")
+	)
+	(no_connect
+		(at 92.71 125.73)
+		(uuid "4f2813c2-21fa-4004-b33b-9421dbfa8f0c")
 	)
 	(no_connect
 		(at 267.97 71.12)
@@ -6829,8 +6853,12 @@
 		(uuid "5b88db12-8355-49af-920d-34b02ad0a9f0")
 	)
 	(no_connect
-		(at 326.39 250.19)
+		(at 463.55 233.68)
 		(uuid "64a55302-0d8c-42ef-afbf-e53bf0616460")
+	)
+	(no_connect
+		(at 163.83 128.27)
+		(uuid "66d79639-113d-4968-b0e6-2ef9054a2c91")
 	)
 	(no_connect
 		(at 186.69 78.74)
@@ -6845,7 +6873,7 @@
 		(uuid "6c51193f-53d1-4742-a6e8-a43565c5be48")
 	)
 	(no_connect
-		(at 350.52 130.81)
+		(at 157.48 180.34)
 		(uuid "6fa8c570-d39e-48c8-9391-be53633f2ec0")
 	)
 	(no_connect
@@ -6853,15 +6881,15 @@
 		(uuid "74df83b6-33a5-4fac-9fb2-072b430f505b")
 	)
 	(no_connect
-		(at 326.39 234.95)
+		(at 463.55 218.44)
 		(uuid "7647c5fa-b184-4fbb-bc30-56fbeff6092b")
 	)
 	(no_connect
-		(at 294.64 123.19)
+		(at 101.6 172.72)
 		(uuid "789fc294-43fd-4bc3-95ec-6a693a0de493")
 	)
 	(no_connect
-		(at 294.64 120.65)
+		(at 101.6 170.18)
 		(uuid "7c1923f5-a3c8-45e9-a6cb-4ef87d9832fe")
 	)
 	(no_connect
@@ -6871,6 +6899,10 @@
 	(no_connect
 		(at 186.69 66.04)
 		(uuid "87562bcd-ece6-4523-9c92-50c3bef52bdf")
+	)
+	(no_connect
+		(at 92.71 133.35)
+		(uuid "8afd3182-eef9-46a7-be83-bfcf637549d2")
 	)
 	(no_connect
 		(at 279.4 149.86)
@@ -6885,7 +6917,7 @@
 		(uuid "96a7d769-06f0-48d5-aabf-5936e822658f")
 	)
 	(no_connect
-		(at 350.52 120.65)
+		(at 157.48 170.18)
 		(uuid "97800fab-d3c1-436d-8144-359ff4112bb9")
 	)
 	(no_connect
@@ -6905,6 +6937,10 @@
 		(uuid "a58b8384-a4d3-44f5-87cf-2cf4de08cf92")
 	)
 	(no_connect
+		(at 163.83 123.19)
+		(uuid "aae7bf9a-ab3d-4438-bd92-e3878529ae90")
+	)
+	(no_connect
 		(at 279.4 119.38)
 		(uuid "aefd3ecf-6c8e-492a-a825-88e672676f06")
 	)
@@ -6913,27 +6949,43 @@
 		(uuid "b0ed310a-c05a-48f0-b491-d7de9beb2220")
 	)
 	(no_connect
-		(at 350.52 128.27)
+		(at 163.83 133.35)
+		(uuid "b21c5a83-8d15-46bd-bc1b-98fa83b6f495")
+	)
+	(no_connect
+		(at 92.71 123.19)
+		(uuid "b54e7c41-1b69-45de-ba53-8003e9483e30")
+	)
+	(no_connect
+		(at 157.48 177.8)
 		(uuid "b9cc7b5a-ea1d-4d33-a6e0-f2298ce9c2fd")
 	)
 	(no_connect
-		(at 326.39 252.73)
+		(at 163.83 140.97)
+		(uuid "bafa08fd-78b9-4443-b403-790f1c1a7cb6")
+	)
+	(no_connect
+		(at 463.55 236.22)
 		(uuid "c6566df9-9223-4b7a-8ce2-48f62277299f")
 	)
 	(no_connect
-		(at 326.39 247.65)
+		(at 463.55 231.14)
 		(uuid "ca02a8c6-ba4b-467a-a271-23405346ae22")
+	)
+	(no_connect
+		(at 92.71 128.27)
+		(uuid "d00ab1a5-b866-4332-b0a7-f9d4401d8aa5")
 	)
 	(no_connect
 		(at 279.4 121.92)
 		(uuid "d0bafa7a-b651-4f4b-b06c-141a3c41fc36")
 	)
 	(no_connect
-		(at 377.19 234.95)
+		(at 514.35 218.44)
 		(uuid "d189b0f7-7b4f-477a-8cb1-62c1c9e58d80")
 	)
 	(no_connect
-		(at 350.52 125.73)
+		(at 157.48 175.26)
 		(uuid "d30160b7-a2f7-4b1c-8159-08a3c1b2c255")
 	)
 	(no_connect
@@ -6949,7 +7001,7 @@
 		(uuid "d7537538-7b99-4f5c-b341-6a410273d43b")
 	)
 	(no_connect
-		(at 377.19 237.49)
+		(at 514.35 220.98)
 		(uuid "dd5901ef-ff5d-4633-b8d3-e304b641a86b")
 	)
 	(no_connect
@@ -6965,7 +7017,7 @@
 		(uuid "df584728-3682-4ac5-a7b4-a30c9f5a2e76")
 	)
 	(no_connect
-		(at 377.19 255.27)
+		(at 514.35 238.76)
 		(uuid "e4972af2-c3ba-4937-b40b-a8787f0bd1a3")
 	)
 	(no_connect
@@ -6973,7 +7025,11 @@
 		(uuid "e808e9f4-94b7-4267-9937-fab5ac26e805")
 	)
 	(no_connect
-		(at 350.52 123.19)
+		(at 514.35 231.14)
+		(uuid "ed0ce26e-29e3-4adb-9b7e-b4ded4de88df")
+	)
+	(no_connect
+		(at 157.48 172.72)
 		(uuid "f38547b7-4c51-4dfe-8fad-e785c88fc743")
 	)
 	(no_connect
@@ -7015,7 +7071,7 @@
 		(uuid "0a590ade-622f-408e-b221-ec2fb517b31f")
 	)
 	(bus_entry
-		(at 405.13 237.49)
+		(at 542.29 220.98)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -7024,7 +7080,7 @@
 		(uuid "21533ab6-1ea9-4256-9074-39952f910c5e")
 	)
 	(bus_entry
-		(at 405.13 240.03)
+		(at 542.29 223.52)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -7042,7 +7098,7 @@
 		(uuid "733d4179-00ed-43e9-b1e8-33438a9e79ed")
 	)
 	(bus_entry
-		(at 304.8 237.49)
+		(at 441.96 220.98)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -7051,7 +7107,7 @@
 		(uuid "998d0ed5-1e85-4310-87f4-ec9798e392ae")
 	)
 	(bus_entry
-		(at 304.8 240.03)
+		(at 441.96 223.52)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -7098,7 +7154,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 242.57) (xy 326.39 242.57)
+			(xy 447.04 226.06) (xy 463.55 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7128,7 +7184,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 242.57) (xy 309.88 242.57)
+			(xy 444.5 226.06) (xy 447.04 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7138,7 +7194,7 @@
 	)
 	(bus
 		(pts
-			(xy 405.13 236.22) (xy 405.13 237.49)
+			(xy 542.29 218.44) (xy 542.29 220.98)
 		)
 		(stroke
 			(width 0)
@@ -7148,7 +7204,7 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 228.6) (xy 397.51 228.6)
+			(xy 530.86 212.09) (xy 534.67 212.09)
 		)
 		(stroke
 			(width 0)
@@ -7158,7 +7214,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 228.6) (xy 397.51 229.87)
+			(xy 534.67 212.09) (xy 534.67 213.36)
 		)
 		(stroke
 			(width 0)
@@ -7168,7 +7224,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 237.49) (xy 397.51 240.03)
+			(xy 534.67 220.98) (xy 534.67 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7178,7 +7234,7 @@
 	)
 	(bus
 		(pts
-			(xy 304.8 237.49) (xy 304.8 240.03)
+			(xy 441.96 220.98) (xy 441.96 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7188,7 +7244,7 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 242.57) (xy 402.59 242.57)
+			(xy 530.86 226.06) (xy 539.75 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7206,9 +7262,19 @@
 		)
 		(uuid "39d72b55-db72-4acf-bea5-970f9dc2a23f")
 	)
+	(bus
+		(pts
+			(xy 542.29 220.98) (xy 542.29 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b929d7a-1a35-4b63-a8f4-3f8df14ce5f1")
+	)
 	(wire
 		(pts
-			(xy 313.69 240.03) (xy 326.39 240.03)
+			(xy 450.85 223.52) (xy 463.55 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7238,7 +7304,7 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 229.87) (xy 313.69 231.14)
+			(xy 450.85 213.36) (xy 450.85 214.63)
 		)
 		(stroke
 			(width 0)
@@ -7248,7 +7314,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 238.76) (xy 309.88 242.57)
+			(xy 447.04 222.25) (xy 447.04 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7258,7 +7324,7 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 240.03) (xy 397.51 240.03)
+			(xy 514.35 223.52) (xy 534.67 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7296,19 +7362,9 @@
 		)
 		(uuid "66495f79-fefc-4a52-9af8-47d28246dbf7")
 	)
-	(bus
-		(pts
-			(xy 405.13 237.49) (xy 405.13 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75ac4dea-223e-423e-a525-8826c49bc8c6")
-	)
 	(wire
 		(pts
-			(xy 393.7 228.6) (xy 393.7 229.87)
+			(xy 530.86 212.09) (xy 530.86 213.36)
 		)
 		(stroke
 			(width 0)
@@ -7318,7 +7374,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 229.87) (xy 309.88 231.14)
+			(xy 447.04 213.36) (xy 447.04 214.63)
 		)
 		(stroke
 			(width 0)
@@ -7368,7 +7424,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 228.6) (xy 309.88 229.87)
+			(xy 447.04 212.09) (xy 447.04 213.36)
 		)
 		(stroke
 			(width 0)
@@ -7376,15 +7432,15 @@
 		)
 		(uuid "b87cd0b2-fa41-4d32-8785-fe83a80855dc")
 	)
-	(wire
+	(bus
 		(pts
-			(xy 377.19 247.65) (xy 384.81 247.65)
+			(xy 542.29 218.44) (xy 552.45 218.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb93a6e7-a130-40e4-b764-8a2ea170ae4b")
+		(uuid "cfeddb4d-6617-4cf0-a307-57d5a152b8e5")
 	)
 	(wire
 		(pts
@@ -7408,7 +7464,7 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 237.49) (xy 393.7 242.57)
+			(xy 530.86 220.98) (xy 530.86 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7418,7 +7474,7 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 227.33) (xy 393.7 228.6)
+			(xy 530.86 210.82) (xy 530.86 212.09)
 		)
 		(stroke
 			(width 0)
@@ -7438,7 +7494,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 240.03) (xy 402.59 240.03)
+			(xy 534.67 223.52) (xy 539.75 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7448,7 +7504,7 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 238.76) (xy 313.69 240.03)
+			(xy 450.85 222.25) (xy 450.85 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7458,7 +7514,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 229.87) (xy 313.69 229.87)
+			(xy 447.04 213.36) (xy 450.85 213.36)
 		)
 		(stroke
 			(width 0)
@@ -7468,7 +7524,7 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 242.57) (xy 393.7 242.57)
+			(xy 514.35 226.06) (xy 530.86 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7478,7 +7534,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 240.03) (xy 313.69 240.03)
+			(xy 444.5 223.52) (xy 450.85 223.52)
 		)
 		(stroke
 			(width 0)
@@ -7487,7 +7543,7 @@
 		(uuid "f619f33a-5bf7-4cb0-a823-c2e4079fef98")
 	)
 	(label "input.scl"
-		(at 377.19 240.03 0)
+		(at 514.35 223.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7517,7 +7573,7 @@
 		(uuid "737af1eb-0ecd-4cb0-93ad-647f9cb19577")
 	)
 	(label "input.sda"
-		(at 377.19 242.57 0)
+		(at 514.35 226.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7547,7 +7603,7 @@
 		(uuid "b1f1f545-8494-4a6c-b0e7-19ca979bd960")
 	)
 	(label "audio.sda"
-		(at 326.39 242.57 180)
+		(at 463.55 226.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7577,7 +7633,7 @@
 		(uuid "f2cf7b18-e530-44f6-84cb-debb8e1866e8")
 	)
 	(label "audio.scl"
-		(at 326.39 240.03 180)
+		(at 463.55 223.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7588,7 +7644,7 @@
 	)
 	(hierarchical_label "i2s{bclk ws sd}"
 		(shape output)
-		(at 15.24 156.21 180)
+		(at 34.29 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7599,7 +7655,7 @@
 	)
 	(hierarchical_label "clk_en"
 		(shape output)
-		(at 314.96 173.99 180)
+		(at 452.12 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7610,7 +7666,7 @@
 	)
 	(hierarchical_label "sel_iem"
 		(shape output)
-		(at 314.96 179.07 180)
+		(at 452.12 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7632,7 +7688,7 @@
 	)
 	(hierarchical_label "plug_det"
 		(shape output)
-		(at 314.96 189.23 180)
+		(at 452.12 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7643,7 +7699,7 @@
 	)
 	(hierarchical_label "~{mute}"
 		(shape output)
-		(at 314.96 191.77 180)
+		(at 452.12 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7652,9 +7708,9 @@
 		)
 		(uuid "7e6872d4-f2b6-4e52-ab89-a0a881392fe4")
 	)
-	(hierarchical_label "dac_en"
+	(hierarchical_label "~{dac_en}"
 		(shape output)
-		(at 314.96 181.61 180)
+		(at 452.12 165.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7665,7 +7721,7 @@
 	)
 	(hierarchical_label "sel_mid"
 		(shape output)
-		(at 314.96 176.53 180)
+		(at 452.12 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7676,7 +7732,7 @@
 	)
 	(hierarchical_label "power{i2c}"
 		(shape input)
-		(at 303.53 247.65 180)
+		(at 440.69 231.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7687,7 +7743,7 @@
 	)
 	(hierarchical_label "hp_en"
 		(shape output)
-		(at 314.96 184.15 180)
+		(at 452.12 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7698,7 +7754,7 @@
 	)
 	(hierarchical_label "audio{i2c}"
 		(shape input)
-		(at 304.8 237.49 180)
+		(at 441.96 220.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7709,7 +7765,7 @@
 	)
 	(hierarchical_label "input_irq"
 		(shape output)
-		(at 314.96 194.31 180)
+		(at 452.12 177.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7720,7 +7776,7 @@
 	)
 	(hierarchical_label "input_updi"
 		(shape output)
-		(at 314.96 168.91 180)
+		(at 452.12 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7731,7 +7787,7 @@
 	)
 	(hierarchical_label "lcd_rst"
 		(shape output)
-		(at 314.96 199.39 180)
+		(at 452.12 182.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7742,7 +7798,7 @@
 	)
 	(hierarchical_label "blacklight_pwm"
 		(shape output)
-		(at 314.96 171.45 180)
+		(at 452.12 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7753,7 +7809,7 @@
 	)
 	(hierarchical_label "input{i2c}"
 		(shape input)
-		(at 405.13 236.22 0)
+		(at 552.45 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7764,7 +7820,7 @@
 	)
 	(hierarchical_label "hp_rail_en"
 		(shape output)
-		(at 314.96 196.85 180)
+		(at 452.12 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7775,7 +7831,7 @@
 	)
 	(hierarchical_label "fault_clr"
 		(shape output)
-		(at 314.96 186.69 180)
+		(at 452.12 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8817,7 +8873,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 393.7 233.68 0)
+		(at 530.86 217.17 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8826,7 +8882,7 @@
 		(dnp no)
 		(uuid "2b1ff873-573f-47bf-907c-8f3ee6765e07")
 		(property "Reference" "R37"
-			(at 391.16 232.4099 0)
+			(at 528.32 215.8999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8835,7 +8891,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 391.16 234.9499 0)
+			(at 528.32 218.4399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8844,7 +8900,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 391.922 233.68 90)
+			(at 529.082 217.17 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8853,7 +8909,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 393.7 233.68 0)
+			(at 530.86 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8862,7 +8918,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 393.7 233.68 0)
+			(at 530.86 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8887,7 +8943,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 393.7 227.33 0)
+		(at 530.86 210.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8896,7 +8952,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e4caa8a-49a4-49b1-bf17-ed2a31f1d581")
 		(property "Reference" "#PWR0106"
-			(at 393.7 231.14 0)
+			(at 530.86 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8905,7 +8961,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 393.7 222.25 0)
+			(at 530.86 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8913,7 +8969,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 393.7 227.33 0)
+			(at 530.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8922,7 +8978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 393.7 227.33 0)
+			(at 530.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8931,7 +8987,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 393.7 227.33 0)
+			(at 530.86 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9917,7 +9973,7 @@
 	)
 	(symbol
 		(lib_id "soc_footprints:Radxa_CM3")
-		(at 95.25 161.29 0)
+		(at 128.27 120.65 0)
 		(unit 2)
 		(exclude_from_sim yes)
 		(in_bom yes)
@@ -9925,7 +9981,7 @@
 		(dnp no)
 		(uuid "5cfa8736-8c99-426e-9d33-3d96955c4d07")
 		(property "Reference" "U1"
-			(at 95.25 154.94 0)
+			(at 128.27 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9933,7 +9989,7 @@
 			)
 		)
 		(property "Value" "Radxa_CM3"
-			(at 95.25 157.48 0)
+			(at 128.27 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9941,7 +9997,7 @@
 			)
 		)
 		(property "Footprint" "soc_footprints:Radxa_CM3_Carrier"
-			(at 132.08 156.21 0)
+			(at 165.1 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9951,7 +10007,7 @@
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/soc_footprints/datasheets/radxa_cm3_datasheet.pdf"
-			(at 58.42 156.21 0)
+			(at 91.44 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9961,7 +10017,7 @@
 			)
 		)
 		(property "Description" "Radxa CM3 compute module (Rockchip RK3566), carrier-board side, 3x 100-pin Hirose DF40 board-to-board connectors. Pin names per Radxa CM3 V1.32 pinout. One unit per function: Power, Control/system, I2C/SPI/UART, GPIO/PWM/ADC, Audio, SD card, Ethernet, USB, PCIe, Camera, Display, NC. Pin numbers: 1-100 = connector 1 (J69), 101-200 = connector 2 (J68), 201-300 = connector 3 (J1, Radxa pins 1-100)."
-			(at 95.25 161.29 0)
+			(at 128.27 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10880,7 +10936,7 @@
 	)
 	(symbol
 		(lib_id "soc_footprints:Radxa_CM3")
-		(at 351.79 232.41 0)
+		(at 488.95 215.9 0)
 		(unit 3)
 		(exclude_from_sim yes)
 		(in_bom yes)
@@ -10889,7 +10945,7 @@
 		(fields_autoplaced yes)
 		(uuid "61cab975-756d-4c22-bb5d-92534d266c50")
 		(property "Reference" "U1"
-			(at 351.79 226.06 0)
+			(at 488.95 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10897,7 +10953,7 @@
 			)
 		)
 		(property "Value" "Radxa_CM3"
-			(at 351.79 228.6 0)
+			(at 488.95 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10905,7 +10961,7 @@
 			)
 		)
 		(property "Footprint" "soc_footprints:Radxa_CM3_Carrier"
-			(at 388.62 227.33 0)
+			(at 525.78 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10915,7 +10971,7 @@
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/soc_footprints/datasheets/radxa_cm3_datasheet.pdf"
-			(at 314.96 227.33 0)
+			(at 452.12 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10925,7 +10981,7 @@
 			)
 		)
 		(property "Description" "Radxa CM3 compute module (Rockchip RK3566), carrier-board side, 3x 100-pin Hirose DF40 board-to-board connectors. Pin names per Radxa CM3 V1.32 pinout. One unit per function: Power, Control/system, I2C/SPI/UART, GPIO/PWM/ADC, Audio, SD card, Ethernet, USB, PCIe, Camera, Display, NC. Pin numbers: 1-100 = connector 1 (J69), 101-200 = connector 2 (J68), 201-300 = connector 3 (J1, Radxa pins 1-100)."
-			(at 351.79 232.41 0)
+			(at 488.95 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11911,7 +11967,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 309.88 228.6 0)
+		(at 447.04 212.09 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11920,7 +11976,7 @@
 		(fields_autoplaced yes)
 		(uuid "67115ae1-ffc6-48cd-99f3-b4bbc14dcd16")
 		(property "Reference" "#PWR0105"
-			(at 309.88 232.41 0)
+			(at 447.04 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11929,7 +11985,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 309.88 223.52 0)
+			(at 447.04 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11937,7 +11993,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 309.88 228.6 0)
+			(at 447.04 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11946,7 +12002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 228.6 0)
+			(at 447.04 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11955,7 +12011,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 309.88 228.6 0)
+			(at 447.04 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12941,7 +12997,7 @@
 	)
 	(symbol
 		(lib_id "soc_footprints:Radxa_CM3")
-		(at 377.19 121.92 0)
+		(at 514.35 105.41 0)
 		(unit 7)
 		(exclude_from_sim yes)
 		(in_bom yes)
@@ -12950,7 +13006,7 @@
 		(fields_autoplaced yes)
 		(uuid "7cf4f149-8755-4be7-9f69-7553a091b25e")
 		(property "Reference" "U1"
-			(at 377.19 115.57 0)
+			(at 514.35 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12958,7 +13014,7 @@
 			)
 		)
 		(property "Value" "Radxa_CM3"
-			(at 377.19 118.11 0)
+			(at 514.35 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12966,7 +13022,7 @@
 			)
 		)
 		(property "Footprint" "soc_footprints:Radxa_CM3_Carrier"
-			(at 414.02 116.84 0)
+			(at 551.18 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12976,7 +13032,7 @@
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/soc_footprints/datasheets/radxa_cm3_datasheet.pdf"
-			(at 340.36 116.84 0)
+			(at 477.52 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12986,7 +13042,7 @@
 			)
 		)
 		(property "Description" "Radxa CM3 compute module (Rockchip RK3566), carrier-board side, 3x 100-pin Hirose DF40 board-to-board connectors. Pin names per Radxa CM3 V1.32 pinout. One unit per function: Power, Control/system, I2C/SPI/UART, GPIO/PWM/ADC, Audio, SD card, Ethernet, USB, PCIe, Camera, Display, NC. Pin numbers: 1-100 = connector 1 (J69), 101-200 = connector 2 (J68), 201-300 = connector 3 (J1, Radxa pins 1-100)."
-			(at 377.19 121.92 0)
+			(at 514.35 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13905,7 +13961,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 397.51 233.68 0)
+		(at 534.67 217.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13914,7 +13970,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f26327f-a205-44fa-9344-ef6eb517c90d")
 		(property "Reference" "R38"
-			(at 400.05 232.4099 0)
+			(at 537.21 215.8999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13923,7 +13979,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 400.05 234.9499 0)
+			(at 537.21 218.4399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13932,7 +13988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 395.732 233.68 90)
+			(at 532.892 217.17 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13941,7 +13997,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 397.51 233.68 0)
+			(at 534.67 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13950,7 +14006,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 397.51 233.68 0)
+			(at 534.67 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15006,7 +15062,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 309.88 234.95 0)
+		(at 447.04 218.44 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15015,7 +15071,7 @@
 		(dnp no)
 		(uuid "9a497cde-e82e-4633-89de-fae585d64921")
 		(property "Reference" "R36"
-			(at 307.34 233.6799 0)
+			(at 444.5 217.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15024,7 +15080,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 307.34 236.2199 0)
+			(at 444.5 219.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15033,7 +15089,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 308.102 234.95 90)
+			(at 445.262 218.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15042,7 +15098,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 309.88 234.95 0)
+			(at 447.04 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15051,7 +15107,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 309.88 234.95 0)
+			(at 447.04 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15076,7 +15132,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 313.69 234.95 0)
+		(at 450.85 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15085,7 +15141,7 @@
 		(fields_autoplaced yes)
 		(uuid "bd3339ad-e922-4e35-be11-1c106366f1a0")
 		(property "Reference" "R35"
-			(at 316.23 233.6799 0)
+			(at 453.39 217.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15094,7 +15150,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 316.23 236.2199 0)
+			(at 453.39 219.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15103,7 +15159,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 311.912 234.95 90)
+			(at 449.072 218.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15112,7 +15168,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 313.69 234.95 0)
+			(at 450.85 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15121,7 +15177,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 313.69 234.95 0)
+			(at 450.85 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15146,7 +15202,7 @@
 	)
 	(symbol
 		(lib_id "soc_footprints:Radxa_CM3")
-		(at 322.58 118.11 0)
+		(at 129.54 167.64 0)
 		(unit 9)
 		(exclude_from_sim yes)
 		(in_bom yes)
@@ -15155,7 +15211,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb0204b6-47de-4a98-ac5e-d77947eb6786")
 		(property "Reference" "U1"
-			(at 322.58 111.76 0)
+			(at 129.54 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15163,7 +15219,7 @@
 			)
 		)
 		(property "Value" "Radxa_CM3"
-			(at 322.58 114.3 0)
+			(at 129.54 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15171,7 +15227,7 @@
 			)
 		)
 		(property "Footprint" "soc_footprints:Radxa_CM3_Carrier"
-			(at 359.41 113.03 0)
+			(at 166.37 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15181,7 +15237,7 @@
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/soc_footprints/datasheets/radxa_cm3_datasheet.pdf"
-			(at 285.75 113.03 0)
+			(at 92.71 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15191,7 +15247,7 @@
 			)
 		)
 		(property "Description" "Radxa CM3 compute module (Rockchip RK3566), carrier-board side, 3x 100-pin Hirose DF40 board-to-board connectors. Pin names per Radxa CM3 V1.32 pinout. One unit per function: Power, Control/system, I2C/SPI/UART, GPIO/PWM/ADC, Audio, SD card, Ethernet, USB, PCIe, Camera, Display, NC. Pin numbers: 1-100 = connector 1 (J69), 101-200 = connector 2 (J68), 201-300 = connector 3 (J1, Radxa pins 1-100)."
-			(at 322.58 118.11 0)
+			(at 129.54 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16176,7 +16232,7 @@
 		)
 	)
 	(sheet
-		(at 220.98 213.36)
+		(at 36.83 124.46)
 		(size 22.86 20.955)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16192,7 +16248,7 @@
 		)
 		(uuid "351f82b6-82bc-4eec-8a7e-0943b093141d")
 		(property "Sheetname" "sd card"
-			(at 220.98 212.6484 0)
+			(at 36.83 123.7484 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16201,7 +16257,7 @@
 			)
 		)
 		(property "Sheetfile" "sdcard.kicad_sch"
-			(at 220.98 234.8996 0)
+			(at 36.83 145.9996 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16218,7 +16274,7 @@
 		)
 	)
 	(sheet
-		(at 323.85 163.83)
+		(at 461.01 147.32)
 		(size 55.88 46.99)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16234,7 +16290,7 @@
 		)
 		(uuid "37d86e83-eb16-40c2-944c-a0e441ccd8a0")
 		(property "Sheetname" "gpio"
-			(at 323.85 163.1184 0)
+			(at 461.01 146.6084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16243,7 +16299,7 @@
 			)
 		)
 		(property "Sheetfile" "gpio.kicad_sch"
-			(at 323.85 211.4046 0)
+			(at 461.01 194.8946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16252,7 +16308,7 @@
 			)
 		)
 		(pin "sel_mid" output
-			(at 323.85 170.18 180)
+			(at 461.01 153.67 180)
 			(uuid "c3930945-7cb0-4e85-a7c9-8df4ef8ddb3d")
 			(effects
 				(font
@@ -16262,7 +16318,7 @@
 			)
 		)
 		(pin "plug_det" output
-			(at 323.85 172.72 180)
+			(at 461.01 156.21 180)
 			(uuid "0d30a319-0037-46b5-97c5-bbc139cc9ba5")
 			(effects
 				(font
@@ -16272,7 +16328,7 @@
 			)
 		)
 		(pin "fault_clr" output
-			(at 323.85 175.26 180)
+			(at 461.01 158.75 180)
 			(uuid "d0c4d799-bcd3-4830-9401-599ae032f41b")
 			(effects
 				(font
@@ -16282,7 +16338,7 @@
 			)
 		)
 		(pin "~{mute}" output
-			(at 323.85 177.8 180)
+			(at 461.01 161.29 180)
 			(uuid "135641e5-a9a8-463c-992b-a36c8daf196c")
 			(effects
 				(font
@@ -16292,7 +16348,7 @@
 			)
 		)
 		(pin "hp_en" output
-			(at 323.85 180.34 180)
+			(at 461.01 163.83 180)
 			(uuid "fd599d0f-7473-44a4-b889-34fa96122a46")
 			(effects
 				(font
@@ -16302,7 +16358,7 @@
 			)
 		)
 		(pin "input_updi" output
-			(at 323.85 182.88 180)
+			(at 461.01 166.37 180)
 			(uuid "b152b607-caca-4740-bbf3-28fc23187d74")
 			(effects
 				(font
@@ -16311,8 +16367,8 @@
 				(justify left)
 			)
 		)
-		(pin "dac_en" output
-			(at 323.85 185.42 180)
+		(pin "~{dac_en}" output
+			(at 461.01 168.91 180)
 			(uuid "54bfdaf9-78ec-48ce-9f6f-eaf7d40131a1")
 			(effects
 				(font
@@ -16322,7 +16378,7 @@
 			)
 		)
 		(pin "clk_en" output
-			(at 323.85 187.96 180)
+			(at 461.01 171.45 180)
 			(uuid "cffa89fa-57b5-4b8e-86c1-fc5d089117ca")
 			(effects
 				(font
@@ -16332,7 +16388,7 @@
 			)
 		)
 		(pin "sel_iem" output
-			(at 323.85 167.64 180)
+			(at 461.01 151.13 180)
 			(uuid "13c5dd54-b40c-4026-8a7a-ae9afe6e2351")
 			(effects
 				(font
@@ -16342,7 +16398,7 @@
 			)
 		)
 		(pin "blacklight_pwm" output
-			(at 323.85 190.5 180)
+			(at 461.01 173.99 180)
 			(uuid "a562eb81-be64-47e1-9bc0-944336c676a0")
 			(effects
 				(font
@@ -16360,7 +16416,7 @@
 		)
 	)
 	(sheet
-		(at 17.78 152.4)
+		(at 36.83 156.21)
 		(size 24.13 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16376,7 +16432,7 @@
 		)
 		(uuid "74c4694d-d1a7-4593-9c31-d6b67c3f1bbe")
 		(property "Sheetname" "audio"
-			(at 17.78 151.6884 0)
+			(at 36.83 155.4984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16385,7 +16441,7 @@
 			)
 		)
 		(property "Sheetfile" "audio_cm3.kicad_sch"
-			(at 17.78 177.1146 0)
+			(at 36.83 180.9246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16394,7 +16450,7 @@
 			)
 		)
 		(pin "i2s{bclk ws sd}" output
-			(at 17.78 156.21 180)
+			(at 36.83 160.02 180)
 			(uuid "597bb3d2-1c78-4531-9408-8fd71ac8bcbb")
 			(effects
 				(font
