@@ -8,8 +8,18 @@
 		(comment 1 "Designed by Alex Dickhans and William Ender")
 	)
 	(lib_symbols)
+	(bus
+		(pts
+			(xy 120.65 74.93) (xy 124.46 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77653275-3c6e-4ffc-a6c3-8d7aea6c95c7")
+	)
 	(sheet
-		(at 69.85 66.04)
+		(at 124.46 66.675)
 		(size 22.86 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25,7 +35,7 @@
 		)
 		(uuid "27c8bcb2-e46d-4803-a310-c913eb3fc0f3")
 		(property "Sheetname" "power"
-			(at 69.85 65.3284 0)
+			(at 124.46 65.9634 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34,12 +44,62 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 69.85 90.7546 0)
+			(at 124.46 91.3896 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "~{chg_int}" output
+			(at 147.32 88.265 0)
+			(uuid "391f0784-b68c-4a23-b710-8679d2dde3d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "fuel_gauge_alert" output
+			(at 147.32 85.725 0)
+			(uuid "378c1b32-b8f9-4e22-897f-a82b629d7323")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "i2c{sda scl}" bidirectional
+			(at 147.32 72.39 0)
+			(uuid "adfa023a-0561-4d10-95e5-0df96eba05c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "usb{d+ d-}" bidirectional
+			(at 124.46 74.93 180)
+			(uuid "1bb5a474-fa45-40f3-9f66-e2753f2fc43d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{5v_en}" input
+			(at 147.32 83.185 0)
+			(uuid "24a94ef6-98c6-4205-8a1d-69c2a4ff400d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -51,7 +111,7 @@
 		)
 	)
 	(sheet
-		(at 43.18 66.04)
+		(at 99.06 66.675)
 		(size 21.59 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -67,7 +127,7 @@
 		)
 		(uuid "58f80872-3475-4944-831a-c4e908a8aa71")
 		(property "Sheetname" "usb c"
-			(at 43.18 65.3284 0)
+			(at 99.06 65.9634 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -76,7 +136,7 @@
 			)
 		)
 		(property "Sheetfile" "usb_c.kicad_sch"
-			(at 43.18 90.7546 0)
+			(at 99.06 91.3896 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -85,7 +145,7 @@
 			)
 		)
 		(pin "otg{d+ d-}" bidirectional
-			(at 64.77 73.66 0)
+			(at 120.65 74.93 0)
 			(uuid "f3b81c08-0316-47c5-bd16-15696d569c74")
 			(effects
 				(font
@@ -103,13 +163,12 @@
 		)
 	)
 	(sheet
-		(at 151.13 66.04)
-		(size 24.13 24.13)
+		(at 149.86 66.675)
+		(size 54.61 47.625)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -119,7 +178,7 @@
 		)
 		(uuid "7c6392ec-2c5b-46d3-a551-cab6ffd08c90")
 		(property "Sheetname" "sob"
-			(at 151.13 65.3284 0)
+			(at 149.86 65.9634 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -128,7 +187,7 @@
 			)
 		)
 		(property "Sheetfile" "uc.kicad_sch"
-			(at 151.13 90.7546 0)
+			(at 150.368 67.437 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -137,7 +196,7 @@
 			)
 		)
 		(pin "spi{miso mosi clk}" bidirectional
-			(at 151.13 87.63 180)
+			(at 161.29 114.3 270)
 			(uuid "0c47e997-e038-4571-927e-33f0b7af3341")
 			(effects
 				(font
@@ -147,7 +206,7 @@
 			)
 		)
 		(pin "disp_cs" output
-			(at 151.13 69.85 180)
+			(at 170.18 114.3 270)
 			(uuid "0d385491-4fa0-4dcc-8215-657632456575")
 			(effects
 				(font
@@ -165,7 +224,7 @@
 		)
 	)
 	(sheet
-		(at 123.19 66.04)
+		(at 180.34 116.205)
 		(size 24.13 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -181,7 +240,7 @@
 		)
 		(uuid "8210eb8c-3f49-4240-8042-7bb48d91afd9")
 		(property "Sheetname" "sd card"
-			(at 123.19 65.3284 0)
+			(at 180.34 115.4934 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -190,7 +249,7 @@
 			)
 		)
 		(property "Sheetfile" "sdcard.kicad_sch"
-			(at 123.19 90.7546 0)
+			(at 180.34 140.9196 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -207,7 +266,7 @@
 		)
 	)
 	(sheet
-		(at 69.85 101.6)
+		(at 207.01 66.675)
 		(size 24.13 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -223,7 +282,7 @@
 		)
 		(uuid "8239bc6b-9e91-45a4-b323-8296a5284055")
 		(property "Sheetname" "DAC Interface"
-			(at 69.85 100.8884 0)
+			(at 207.01 65.9634 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -232,7 +291,7 @@
 			)
 		)
 		(property "Sheetfile" "dac.kicad_sch"
-			(at 69.85 126.3146 0)
+			(at 207.01 91.3896 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -249,7 +308,7 @@
 		)
 	)
 	(sheet
-		(at 97.79 101.6)
+		(at 207.01 95.25)
 		(size 21.59 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -265,7 +324,7 @@
 		)
 		(uuid "9299dc04-f5ff-4877-b08b-ecd484240cb0")
 		(property "Sheetname" "IO Interface"
-			(at 97.79 100.8884 0)
+			(at 207.01 94.5384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -274,7 +333,7 @@
 			)
 		)
 		(property "Sheetfile" "io.kicad_sch"
-			(at 97.79 126.3146 0)
+			(at 207.01 119.9646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -291,8 +350,8 @@
 		)
 	)
 	(sheet
-		(at 96.52 66.04)
-		(size 22.86 24.13)
+		(at 149.86 116.84)
+		(size 21.9075 20.6375)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -307,7 +366,7 @@
 		)
 		(uuid "a8330057-9059-46a8-a008-8a6f44134d68")
 		(property "Sheetname" "screen"
-			(at 96.52 65.3284 0)
+			(at 149.86 116.1284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -316,12 +375,22 @@
 			)
 		)
 		(property "Sheetfile" "screen.kicad_sch"
-			(at 96.52 90.7546 0)
+			(at 149.86 138.0621 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "backlight_pwm" input
+			(at 149.86 119.6975 180)
+			(uuid "d775bd49-ce6d-4863-87c2-e46f9504de38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

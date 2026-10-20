@@ -5,6 +5,7 @@
 	(uuid "f46801bc-c55f-464e-a4fe-c097e8c9783e")
 	(paper "A4")
 	(title_block
+		(title "USB data and power input")
 		(comment 1 "Designed by Alex Dickhans and William Ender")
 	)
 	(lib_symbols
@@ -7997,7 +7998,7 @@
 		(at 51.308 53.848 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
 			)
 			(justify left top)
 		)

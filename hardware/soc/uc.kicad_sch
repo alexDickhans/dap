@@ -6466,6 +6466,14 @@
 		(uuid "b0ed310a-c05a-48f0-b491-d7de9beb2220")
 	)
 	(no_connect
+		(at 58.42 39.37)
+		(uuid "d5f90779-3e19-46ca-bb5b-322450bbc23a")
+	)
+	(no_connect
+		(at 58.42 44.45)
+		(uuid "d6dfde70-f54d-4f7b-a68f-a2de03f64f87")
+	)
+	(no_connect
 		(at 93.98 46.99)
 		(uuid "df584728-3682-4ac5-a7b4-a30c9f5a2e76")
 	)
@@ -6579,6 +6587,16 @@
 			(type default)
 		)
 		(uuid "d09fa93e-7932-462d-8368-fe2da979e50e")
+	)
+	(wire
+		(pts
+			(xy 52.07 34.29) (xy 58.42 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6b77180-cfa7-4c63-a02b-6c9fe62e04ca")
 	)
 	(wire
 		(pts
@@ -7679,6 +7697,73 @@
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90"
 					(reference "U1")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 52.07 34.29 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63cb6fb5-ebe0-491c-99bf-539e53072891")
+		(property "Reference" "#PWR074"
+			(at 55.88 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC_SD"
+			(at 48.26 34.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 52.07 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "062648f4-9c9f-440e-8dfe-eb4c6affa40a")
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90"
+					(reference "#PWR074")
+					(unit 1)
 				)
 			)
 		)
