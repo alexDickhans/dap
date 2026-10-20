@@ -635,7 +635,7 @@
       "digital power"
     ],
     [
-      "8210eb8c-3f49-4240-8042-7bb48d91afd9",
+      "351f82b6-82bc-4eec-8a7e-0943b093141d",
       "sd card"
     ],
     [
@@ -659,8 +659,16 @@
       "DAC Interface"
     ],
     [
+      "74c4694d-d1a7-4593-9c31-d6b67c3f1bbe",
+      "audio"
+    ],
+    [
       "9299dc04-f5ff-4877-b08b-ecd484240cb0",
       "IO Interface"
+    ],
+    [
+      "37d86e83-eb16-40c2-944c-a0e441ccd8a0",
+      "gpio"
     ]
   ],
   "text_variables": {}

@@ -3921,7 +3921,7 @@
 		)
 		(uuid "0373a740-de9e-40af-b4b6-914935e3f26e")
 	)
-	(label "pwr_5v_en"
+	(label "~{pwr_5v_en}"
 		(at 114.3 72.39 0)
 		(effects
 			(font
@@ -3941,7 +3941,7 @@
 		)
 		(uuid "298a8c2b-397d-4fad-afb6-1dc7c205540c")
 	)
-	(label "pwr_5v_en"
+	(label "~{pwr_5v_en}"
 		(at 59.69 72.39 180)
 		(effects
 			(font
@@ -4021,7 +4021,7 @@
 		)
 		(uuid "61b58c49-84b3-440a-8636-57e31b508cf4")
 	)
-	(label "sda"
+	(label "i2c_sda"
 		(at 171.45 67.31 180)
 		(effects
 			(font
@@ -4141,7 +4141,7 @@
 		)
 		(uuid "af656ad6-ed0a-47b8-abf1-8f15e1e1a3f2")
 	)
-	(label "scl"
+	(label "i2c_scl"
 		(at 171.45 64.77 180)
 		(effects
 			(font
