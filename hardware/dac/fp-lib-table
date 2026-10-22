@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "analog_path_footprints")(type "KiCad")(uri "${KIPRJMOD}/analog_path_footprints/analog_path_footprints.pretty")(options "")(descr "Alex Dickhans analog path footprints"))
+)

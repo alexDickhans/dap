@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "analog_path_footprints")(type "KiCad")(uri "${KIPRJMOD}/analog_path_footprints/analog_path_footprints.kicad_sym")(options "")(descr "Alex Dickhans analog path parts: ADG1412, OPA1622, OPA1612, GAQW212GS, ES9312Q, ES9038Q2M, SJ1-3515N, TLV6700, SN74LVC1G74, SN74LVC1G11, MST8011, LP5907"))
+)

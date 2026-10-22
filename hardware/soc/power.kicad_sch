@@ -1,0 +1,902 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7f4b8277-2f31-4c14-936f-5c2820e660fe")
+	(paper "A4")
+	(title_block
+		(title "Power Electronics")
+		(comment 1 "Designed by Alex Dickhans and William Ender")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 68.58 30.48)
+		(end 245.745 152.4)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 00deb2e3-ada4-4a6b-9d8d-639733f7604b)
+	)
+	(text "SYS (3.5v-4.2v). power from batt/vbus"
+		(exclude_from_sim no)
+		(at 181.102 51.054 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4c799816-0a9f-4e79-ba0c-536a143efc4a")
+	)
+	(text "sense resistor"
+		(exclude_from_sim no)
+		(at 152.4 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "7e701eb8-7b93-4f53-88c9-3610f7ecd483")
+	)
+	(text "output power rails:\n* digital\n	* 5v: high current supply for cm3. bosoted from SYS\n	* 3v3: lower-current for peripherals and io, regulator from sys\n	* 3v3xo: low-current independent supply for crystal oscillator to reduce noise coupling\n* analog\n	* 3v3a: low-current low noise LDO for audio power\n	* ±4v5a: low-current low noise sources for audio\n	* ±12va: high-power amplifier power source"
+		(exclude_from_sim no)
+		(at 70.612 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c7185177-1e43-4158-a597-e85fb841d167")
+	)
+	(text "sense resistor"
+		(exclude_from_sim no)
+		(at 152.146 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d2b8a22d-693b-4670-9082-7597f618cbf0")
+	)
+	(text "Power Electronics"
+		(exclude_from_sim no)
+		(at 70.104 33.02 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "eab3d478-0be0-438f-9efa-83d7a8d26b30")
+	)
+	(text_box "3v0 tft power"
+		(exclude_from_sim no)
+		(at 208.28 85.09 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "13e85b26-9a53-478e-b8ea-7f24b81a0f06")
+	)
+	(text_box "Battery (3.5v-4.2v)"
+		(exclude_from_sim no)
+		(at 139.7 90.17 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2b585eb7-2880-4d24-a8f2-caba617ef5b1")
+	)
+	(text_box "on audio board"
+		(exclude_from_sim no)
+		(at 205.74 137.16 0)
+		(size 27.94 11.43)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 194 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3bab7fb9-b261-4fbc-a0e9-64d53a6c6323")
+	)
+	(text_box "5V boost: 3.7A I_{lim}"
+		(exclude_from_sim no)
+		(at 208.28 69.85 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "48c9cf1f-3c7e-4cac-bf65-9a60259948f8")
+	)
+	(text_box "3v3a ldo: 250mA\n"
+		(exclude_from_sim no)
+		(at 208.28 140.97 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6987eb53-d526-4296-8126-b7158579df62")
+	)
+	(text_box "Cell Protector"
+		(exclude_from_sim no)
+		(at 139.7 99.06 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "75c10454-24ef-49fd-92ca-71cfb4a5955f")
+	)
+	(text_box "Fuel Gauge"
+		(exclude_from_sim no)
+		(at 139.7 107.95 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7d5e2d01-68bb-4947-90d0-edf84e69e98e")
+	)
+	(text_box "±4v5a icp: 15mA"
+		(exclude_from_sim no)
+		(at 208.28 109.22 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7f949514-18eb-4cbd-b31f-a8a793646b73")
+	)
+	(text_box "±12va boost + inverter: 70mA I_{lim}"
+		(exclude_from_sim no)
+		(at 208.28 125.73 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9a9c05ce-c991-489b-858d-e0dbea9271ff")
+	)
+	(text_box "3v3 buck regulator: 750mA"
+		(exclude_from_sim no)
+		(at 208.28 77.47 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b445dbe2-ab1a-4065-ad39-988e882e7429")
+	)
+	(text_box "3v3a ldo: 250mA\n"
+		(exclude_from_sim no)
+		(at 208.28 100.33 0)
+		(size 22.86 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d0aaf263-b686-474e-a71f-cf93b87d81d9")
+	)
+	(text_box "USB (5V@0.5-2.4A)"
+		(exclude_from_sim no)
+		(at 139.7 64.516 0)
+		(size 22.86 5.334)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d70b0821-cb9d-44ca-bdff-dc40a2c0f6bf")
+	)
+	(text_box "Battery Management IC\n\nControls SYS Voltage + Battery Charging"
+		(exclude_from_sim no)
+		(at 166.37 76.2 0)
+		(size 25.4 19.05)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e2925e72-f8f5-44f8-b312-41654a579627")
+	)
+	(polyline
+		(pts
+			(xy 208.28 102.87) (xy 200.66 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1331eb50-8185-4839-bea6-b355fe5f5d99")
+	)
+	(bus
+		(pts
+			(xy 109.22 81.28) (xy 118.11 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "133d2f76-3650-44d8-9e4d-85ee1927fdea")
+	)
+	(wire
+		(pts
+			(xy 109.22 83.82) (xy 118.11 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19dee3d1-9341-4d1b-9b73-e882ca7a2255")
+	)
+	(polyline
+		(pts
+			(xy 151.13 95.25) (xy 151.13 99.06)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "37241576-a4a8-4a98-9a08-9870753b7ee5")
+	)
+	(polyline
+		(pts
+			(xy 191.77 85.09) (xy 200.66 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d008ce6-5fd3-4254-a904-c4a110c616ef")
+	)
+	(polyline
+		(pts
+			(xy 162.56 78.74) (xy 166.37 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e13070c-4282-46d8-bd68-90b039d92bfa")
+	)
+	(polyline
+		(pts
+			(xy 200.66 128.27) (xy 200.66 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46268201-750b-4ac6-90f7-f029e97c692d")
+	)
+	(polyline
+		(pts
+			(xy 200.66 80.01) (xy 208.28 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b6dc437-7fa4-4fa9-a08e-a56770dff1e9")
+	)
+	(polyline
+		(pts
+			(xy 200.66 72.39) (xy 208.28 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50fdd071-2020-44d9-9d75-58fe1b8153c1")
+	)
+	(wire
+		(pts
+			(xy 233.68 67.31) (xy 234.95 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5825c825-8448-4ae7-9b3e-a41a1e25e6b7")
+	)
+	(polyline
+		(pts
+			(xy 200.66 85.09) (xy 200.66 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58a6999f-c760-44b6-854e-7ebd3410fa69")
+	)
+	(polyline
+		(pts
+			(xy 208.28 128.27) (xy 200.66 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b7f6d50-5d0e-4472-addb-8ce5cfa1c58e")
+	)
+	(polyline
+		(pts
+			(xy 231.14 111.76) (xy 237.49 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a73a61d-3ce7-424a-84ac-f65d0d5c8cd0")
+	)
+	(wire
+		(pts
+			(xy 233.68 124.46) (xy 234.95 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7daa4c27-ac3a-492e-898e-4913d70943e1")
+	)
+	(polyline
+		(pts
+			(xy 200.66 53.34) (xy 200.66 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80e1f1b2-6440-4fdb-8437-c520051b51da")
+	)
+	(polyline
+		(pts
+			(xy 200.66 143.51) (xy 200.66 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "910b5c82-ec70-480c-bf70-9d460d9cd71b")
+	)
+	(wire
+		(pts
+			(xy 109.22 86.36) (xy 118.11 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a125398d-349e-4e51-9f35-3868cdf3fa64")
+	)
+	(polyline
+		(pts
+			(xy 208.28 143.51) (xy 200.66 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6580d08-9d09-4813-ad22-e166b73f6776")
+	)
+	(polyline
+		(pts
+			(xy 231.14 72.39) (xy 237.49 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa7b5e3e-2267-41af-a0ba-beb978f2668e")
+	)
+	(polyline
+		(pts
+			(xy 162.56 78.74) (xy 151.13 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbd3d9e6-c859-4745-985d-419859e6213a")
+	)
+	(polyline
+		(pts
+			(xy 208.28 87.63) (xy 200.66 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d080c018-15df-451b-8356-072269f6a4d9")
+	)
+	(polyline
+		(pts
+			(xy 200.66 102.87) (xy 200.66 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6034242-6551-413d-aab5-6dcf407e568e")
+	)
+	(polyline
+		(pts
+			(xy 237.49 72.39) (xy 237.49 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e7cb8c-5687-4bd1-bea3-00685f50d701")
+	)
+	(polyline
+		(pts
+			(xy 162.56 92.71) (xy 166.37 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebd745c5-2963-4f14-94fb-f0be9ee370e9")
+	)
+	(polyline
+		(pts
+			(xy 200.66 87.63) (xy 200.66 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef957146-702f-424a-9bdf-eeb2ab4ff4c2")
+	)
+	(bus
+		(pts
+			(xy 109.22 78.74) (xy 118.11 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f809061f-93a2-4467-8499-263d233fe2a7")
+	)
+	(polyline
+		(pts
+			(xy 151.13 69.85) (xy 151.13 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd2faeb8-bf3f-4304-aee0-777b6d1ddea2")
+	)
+	(polyline
+		(pts
+			(xy 151.13 104.14) (xy 151.13 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa35c27-c7a9-428a-9be6-29a9d8a32b55")
+	)
+	(hierarchical_label "usb{d+ d-}"
+		(shape bidirectional)
+		(at 109.22 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1879d25d-b209-4fff-adda-6ea719612139")
+	)
+	(hierarchical_label "~{chg_int}"
+		(shape output)
+		(at 109.22 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "33a319d9-c582-4fbc-b4d4-b5e4a3fbc055")
+	)
+	(hierarchical_label "hp_en"
+		(shape input)
+		(at 234.95 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52c49cbd-359a-410d-a6bb-9d4cdc97e227")
+	)
+	(hierarchical_label "~{5v_en}"
+		(shape input)
+		(at 234.95 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "77a4f137-f886-4b82-b9ce-517766f2cc61")
+	)
+	(hierarchical_label "fuel_gauge_alert"
+		(shape output)
+		(at 109.22 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a728e75c-9386-4b9c-94e2-a4811684096a")
+	)
+	(hierarchical_label "i2c{sda scl}"
+		(shape bidirectional)
+		(at 109.22 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c9d5f9e6-a4ca-41e7-aaac-5a9f041b977d")
+	)
+	(sheet
+		(at 205.74 123.19)
+		(size 27.94 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2b2efe7e-f5e1-44c2-b32a-5d63db8cc4b4")
+		(property "Sheetname" "high voltage analog"
+			(at 205.74 122.4784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hv_analog.kicad_sch"
+			(at 205.74 133.9346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "hp_en" input
+			(at 233.68 124.46 0)
+			(uuid "b73975c0-21f7-4af6-994b-f24b49413f96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 118.11 73.66)
+		(size 76.2 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "79a765a1-cbe3-42f4-a49a-d6b5e5217595")
+		(property "Sheetname" "battery"
+			(at 118.11 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery.kicad_sch"
+			(at 118.11 116.1546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "i2c{sda scl}" bidirectional
+			(at 118.11 78.74 180)
+			(uuid "5fa4ea80-ae34-4dbc-837d-82f17488893a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "usb{d+ d-}" bidirectional
+			(at 118.11 81.28 180)
+			(uuid "e6d69c40-f1de-4fcf-85ae-c1a826bcc9a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{chg_int}" output
+			(at 118.11 83.82 180)
+			(uuid "2b6047e6-77c5-4c37-83db-ae973239a419")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "fuel_gauge_alert" output
+			(at 118.11 86.36 180)
+			(uuid "91d9d21d-641e-415d-aecd-217749d49797")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 205.74 65.405)
+		(size 27.94 27.305)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d6f59d95-5fed-465a-b542-8c5e09d7ee8f")
+		(property "Sheetname" "digital power"
+			(at 205.74 64.6934 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5v_boost.kicad_sch"
+			(at 205.74 93.2946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "~{5v_en}" input
+			(at 233.68 67.31 0)
+			(uuid "1eb09237-2528-4a32-8a4e-f3913dfa2bd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 205.74 97.79)
+		(size 27.94 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ead7c42b-4c7b-43d7-9b85-62372365c011")
+		(property "Sheetname" "low-voltage analog"
+			(at 205.74 97.0784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog_power.kicad_sch"
+			(at 205.74 118.6946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
+					(page "10")
+				)
+			)
+		)
+	)
+)
