@@ -669,6 +669,14 @@
     [
       "9ec32424-8eff-4069-851d-eaaa35071573",
       "enable logic"
+    ],
+    [
+      "6ba3a729-7833-43c4-a000-92c7bfc2c296",
+      "3v3 ldo"
+    ],
+    [
+      "1c039264-cb2a-4120-81dd-867eaf16cb47",
+      "3v3 ldo1"
     ]
   ],
   "text_variables": {}
