@@ -1395,7 +1395,7 @@
 		)
 		(uuid "a5a1ac1b-ee4e-4ac4-a1ce-c9f63ff8a7e2")
 	)
-	(label "right_hp"
+	(label "right_fb"
 		(at 199.39 62.23 0)
 		(effects
 			(font
