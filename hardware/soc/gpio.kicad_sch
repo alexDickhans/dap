@@ -1,9 +1,9 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "0082d3f7-644b-4d24-8539-7cbd63e06a45")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols
 		(symbol "Device:R"
 			(pin_numbers
@@ -15,8 +15,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -25,6 +29,8 @@
 			)
 			(property "Value" "R"
 				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -33,47 +39,57 @@
 			)
 			(property "Footprint" ""
 				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "R_0_1"
@@ -93,7 +109,7 @@
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -111,7 +127,7 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -130,7 +146,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:+3V3"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -141,17 +157,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "+3V3"
 				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -160,38 +182,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "+3V3_0_1"
@@ -236,7 +266,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -261,8 +291,12 @@
 			(exclude_from_sim yes)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at -36.83 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -272,6 +306,8 @@
 			)
 			(property "Value" "Radxa_CM3"
 				(at 36.83 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -281,49 +317,59 @@
 			)
 			(property "Footprint" "soc_footprints:Radxa_CM3_Carrier"
 				(at 36.83 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify right bottom)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "${KIPRJMOD}/soc_footprints/datasheets/radxa_cm3_datasheet.pdf"
 				(at -36.83 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Description" "Radxa CM3 compute module (Rockchip RK3566), carrier-board side, 3x 100-pin Hirose DF40 board-to-board connectors. Pin names per Radxa CM3 V1.32 pinout. One unit per function: 1 Power, 2 Control/system, 3 IO (all I2C/SPI/UART, GPIO/PWM/ADC and audio pins; GPIO pins named GPIOx_yn/alternate functions per Radxa CM3 datasheet Appendix C), 4 SD card, 5 Ethernet, 6 USB, 7 PCIe, 8 Camera, 9 Display, 10 NC. Pin numbers: 1-100 = connector 1 (J69), 101-200 = connector 2 (J68), 201-300 = connector 3 (J1, Radxa pins 1-100)."
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "Radxa CM3 RK3566 compute module SoM DF40 CM4-compatible"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Radxa_CM3_Carrier*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Radxa_CM3_1_1"
@@ -340,6 +386,385 @@
 					)
 				)
 				(pin power_in line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "66"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "71"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "74"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
 					(at -15.24 5.08 270)
 					(length 3.81)
 					(name "+5V_INPUT"
@@ -350,6 +775,24 @@
 						)
 					)
 					(number "77"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 5.08 270)
+					(length 3.81)
+					(name "GPIO_VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "78"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -414,6 +857,24 @@
 						)
 					)
 				)
+				(pin power_out line
+					(at 5.08 5.08 270)
+					(length 3.81)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "84"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
 					(at -15.24 5.08 270)
 					(length 3.81)
@@ -426,6 +887,25 @@
 						)
 					)
 					(number "85"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 270)
+					(length 3.81)
+					(hide yes)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "86"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -452,17 +932,17 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -10.16 5.08 270)
+				(pin power_out line
+					(at 10.16 5.08 270)
 					(length 3.81)
-					(name "USB_5V_IN"
+					(name "+1V8"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "294"
+					(number "88"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -471,36 +951,17 @@
 					)
 				)
 				(pin passive line
-					(at -10.16 5.08 270)
+					(at 10.16 5.08 270)
 					(length 3.81)
 					(hide yes)
-					(name "USB_5V_IN"
+					(name "+1V8"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "296"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 5.08 270)
-					(length 3.81)
-					(hide yes)
-					(name "USB_5V_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "298"
+					(number "90"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -509,64 +970,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 270)
-					(length 3.81)
-					(name "VCC_BAT+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "284"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 270)
-					(length 3.81)
-					(hide yes)
-					(name "VCC_BAT+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "286"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 270)
-					(length 3.81)
-					(hide yes)
-					(name "VCC_BAT+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "288"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
 					(at -2.54 -30.48 90)
 					(length 3.81)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -574,7 +980,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "98"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -745,25 +1151,6 @@
 							)
 						)
 					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 					(number "131"
 						(effects
 							(font
@@ -822,25 +1209,6 @@
 						)
 					)
 					(number "138"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1190,25 +1558,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at -2.54 -30.48 90)
 					(length 3.81)
@@ -1315,25 +1664,6 @@
 							)
 						)
 					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 					(number "222"
 						(effects
 							(font
@@ -1354,25 +1684,6 @@
 						)
 					)
 					(number "225"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1685,347 +1996,6 @@
 					)
 				)
 				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "299"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "300"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "52"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "59"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "65"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "66"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "71"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "74"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -30.48 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "98"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 5.08 270)
-					(length 3.81)
-					(name "GPIO_VREF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "78"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 2.54 -30.48 90)
 					(length 3.81)
 					(name "VCC_BAT-"
@@ -2081,17 +2051,17 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 5.08 5.08 270)
+				(pin passive line
+					(at -5.08 5.08 270)
 					(length 3.81)
-					(name "+3V3"
+					(name "VCC_BAT+"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "84"
+					(number "284"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2100,35 +2070,17 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 5.08 270)
+					(at -5.08 5.08 270)
 					(length 3.81)
 					(hide yes)
-					(name "+3V3"
+					(name "VCC_BAT+"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "86"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 5.08 270)
-					(length 3.81)
-					(name "+1V8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "88"
+					(number "286"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2137,17 +2089,17 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 5.08 270)
+					(at -5.08 5.08 270)
 					(length 3.81)
 					(hide yes)
-					(name "+1V8"
+					(name "VCC_BAT+"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "90"
+					(number "288"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2173,6 +2125,100 @@
 						)
 					)
 				)
+				(pin power_in line
+					(at -10.16 5.08 270)
+					(length 3.81)
+					(name "USB_5V_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "294"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 5.08 270)
+					(length 3.81)
+					(hide yes)
+					(name "USB_5V_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "296"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 5.08 270)
+					(length 3.81)
+					(hide yes)
+					(name "USB_5V_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "298"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "299"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -30.48 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "300"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "Radxa_CM3_2_1"
 				(unit_name "Control/system")
@@ -2186,82 +2232,6 @@
 					(fill
 						(type background)
 					)
-				)
-				(pin passive line
-					(at -35.56 -2.54 0)
-					(length 3.81)
-					(name "PWRON_KEY"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "99"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -35.56 -5.08 0)
-					(length 3.81)
-					(name "PMIC_RESET_KEY"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "100"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -35.56 -7.62 0)
-					(length 3.81)
-					(name "SARADC_VIN0_KEY/RECOVERY"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "93"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "SARADC_VIN0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -35.56 -12.7 0)
-					(length 3.81)
-					(name "PMIC_SLEEP_H"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "92"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_A2" bidirectional line)
-					(alternate "PMIC_SLEEP" bidirectional line)
-					(alternate "TSADC_SHUT_M1" bidirectional line)
 				)
 				(pin passive line
 					(at -35.56 -15.24 0)
@@ -2281,23 +2251,53 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -35.56 -17.78 0)
+				(pin bidirectional line
+					(at 35.56 -22.86 180)
 					(length 3.81)
-					(name "TS"
+					(name "PI_NLED_ACTIVITY"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "290"
+					(number "21"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
+					(alternate "CIF_D14" bidirectional line)
+					(alternate "EBC_SDDO14" bidirectional line)
+					(alternate "GMAC1_TXD0_M1" bidirectional line)
+					(alternate "GPIO4_A4" bidirectional line)
+					(alternate "I2S2_LRCK_TX_M1" bidirectional line)
+					(alternate "UART9_TX_M2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 35.56 -7.62 180)
+					(length 3.81)
+					(name "4G_DISABLE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO4_C5" bidirectional line)
+					(alternate "I2S3_SDO_M1" bidirectional line)
+					(alternate "PWM12_M1" bidirectional line)
+					(alternate "SATA1_ACT_LED" bidirectional line)
+					(alternate "SPI3_MISO_M1" bidirectional line)
+					(alternate "UART9_TX_M1" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 35.56 -2.54 180)
@@ -2348,67 +2348,44 @@
 					(alternate "UART9_RX_M2" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 35.56 -7.62 180)
+					(at -35.56 -12.7 0)
 					(length 3.81)
-					(name "4G_DISABLE"
+					(name "PMIC_SLEEP_H"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "37"
+					(number "92"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO4_C5" bidirectional line)
-					(alternate "I2S3_SDO_M1" bidirectional line)
-					(alternate "PWM12_M1" bidirectional line)
-					(alternate "SATA1_ACT_LED" bidirectional line)
-					(alternate "SPI3_MISO_M1" bidirectional line)
-					(alternate "UART9_TX_M1" bidirectional line)
+					(alternate "GPIO0_A2" bidirectional line)
+					(alternate "PMIC_SLEEP" bidirectional line)
+					(alternate "TSADC_SHUT_M1" bidirectional line)
 				)
-				(pin bidirectional line
-					(at 35.56 -12.7 180)
+				(pin passive line
+					(at -35.56 -7.62 0)
 					(length 3.81)
-					(name "WIFI_PWREN"
+					(name "SARADC_VIN0_KEY/RECOVERY"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "274"
+					(number "93"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO0_A0" bidirectional line)
-					(alternate "REFCLK_OUT" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 35.56 -15.24 180)
-					(length 3.81)
-					(name "PCIE_PWREN_H"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "234"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_D3" bidirectional line)
+					(alternate "SARADC_VIN0" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 35.56 -20.32 180)
@@ -2433,29 +2410,98 @@
 					(alternate "GPIO4_B7" bidirectional line)
 					(alternate "I2S2_SCLK_TX_M1" bidirectional line)
 				)
-				(pin bidirectional line
-					(at 35.56 -22.86 180)
+				(pin passive line
+					(at -35.56 -2.54 0)
 					(length 3.81)
-					(name "PI_NLED_ACTIVITY"
+					(name "PWRON_KEY"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "21"
+					(number "99"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D14" bidirectional line)
-					(alternate "EBC_SDDO14" bidirectional line)
-					(alternate "GMAC1_TXD0_M1" bidirectional line)
-					(alternate "GPIO4_A4" bidirectional line)
-					(alternate "I2S2_LRCK_TX_M1" bidirectional line)
-					(alternate "UART9_TX_M2" bidirectional line)
+				)
+				(pin passive line
+					(at -35.56 -5.08 0)
+					(length 3.81)
+					(name "PMIC_RESET_KEY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "100"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 35.56 -15.24 180)
+					(length 3.81)
+					(name "PCIE_PWREN_H"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "234"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_D3" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 35.56 -12.7 180)
+					(length 3.81)
+					(name "WIFI_PWREN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "274"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_A0" bidirectional line)
+					(alternate "REFCLK_OUT" bidirectional line)
+				)
+				(pin passive line
+					(at -35.56 -17.78 0)
+					(length 3.81)
+					(name "TS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "290"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
 			(symbol "Radxa_CM3_3_1"
@@ -2472,87 +2518,559 @@
 					)
 				)
 				(pin bidirectional line
-					(at -86.36 -2.54 0)
+					(at -86.36 -22.86 0)
 					(length 3.81)
-					(name "GPIO0_B1/I2C0_SCL"
+					(name "GPIO0_C2/PWM3_IR/EDP_HPDIN_M1/MCU_JTAG_TMS"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "80"
+					(number "24"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO0_B1" bidirectional line)
-					(alternate "I2C0_SCL" bidirectional line)
+					(alternate "EDP_HPDIN_M1" bidirectional line)
+					(alternate "GPIO0_C2" bidirectional line)
+					(alternate "MCU_JTAG_TMS" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -86.36 -5.08 0)
+					(at 86.36 -22.86 180)
 					(length 3.81)
-					(name "GPIO0_B2/I2C0_SDA"
+					(name "GPIO3_D1/I2S1_SDO0_M1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "82"
+					(number "25"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO0_B2" bidirectional line)
-					(alternate "I2C0_SDA" bidirectional line)
+					(alternate "CIF_D3" bidirectional line)
+					(alternate "EBC_SDDO3" bidirectional line)
+					(alternate "GPIO3_D1" bidirectional line)
+					(alternate "SDMMC2_D3_M0" bidirectional line)
+					(alternate "VOP_BT656_D3_M1" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -86.36 -7.62 0)
+					(at 86.36 -20.32 180)
 					(length 3.81)
-					(name "GPIO0_B3/I2C1_SCL/MCU_JTAG_TDO"
+					(name "GPIO3_D0/I2S1_LRCK_TX_M1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "287"
+					(number "26"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO0_B3" bidirectional line)
-					(alternate "I2C1_SCL" bidirectional line)
-					(alternate "MCU_JTAG_TDO" bidirectional line)
+					(alternate "CIF_D2" bidirectional line)
+					(alternate "EBC_SDDO2" bidirectional line)
+					(alternate "GPIO3_D0" bidirectional line)
+					(alternate "SDMMC2_D2_M0" bidirectional line)
+					(alternate "VOP_BT656_D2_M1" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -86.36 -10.16 0)
+					(at 86.36 -25.4 180)
 					(length 3.81)
-					(name "GPIO0_B4/I2C1_SDA/PCIE20_BUTTONRSTn/MCU_JTAG_TCK"
+					(name "GPIO3_D2/I2S1_SDI0_M1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "289"
+					(number "27"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO0_B4" bidirectional line)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "MCU_JTAG_TCK" bidirectional line)
-					(alternate "PCIE20_BUTTONRSTn" bidirectional line)
+					(alternate "CIF_D4" bidirectional line)
+					(alternate "EBC_SDDO4" bidirectional line)
+					(alternate "GPIO3_D2" bidirectional line)
+					(alternate "SDMMC2_CMD_M0" bidirectional line)
+					(alternate "VOP_BT656_D4_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -33.02 0)
+					(length 3.81)
+					(name "GPIO0_C6/PWM7_IR/SPI0_CS0_M0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_C6" bidirectional line)
+					(alternate "PWM7_IR" bidirectional line)
+					(alternate "SPI0_CS0_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -55.88 180)
+					(length 3.81)
+					(name "GPIO4_A7/SPI3_CS1_M0/I2S1_LRCK_RX_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAM_CLKOUT0" bidirectional line)
+					(alternate "EBC_SDCE1" bidirectional line)
+					(alternate "GMAC1_RXD0_M1" bidirectional line)
+					(alternate "GPIO4_A7" bidirectional line)
+					(alternate "SPI3_CS1_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -30.48 0)
+					(length 3.81)
+					(name "GPIO0_C5/PWM6/SPI0_MISO_M0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_C5" bidirectional line)
+					(alternate "PWM6" bidirectional line)
+					(alternate "SPI0_MISO_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -73.66 180)
+					(length 3.81)
+					(name "GPIO4_C0/CIF_CLKOUT/EBC_GDCLK/PWM11_IR_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CIF_CLKOUT" bidirectional line)
+					(alternate "EBC_GDCLK" bidirectional line)
+					(alternate "GPIO4_C0" bidirectional line)
+					(alternate "PWM11_IR_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -60.96 180)
+					(length 3.81)
+					(name "GPIO4_B1/I2S1_SDO2_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EBC_SDCE3" bidirectional line)
+					(alternate "GMAC1_RXDV_CRS_M1" bidirectional line)
+					(alternate "GPIO4_B1" bidirectional line)
+					(alternate "ISP_PRELIGHT_TRIG" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -71.12 180)
+					(length 3.81)
+					(name "GPIO4_B5/I2C2_SCL_M1/EBC_SDSHR/I2S1_SDO3_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EBC_SDSHR" bidirectional line)
+					(alternate "GPIO4_B5" bidirectional line)
+					(alternate "I2S1_SDO3_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -68.58 180)
+					(length 3.81)
+					(name "GPIO4_B4/I2C2_SDA_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EBC_GDSP" bidirectional line)
+					(alternate "GPIO4_B4" bidirectional line)
+					(alternate "ISP_FLASH_TRIGIN" bidirectional line)
+					(alternate "VOP_BT656_CLK_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -66.04 180)
+					(length 3.81)
+					(name "GPIO4_B3/I2C4_SCL_M0/SPI3_CLK_M0/I2S2_SDO_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EBC_GDOE" bidirectional line)
+					(alternate "ETH1_REFCLKO_25M_M1" bidirectional line)
+					(alternate "GPIO4_B3" bidirectional line)
+					(alternate "I2C4_SCL_M0" bidirectional line)
+					(alternate "I2S2_SDO_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -53.34 180)
+					(length 3.81)
+					(name "GPIO4_A6/SPI3_CS0_M0/I2S1_SCLK_RX_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EBC_SDCE0" bidirectional line)
+					(alternate "GMAC1_TXEN_M1" bidirectional line)
+					(alternate "GPIO4_A6" bidirectional line)
+					(alternate "I2S1_SCLK_RX_M1" bidirectional line)
+					(alternate "ISP_FLASHTRIGOUT" bidirectional line)
+					(alternate "SPI3_CS0_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -58.42 180)
+					(length 3.81)
+					(name "GPIO4_B0/SPI3_MISO_M0/I2S1_SDO1_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAM_CLKOUT1" bidirectional line)
+					(alternate "EBC_SDCE2" bidirectional line)
+					(alternate "GMAC1_RXD1_M1" bidirectional line)
+					(alternate "GPIO4_B0" bidirectional line)
+					(alternate "I2S1_SDO1_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -15.24 180)
+					(length 3.81)
+					(name "GPIO3_C6/I2S1_MCLK_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CIF_D0" bidirectional line)
+					(alternate "EBC_SDDO0" bidirectional line)
+					(alternate "GPIO3_C6" bidirectional line)
+					(alternate "SDMMC2_D0_M0" bidirectional line)
+					(alternate "VOP_BT656_D0_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -63.5 180)
+					(length 3.81)
+					(name "GPIO4_B2/I2C4_SDA_M0/SPI3_MOSI_M0/I2S2_SDI_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EBC_VCOM" bidirectional line)
+					(alternate "GMAC1_RXER_M1" bidirectional line)
+					(alternate "GPIO4_B2" bidirectional line)
+					(alternate "I2C4_SDA_M0" bidirectional line)
+					(alternate "I2S2_SDI_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -27.94 180)
+					(length 3.81)
+					(name "GPIO3_D3/I2S1_SDI1_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CIF_D5" bidirectional line)
+					(alternate "EBC_SDDO5" bidirectional line)
+					(alternate "GPIO3_D3" bidirectional line)
+					(alternate "SDMMC2_CLK_M0" bidirectional line)
+					(alternate "VOP_BT656_D5_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -25.4 0)
+					(length 3.81)
+					(name "GPIO0_C3/PWM4/VOP_PWM_M0/MCU_JTAG_TRSTn"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_C3" bidirectional line)
+					(alternate "MCU_JTAG_TRSTn" bidirectional line)
+					(alternate "PWM4" bidirectional line)
+					(alternate "VOP_PWM_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -30.48 180)
+					(length 3.81)
+					(name "GPIO3_D4/I2S1_SDI2_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CIF_D6" bidirectional line)
+					(alternate "EBC_SDDO6" bidirectional line)
+					(alternate "GPIO3_D4" bidirectional line)
+					(alternate "SDMMC2_DET_M0" bidirectional line)
+					(alternate "VOP_BT656_D6_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -17.78 0)
+					(length 3.81)
+					(name "GPIO0_B7/PWM0_M0/CPUAVS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CPUAVS" bidirectional line)
+					(alternate "GPIO0_B7" bidirectional line)
+					(alternate "PWM0_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -17.78 180)
+					(length 3.81)
+					(name "GPIO3_C7/I2S1_SCLK_TX_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CIF_D1" bidirectional line)
+					(alternate "EBC_SDDO1" bidirectional line)
+					(alternate "GPIO3_C7" bidirectional line)
+					(alternate "SDMMC2_D1_M0" bidirectional line)
+					(alternate "VOP_BT656_D1_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -35.56 0)
+					(length 3.81)
+					(name "GPIO0_C7/HDMITX_CEC_M1/PWM0_M1/UART0_CTSn"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_C7" bidirectional line)
+					(alternate "HDMITX_CEC_M1" bidirectional line)
+					(alternate "PWM0_M1" bidirectional line)
+					(alternate "UART0_CTSn" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -38.1 0)
+					(length 3.81)
+					(name "GPIO0_D0/UART2_RX_M0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_D0" bidirectional line)
+					(alternate "UART2_RX_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 86.36 -33.02 180)
+					(length 3.81)
+					(name "GPIO3_D5/I2S1_SDI3_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CIF_D7" bidirectional line)
+					(alternate "EBC_SDDO7" bidirectional line)
+					(alternate "GPIO3_D5" bidirectional line)
+					(alternate "SDMMC2_PWREN_M0" bidirectional line)
+					(alternate "VOP_BT656_D7_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -40.64 0)
+					(length 3.81)
+					(name "GPIO0_D1/UART2_TX_M0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO0_D1" bidirectional line)
+					(alternate "UART2_TX_M0" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -86.36 -12.7 0)
@@ -2601,547 +3119,44 @@
 					(alternate "SPI0_MOSI_M0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -86.36 -17.78 0)
+					(at -86.36 -2.54 0)
 					(length 3.81)
-					(name "GPIO0_B7/PWM0_M0/CPUAVS"
+					(name "GPIO0_B1/I2C0_SCL"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "48"
+					(number "80"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CPUAVS" bidirectional line)
-					(alternate "GPIO0_B7" bidirectional line)
-					(alternate "PWM0_M0" bidirectional line)
+					(alternate "GPIO0_B1" bidirectional line)
+					(alternate "I2C0_SCL" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -86.36 -20.32 0)
+					(at -86.36 -5.08 0)
 					(length 3.81)
-					(name "GPIO0_C1/PWM2_M0/NPUAVS/UART0_TX/MCU_JTAG_TDI"
+					(name "GPIO0_B2/I2C0_SDA"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "293"
+					(number "82"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GPIO0_C1" bidirectional line)
-					(alternate "MCU_JTAG_TDI" bidirectional line)
-					(alternate "NPUAVS" bidirectional line)
-					(alternate "PWM2_M0" bidirectional line)
-					(alternate "UART0_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -22.86 0)
-					(length 3.81)
-					(name "GPIO0_C2/PWM3_IR/EDP_HPDIN_M1/MCU_JTAG_TMS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "EDP_HPDIN_M1" bidirectional line)
-					(alternate "GPIO0_C2" bidirectional line)
-					(alternate "MCU_JTAG_TMS" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -25.4 0)
-					(length 3.81)
-					(name "GPIO0_C3/PWM4/VOP_PWM_M0/MCU_JTAG_TRSTn"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_C3" bidirectional line)
-					(alternate "MCU_JTAG_TRSTn" bidirectional line)
-					(alternate "PWM4" bidirectional line)
-					(alternate "VOP_PWM_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -27.94 0)
-					(length 3.81)
-					(name "GPIO0_C4/PWM5/SPI0_CS1_M0/UART0_RTSn"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "295"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_C4" bidirectional line)
-					(alternate "PWM5" bidirectional line)
-					(alternate "SPI0_CS1_M0" bidirectional line)
-					(alternate "UART0_RTSn" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -30.48 0)
-					(length 3.81)
-					(name "GPIO0_C5/PWM6/SPI0_MISO_M0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_C5" bidirectional line)
-					(alternate "PWM6" bidirectional line)
-					(alternate "SPI0_MISO_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -33.02 0)
-					(length 3.81)
-					(name "GPIO0_C6/PWM7_IR/SPI0_CS0_M0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_C6" bidirectional line)
-					(alternate "PWM7_IR" bidirectional line)
-					(alternate "SPI0_CS0_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -35.56 0)
-					(length 3.81)
-					(name "GPIO0_C7/HDMITX_CEC_M1/PWM0_M1/UART0_CTSn"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_C7" bidirectional line)
-					(alternate "HDMITX_CEC_M1" bidirectional line)
-					(alternate "PWM0_M1" bidirectional line)
-					(alternate "UART0_CTSn" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -38.1 0)
-					(length 3.81)
-					(name "GPIO0_D0/UART2_RX_M0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_D0" bidirectional line)
-					(alternate "UART2_RX_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -40.64 0)
-					(length 3.81)
-					(name "GPIO0_D1/UART2_TX_M0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "55"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_D1" bidirectional line)
-					(alternate "UART2_TX_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -43.18 0)
-					(length 3.81)
-					(name "GPIO0_D5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "218"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_D5" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -45.72 0)
-					(length 3.81)
-					(name "GPIO0_D6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "220"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_D6" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -50.8 0)
-					(length 3.81)
-					(name "GPIO1_A0/I2C3_SDA_M0/UART3_RX_M0/AUDIOPWM_LOUT_P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "246"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "AUDIOPWM_LOUT_P" bidirectional line)
-					(alternate "GPIO1_A0" bidirectional line)
-					(alternate "I2C3_SDA_M0" bidirectional line)
-					(alternate "UART3_RX_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -53.34 0)
-					(length 3.81)
-					(name "GPIO1_A1/I2C3_SCL_M0/UART3_TX_M0/AUDIOPWM_LOUT_N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "244"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "AUDIOPWM_LOUT_N" bidirectional line)
-					(alternate "GPIO1_A1" bidirectional line)
-					(alternate "I2C3_SCL_M0" bidirectional line)
-					(alternate "UART3_TX_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -55.88 0)
-					(length 3.81)
-					(name "GPIO1_A4/I2S1_SCLK_RX_M0/UART4_RX_M0/PDM_CLK1_M0/SPDIF_TX_M0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "240"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO1_A4" bidirectional line)
-					(alternate "I2S1_SCLK_RX_M0" bidirectional line)
-					(alternate "SPDIF_TX_M0" bidirectional line)
-					(alternate "UART4_RX_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -58.42 0)
-					(length 3.81)
-					(name "GPIO1_B1/I2S1_SDO2_M0/I2S1_SDI2_M0/PDM_SDI2_M0/PCIE20_WAKEn_M2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "238"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO1_B1" bidirectional line)
-					(alternate "I2S1_SDI2_M0" bidirectional line)
-					(alternate "I2S1_SDO2_M0" bidirectional line)
-					(alternate "PCIE20_WAKEn_M2" bidirectional line)
-					(alternate "PDM_SDI2_M0" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -86.36 -63.5 0)
-					(length 3.81)
-					(name "GPIO2_C6/CLK32K_OUT1/UART8_RX_M0/SPI1_CS1_M0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "224"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "CLK32K_OUT1" bidirectional line)
-					(alternate "SPI1_CS1_M0" bidirectional line)
-					(alternate "UART8_RX_M0" bidirectional line)
-				)
-				(pin passive line
-					(at -86.36 -68.58 0)
-					(length 3.81)
-					(name "SARADC_IN3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "214"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "SARADC_VIN3" bidirectional line)
-				)
-				(pin passive line
-					(at -86.36 -71.12 0)
-					(length 3.81)
-					(name "SARADC_VIN1_HW_ID"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "228"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "SARADC_VIN1" bidirectional line)
-				)
-				(pin passive line
-					(at -86.36 -73.66 0)
-					(length 3.81)
-					(name "SARADC_VIN2_HP_HOOK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "230"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -76.2 0)
-					(length 3.81)
-					(name "HPL_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "250"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -78.74 0)
-					(length 3.81)
-					(name "HPR_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "254"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -81.28 0)
-					(length 3.81)
-					(name "HP_SNS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "252"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -83.82 0)
-					(length 3.81)
-					(name "SPKP_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "260"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -86.36 0)
-					(length 3.81)
-					(name "SPKN_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "258"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -88.9 0)
-					(length 3.81)
-					(name "MIC1_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "264"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -86.36 -91.44 0)
-					(length 3.81)
-					(name "MIC2_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "266"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
+					(alternate "GPIO0_B2" bidirectional line)
+					(alternate "I2C0_SDA" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 86.36 -2.54 180)
@@ -3252,189 +3267,381 @@
 					(alternate "UART5_RX_M1" bidirectional line)
 					(alternate "VOP_BT1120_D15" bidirectional line)
 				)
-				(pin bidirectional line
-					(at 86.36 -15.24 180)
+				(pin passive line
+					(at -86.36 -68.58 0)
 					(length 3.81)
-					(name "GPIO3_C6/I2S1_MCLK_M1"
+					(name "SARADC_IN3"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "41"
+					(number "214"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D0" bidirectional line)
-					(alternate "EBC_SDDO0" bidirectional line)
-					(alternate "GPIO3_C6" bidirectional line)
-					(alternate "SDMMC2_D0_M0" bidirectional line)
-					(alternate "VOP_BT656_D0_M1" bidirectional line)
+					(alternate "SARADC_VIN3" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -17.78 180)
+					(at -86.36 -43.18 0)
 					(length 3.81)
-					(name "GPIO3_C7/I2S1_SCLK_TX_M1"
+					(name "GPIO0_D5"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "49"
+					(number "218"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D1" bidirectional line)
-					(alternate "EBC_SDDO1" bidirectional line)
-					(alternate "GPIO3_C7" bidirectional line)
-					(alternate "SDMMC2_D1_M0" bidirectional line)
-					(alternate "VOP_BT656_D1_M1" bidirectional line)
+					(alternate "GPIO0_D5" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -20.32 180)
+					(at -86.36 -45.72 0)
 					(length 3.81)
-					(name "GPIO3_D0/I2S1_LRCK_TX_M1"
+					(name "GPIO0_D6"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "26"
+					(number "220"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D2" bidirectional line)
-					(alternate "EBC_SDDO2" bidirectional line)
-					(alternate "GPIO3_D0" bidirectional line)
-					(alternate "SDMMC2_D2_M0" bidirectional line)
-					(alternate "VOP_BT656_D2_M1" bidirectional line)
+					(alternate "GPIO0_D6" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -22.86 180)
+					(at -86.36 -63.5 0)
 					(length 3.81)
-					(name "GPIO3_D1/I2S1_SDO0_M1"
+					(name "GPIO2_C6/CLK32K_OUT1/UART8_RX_M0/SPI1_CS1_M0"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "25"
+					(number "224"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D3" bidirectional line)
-					(alternate "EBC_SDDO3" bidirectional line)
-					(alternate "GPIO3_D1" bidirectional line)
-					(alternate "SDMMC2_D3_M0" bidirectional line)
-					(alternate "VOP_BT656_D3_M1" bidirectional line)
+					(alternate "CLK32K_OUT1" bidirectional line)
+					(alternate "SPI1_CS1_M0" bidirectional line)
+					(alternate "UART8_RX_M0" bidirectional line)
+				)
+				(pin passive line
+					(at -86.36 -71.12 0)
+					(length 3.81)
+					(name "SARADC_VIN1_HW_ID"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "228"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "SARADC_VIN1" bidirectional line)
+				)
+				(pin passive line
+					(at -86.36 -73.66 0)
+					(length 3.81)
+					(name "SARADC_VIN2_HP_HOOK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "230"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin bidirectional line
-					(at 86.36 -25.4 180)
+					(at 86.36 -78.74 180)
 					(length 3.81)
-					(name "GPIO3_D2/I2S1_SDI0_M1"
+					(name "GPIO4_C6/PWM13_M1/SPI3_CS0_M1/UART9_RX_M1/I2S3_SDI_M1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "27"
+					(number "236"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D4" bidirectional line)
-					(alternate "EBC_SDDO4" bidirectional line)
-					(alternate "GPIO3_D2" bidirectional line)
-					(alternate "SDMMC2_CMD_M0" bidirectional line)
-					(alternate "VOP_BT656_D4_M1" bidirectional line)
+					(alternate "GPIO4_C6" bidirectional line)
+					(alternate "I2S3_SDI_M1" bidirectional line)
+					(alternate "PWM13_M1" bidirectional line)
+					(alternate "SATA0_ACT_LED" bidirectional line)
+					(alternate "SPI3_CS0_M1" bidirectional line)
+					(alternate "UART9_RX_M1" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -27.94 180)
+					(at -86.36 -58.42 0)
 					(length 3.81)
-					(name "GPIO3_D3/I2S1_SDI1_M1"
+					(name "GPIO1_B1/I2S1_SDO2_M0/I2S1_SDI2_M0/PDM_SDI2_M0/PCIE20_WAKEn_M2"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "45"
+					(number "238"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D5" bidirectional line)
-					(alternate "EBC_SDDO5" bidirectional line)
-					(alternate "GPIO3_D3" bidirectional line)
-					(alternate "SDMMC2_CLK_M0" bidirectional line)
-					(alternate "VOP_BT656_D5_M1" bidirectional line)
+					(alternate "GPIO1_B1" bidirectional line)
+					(alternate "I2S1_SDI2_M0" bidirectional line)
+					(alternate "I2S1_SDO2_M0" bidirectional line)
+					(alternate "PCIE20_WAKEn_M2" bidirectional line)
+					(alternate "PDM_SDI2_M0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -30.48 180)
+					(at -86.36 -55.88 0)
 					(length 3.81)
-					(name "GPIO3_D4/I2S1_SDI2_M1"
+					(name "GPIO1_A4/I2S1_SCLK_RX_M0/UART4_RX_M0/PDM_CLK1_M0/SPDIF_TX_M0"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "47"
+					(number "240"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D6" bidirectional line)
-					(alternate "EBC_SDDO6" bidirectional line)
-					(alternate "GPIO3_D4" bidirectional line)
-					(alternate "SDMMC2_DET_M0" bidirectional line)
-					(alternate "VOP_BT656_D6_M1" bidirectional line)
+					(alternate "GPIO1_A4" bidirectional line)
+					(alternate "I2S1_SCLK_RX_M0" bidirectional line)
+					(alternate "SPDIF_TX_M0" bidirectional line)
+					(alternate "UART4_RX_M0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -33.02 180)
+					(at -86.36 -53.34 0)
 					(length 3.81)
-					(name "GPIO3_D5/I2S1_SDI3_M1"
+					(name "GPIO1_A1/I2C3_SCL_M0/UART3_TX_M0/AUDIOPWM_LOUT_N"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "54"
+					(number "244"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CIF_D7" bidirectional line)
-					(alternate "EBC_SDDO7" bidirectional line)
-					(alternate "GPIO3_D5" bidirectional line)
-					(alternate "SDMMC2_PWREN_M0" bidirectional line)
-					(alternate "VOP_BT656_D7_M1" bidirectional line)
+					(alternate "AUDIOPWM_LOUT_N" bidirectional line)
+					(alternate "GPIO1_A1" bidirectional line)
+					(alternate "I2C3_SCL_M0" bidirectional line)
+					(alternate "UART3_TX_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -86.36 -50.8 0)
+					(length 3.81)
+					(name "GPIO1_A0/I2C3_SDA_M0/UART3_RX_M0/AUDIOPWM_LOUT_P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "246"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIOPWM_LOUT_P" bidirectional line)
+					(alternate "GPIO1_A0" bidirectional line)
+					(alternate "I2C3_SDA_M0" bidirectional line)
+					(alternate "UART3_RX_M0" bidirectional line)
+				)
+				(pin passive line
+					(at -86.36 -76.2 0)
+					(length 3.81)
+					(name "HPL_OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "250"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -86.36 -81.28 0)
+					(length 3.81)
+					(name "HP_SNS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "252"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -86.36 -78.74 0)
+					(length 3.81)
+					(name "HPR_OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "254"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -86.36 -86.36 0)
+					(length 3.81)
+					(name "SPKN_OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "258"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -86.36 -83.82 0)
+					(length 3.81)
+					(name "SPKP_OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "260"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -86.36 -88.9 0)
+					(length 3.81)
+					(name "MIC1_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "264"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -86.36 -91.44 0)
+					(length 3.81)
+					(name "MIC2_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "266"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 86.36 -76.2 180)
+					(length 3.81)
+					(name "GPIO4_C4/SPDIF_TX_M2/I2S3_LRCK_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "270"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "EDP_HPDIN_M0" bidirectional line)
+					(alternate "GPIO4_C4" bidirectional line)
+					(alternate "I2S3_LRCK_M1" bidirectional line)
+					(alternate "SATA2_ACT_LED" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 86.36 -35.56 180)
@@ -3574,253 +3781,92 @@
 					(alternate "UART7_RX_M2" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -53.34 180)
+					(at -86.36 -7.62 0)
 					(length 3.81)
-					(name "GPIO4_A6/SPI3_CS0_M0/I2S1_SCLK_RX_M1"
+					(name "GPIO0_B3/I2C1_SCL/MCU_JTAG_TDO"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "39"
+					(number "287"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "EBC_SDCE0" bidirectional line)
-					(alternate "GMAC1_TXEN_M1" bidirectional line)
-					(alternate "GPIO4_A6" bidirectional line)
-					(alternate "I2S1_SCLK_RX_M1" bidirectional line)
-					(alternate "ISP_FLASHTRIGOUT" bidirectional line)
-					(alternate "SPI3_CS0_M0" bidirectional line)
+					(alternate "GPIO0_B3" bidirectional line)
+					(alternate "I2C1_SCL" bidirectional line)
+					(alternate "MCU_JTAG_TDO" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -55.88 180)
+					(at -86.36 -10.16 0)
 					(length 3.81)
-					(name "GPIO4_A7/SPI3_CS1_M0/I2S1_LRCK_RX_M1"
+					(name "GPIO0_B4/I2C1_SDA/PCIE20_BUTTONRSTn/MCU_JTAG_TCK"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "29"
+					(number "289"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CAM_CLKOUT0" bidirectional line)
-					(alternate "EBC_SDCE1" bidirectional line)
-					(alternate "GMAC1_RXD0_M1" bidirectional line)
-					(alternate "GPIO4_A7" bidirectional line)
-					(alternate "SPI3_CS1_M0" bidirectional line)
+					(alternate "GPIO0_B4" bidirectional line)
+					(alternate "I2C1_SDA" bidirectional line)
+					(alternate "MCU_JTAG_TCK" bidirectional line)
+					(alternate "PCIE20_BUTTONRSTn" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -58.42 180)
+					(at -86.36 -20.32 0)
 					(length 3.81)
-					(name "GPIO4_B0/SPI3_MISO_M0/I2S1_SDO1_M1"
+					(name "GPIO0_C1/PWM2_M0/NPUAVS/UART0_TX/MCU_JTAG_TDI"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "40"
+					(number "293"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "CAM_CLKOUT1" bidirectional line)
-					(alternate "EBC_SDCE2" bidirectional line)
-					(alternate "GMAC1_RXD1_M1" bidirectional line)
-					(alternate "GPIO4_B0" bidirectional line)
-					(alternate "I2S1_SDO1_M1" bidirectional line)
+					(alternate "GPIO0_C1" bidirectional line)
+					(alternate "MCU_JTAG_TDI" bidirectional line)
+					(alternate "NPUAVS" bidirectional line)
+					(alternate "PWM2_M0" bidirectional line)
+					(alternate "UART0_TX" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 86.36 -60.96 180)
+					(at -86.36 -27.94 0)
 					(length 3.81)
-					(name "GPIO4_B1/I2S1_SDO2_M1"
+					(name "GPIO0_C4/PWM5/SPI0_CS1_M0/UART0_RTSn"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "34"
+					(number "295"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "EBC_SDCE3" bidirectional line)
-					(alternate "GMAC1_RXDV_CRS_M1" bidirectional line)
-					(alternate "GPIO4_B1" bidirectional line)
-					(alternate "ISP_PRELIGHT_TRIG" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -63.5 180)
-					(length 3.81)
-					(name "GPIO4_B2/I2C4_SDA_M0/SPI3_MOSI_M0/I2S2_SDI_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "EBC_VCOM" bidirectional line)
-					(alternate "GMAC1_RXER_M1" bidirectional line)
-					(alternate "GPIO4_B2" bidirectional line)
-					(alternate "I2C4_SDA_M0" bidirectional line)
-					(alternate "I2S2_SDI_M1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -66.04 180)
-					(length 3.81)
-					(name "GPIO4_B3/I2C4_SCL_M0/SPI3_CLK_M0/I2S2_SDO_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "EBC_GDOE" bidirectional line)
-					(alternate "ETH1_REFCLKO_25M_M1" bidirectional line)
-					(alternate "GPIO4_B3" bidirectional line)
-					(alternate "I2C4_SCL_M0" bidirectional line)
-					(alternate "I2S2_SDO_M1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -68.58 180)
-					(length 3.81)
-					(name "GPIO4_B4/I2C2_SDA_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "EBC_GDSP" bidirectional line)
-					(alternate "GPIO4_B4" bidirectional line)
-					(alternate "ISP_FLASH_TRIGIN" bidirectional line)
-					(alternate "VOP_BT656_CLK_M1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -71.12 180)
-					(length 3.81)
-					(name "GPIO4_B5/I2C2_SCL_M1/EBC_SDSHR/I2S1_SDO3_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "EBC_SDSHR" bidirectional line)
-					(alternate "GPIO4_B5" bidirectional line)
-					(alternate "I2S1_SDO3_M1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -73.66 180)
-					(length 3.81)
-					(name "GPIO4_C0/CIF_CLKOUT/EBC_GDCLK/PWM11_IR_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "CIF_CLKOUT" bidirectional line)
-					(alternate "EBC_GDCLK" bidirectional line)
-					(alternate "GPIO4_C0" bidirectional line)
-					(alternate "PWM11_IR_M1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -76.2 180)
-					(length 3.81)
-					(name "GPIO4_C4/SPDIF_TX_M2/I2S3_LRCK_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "270"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "EDP_HPDIN_M0" bidirectional line)
-					(alternate "GPIO4_C4" bidirectional line)
-					(alternate "I2S3_LRCK_M1" bidirectional line)
-					(alternate "SATA2_ACT_LED" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 86.36 -78.74 180)
-					(length 3.81)
-					(name "GPIO4_C6/PWM13_M1/SPI3_CS0_M1/UART9_RX_M1/I2S3_SDI_M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "236"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO4_C6" bidirectional line)
-					(alternate "I2S3_SDI_M1" bidirectional line)
-					(alternate "PWM13_M1" bidirectional line)
-					(alternate "SATA0_ACT_LED" bidirectional line)
-					(alternate "SPI3_CS0_M1" bidirectional line)
-					(alternate "UART9_RX_M1" bidirectional line)
+					(alternate "GPIO0_C4" bidirectional line)
+					(alternate "PWM5" bidirectional line)
+					(alternate "SPI0_CS1_M0" bidirectional line)
+					(alternate "UART0_RTSn" bidirectional line)
 				)
 			)
 			(symbol "Radxa_CM3_4_1"
@@ -3856,6 +3902,27 @@
 					(alternate "GPIO2_A2" bidirectional line)
 					(alternate "TEST_CLKOUT" bidirectional line)
 					(alternate "UART5_TX_M0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -22.86 -15.24 0)
+					(length 3.81)
+					(name "SDMMC0_D3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ARM_JTAG_TMS" bidirectional line)
+					(alternate "GPIO2_A0" bidirectional line)
+					(alternate "UART5_RTSn_M0" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -22.86 -5.08 0)
@@ -3944,25 +4011,26 @@
 					(alternate "UART5_CTSn_M0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -22.86 -15.24 0)
+					(at 22.86 -5.08 180)
 					(length 3.81)
-					(name "SDMMC0_D3"
+					(name "SDMMC_PWREN"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "61"
+					(number "75"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "ARM_JTAG_TMS" bidirectional line)
-					(alternate "GPIO2_A0" bidirectional line)
-					(alternate "UART5_RTSn_M0" bidirectional line)
+					(alternate "GPIO0_A5" bidirectional line)
+					(alternate "PCIE20_CLKREQn_M0" bidirectional line)
+					(alternate "SATA_MP_SWITCH" bidirectional line)
+					(alternate "SDMMC0_PWREN" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 22.86 -2.54 180)
@@ -3985,28 +4053,6 @@
 					(alternate "SATA_CP_DET" bidirectional line)
 					(alternate "SDMMC0_DET" bidirectional line)
 				)
-				(pin bidirectional line
-					(at 22.86 -5.08 180)
-					(length 3.81)
-					(name "SDMMC_PWREN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "75"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO0_A5" bidirectional line)
-					(alternate "PCIE20_CLKREQn_M0" bidirectional line)
-					(alternate "SATA_MP_SWITCH" bidirectional line)
-					(alternate "SDMMC0_PWREN" bidirectional line)
-				)
 			)
 			(symbol "Radxa_CM3_5_1"
 				(unit_name "Ethernet")
@@ -4022,88 +4068,16 @@
 					)
 				)
 				(pin passive line
-					(at -22.86 -2.54 0)
+					(at 22.86 -17.78 180)
 					(length 3.81)
-					(name "PHY1_LED0_Y1"
+					(name "PHY1_MDI3+"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -22.86 -5.08 0)
-					(length 3.81)
-					(name "PHY1_LED1_G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -22.86 -7.62 0)
-					(length 3.81)
-					(name "PHY1_LED2_Y"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 22.86 -2.54 180)
-					(length 3.81)
-					(name "PHY1_MDI0+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 22.86 -5.08 180)
-					(length 3.81)
-					(name "PHY1_MDI0-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4130,6 +4104,24 @@
 					)
 				)
 				(pin passive line
+					(at 22.86 -20.32 180)
+					(length 3.81)
+					(name "PHY1_MDI3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at 22.86 -10.16 180)
 					(length 3.81)
 					(name "PHY1_MDI1-"
@@ -4140,24 +4132,6 @@
 						)
 					)
 					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 22.86 -12.7 180)
-					(length 3.81)
-					(name "PHY1_MDI2+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4184,16 +4158,16 @@
 					)
 				)
 				(pin passive line
-					(at 22.86 -17.78 180)
+					(at 22.86 -5.08 180)
 					(length 3.81)
-					(name "PHY1_MDI3+"
+					(name "PHY1_MDI0-"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "3"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4202,16 +4176,88 @@
 					)
 				)
 				(pin passive line
-					(at 22.86 -20.32 180)
+					(at 22.86 -12.7 180)
 					(length 3.81)
-					(name "PHY1_MDI3-"
+					(name "PHY1_MDI2+"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "5"
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -2.54 180)
+					(length 3.81)
+					(name "PHY1_MDI0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -22.86 -7.62 0)
+					(length 3.81)
+					(name "PHY1_LED2_Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -22.86 -5.08 0)
+					(length 3.81)
+					(name "PHY1_LED1_G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -22.86 -2.54 0)
+					(length 3.81)
+					(name "PHY1_LED0_Y1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4234,16 +4280,16 @@
 					)
 				)
 				(pin passive line
-					(at -25.4 -2.54 0)
+					(at -25.4 -7.62 0)
 					(length 3.81)
-					(name "USB_OTG0_DP"
+					(name "USB_OTG0_ID"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "105"
+					(number "101"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4270,116 +4316,22 @@
 					)
 				)
 				(pin passive line
-					(at -25.4 -7.62 0)
+					(at -25.4 -2.54 0)
 					(length 3.81)
-					(name "USB_OTG0_ID"
+					(name "USB_OTG0_DP"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "101"
+					(number "105"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-				)
-				(pin passive line
-					(at -25.4 -10.16 0)
-					(length 3.81)
-					(name "USB_OTG0_VBUSDET"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "297"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -25.4 -15.24 0)
-					(length 3.81)
-					(name "USB2_HOST2_DP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "263"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "USB_HOST2_DP" bidirectional line)
-				)
-				(pin passive line
-					(at -25.4 -17.78 0)
-					(length 3.81)
-					(name "USB2_HOST2_DM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "265"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "USB_HOST2_DM" bidirectional line)
-				)
-				(pin passive line
-					(at -25.4 -22.86 0)
-					(length 3.81)
-					(name "USB2_HOST3_DP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "269"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "USB_HOST3_DP" bidirectional line)
-				)
-				(pin passive line
-					(at -25.4 -25.4 0)
-					(length 3.81)
-					(name "USB2_HOST3_DM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "271"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "USB_HOST3_DM" bidirectional line)
 				)
 				(pin passive line
 					(at 25.4 -2.54 180)
@@ -4496,6 +4448,100 @@
 					)
 					(alternate "SATA1_RXN" bidirectional line)
 				)
+				(pin passive line
+					(at -25.4 -15.24 0)
+					(length 3.81)
+					(name "USB2_HOST2_DP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "263"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "USB_HOST2_DP" bidirectional line)
+				)
+				(pin passive line
+					(at -25.4 -17.78 0)
+					(length 3.81)
+					(name "USB2_HOST2_DM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "265"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "USB_HOST2_DM" bidirectional line)
+				)
+				(pin passive line
+					(at -25.4 -22.86 0)
+					(length 3.81)
+					(name "USB2_HOST3_DP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "269"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "USB_HOST3_DP" bidirectional line)
+				)
+				(pin passive line
+					(at -25.4 -25.4 0)
+					(length 3.81)
+					(name "USB2_HOST3_DM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "271"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "USB_HOST3_DM" bidirectional line)
+				)
+				(pin passive line
+					(at -25.4 -10.16 0)
+					(length 3.81)
+					(name "USB_OTG0_VBUSDET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "297"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "Radxa_CM3_7_1"
 				(unit_name "PCIe")
@@ -4593,44 +4639,6 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 -7.62 180)
-					(length 3.81)
-					(name "PCIE20_TXP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "122"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "SATA2_TXP" bidirectional line)
-				)
-				(pin passive line
-					(at 27.94 -10.16 180)
-					(length 3.81)
-					(name "PCIE20_TXN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "124"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "SATA2_TXN" bidirectional line)
-				)
-				(pin passive line
 					(at 27.94 -12.7 180)
 					(length 3.81)
 					(name "PCIE20_RXP"
@@ -4667,6 +4675,44 @@
 						)
 					)
 					(alternate "SATA2_RXN" bidirectional line)
+				)
+				(pin passive line
+					(at 27.94 -7.62 180)
+					(length 3.81)
+					(name "PCIE20_TXP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "122"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "SATA2_TXP" bidirectional line)
+				)
+				(pin passive line
+					(at 27.94 -10.16 180)
+					(length 3.81)
+					(name "PCIE20_TXN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "124"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "SATA2_TXN" bidirectional line)
 				)
 			)
 			(symbol "Radxa_CM3_8_1"
@@ -4707,34 +4753,16 @@
 					(alternate "UART1_CTSn_M1" bidirectional line)
 				)
 				(pin passive line
-					(at 27.94 -2.54 180)
+					(at 27.94 -10.16 180)
 					(length 3.81)
-					(name "MIPI_CSI_RX_CLK0P"
+					(name "MIPI_CSI_RX_D0N"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "129"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 27.94 -5.08 180)
-					(length 3.81)
-					(name "MIPI_CSI_RX_CLK0N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "127"
+					(number "115"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4761,22 +4789,23 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 -10.16 180)
+					(at 27.94 -15.24 180)
 					(length 3.81)
-					(name "MIPI_CSI_RX_D0N"
+					(name "MIPI_CSI_RX_D1N"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "115"
+					(number "121"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
+					(alternate "--" bidirectional line)
 				)
 				(pin passive line
 					(at 27.94 -12.7 180)
@@ -4798,71 +4827,16 @@
 					(alternate "--" bidirectional line)
 				)
 				(pin passive line
-					(at 27.94 -15.24 180)
+					(at 27.94 -5.08 180)
 					(length 3.81)
-					(name "MIPI_CSI_RX_D1N"
+					(name "MIPI_CSI_RX_CLK0N"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "121"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "--" bidirectional line)
-				)
-				(pin passive line
-					(at 27.94 -20.32 180)
-					(length 3.81)
-					(name "MIPI_CSI_RX_CLK1P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "142"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 27.94 -22.86 180)
-					(length 3.81)
-					(name "MIPI_CSI_RX_CLK1N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "140"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 27.94 -25.4 180)
-					(length 3.81)
-					(name "MIPI_CSI_RX_D2P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "130"
+					(number "127"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4889,16 +4863,34 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 -30.48 180)
+					(at 27.94 -2.54 180)
 					(length 3.81)
-					(name "MIPI_CSI_RX_D3P"
+					(name "MIPI_CSI_RX_CLK0P"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "136"
+					(number "129"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -25.4 180)
+					(length 3.81)
+					(name "MIPI_CSI_RX_D2P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "130"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4924,6 +4916,60 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 27.94 -30.48 180)
+					(length 3.81)
+					(name "MIPI_CSI_RX_D3P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "136"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -22.86 180)
+					(length 3.81)
+					(name "MIPI_CSI_RX_CLK1N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "140"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -20.32 180)
+					(length 3.81)
+					(name "MIPI_CSI_RX_CLK1P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "142"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "Radxa_CM3_9_1"
 				(unit_name "Display")
@@ -4937,581 +4983,6 @@
 					(fill
 						(type background)
 					)
-				)
-				(pin passive line
-					(at -40.64 -2.54 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_CLKP/LVDS_TX0_CLKP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "171"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_CLKP" bidirectional line)
-					(alternate "MIPI_DSI_TX0_CLKP" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -5.08 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_CLKN/LVDS_TX0_CLKN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "169"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_CLKN" bidirectional line)
-					(alternate "MIPI_DSI_TX0_CLKN" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -7.62 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D0P/LVDS_TX0_D0P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "159"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D0P" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D0P" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -10.16 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D0N/LVDS_TX0_D0N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "157"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D0N" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D0N" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -12.7 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D1P/LVDS_TX0_D1P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "165"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D1P" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D1P" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -15.24 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D1N/LVDS_TX0_D1N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "163"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D1N" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D1N" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -17.78 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D2P/LVDS_TX0_D2P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "205"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D2P" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D2P" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -20.32 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D2N/LVDS_TX0_D2N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "203"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D2N" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D2N" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -22.86 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D3P/LVDS_TX0_D3P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "211"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D3P" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D3P" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -25.4 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX0_D3N/LVDS_TX0_D3N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "209"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "LVDS_TX0_D3N" bidirectional line)
-					(alternate "MIPI_DSI_TX0_D3N" bidirectional line)
-				)
-				(pin passive line
-					(at -40.64 -30.48 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_CLKP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "189"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -33.02 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_CLKN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "187"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -35.56 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D0P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "177"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -38.1 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D0N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "175"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -40.64 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D1P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "183"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -43.18 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D1N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "181"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -45.72 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D2P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "195"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -48.26 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D2N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "193"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -50.8 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D3P"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "196"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -40.64 -53.34 0)
-					(length 3.81)
-					(name "MIPI_DSI_TX1_D3N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "194"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 40.64 -2.54 180)
-					(length 3.81)
-					(name "HDMI_TXCLKP_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "188"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_CLKP" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -5.08 180)
-					(length 3.81)
-					(name "HDMI_TXCLKN_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "190"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_CLKN" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -7.62 180)
-					(length 3.81)
-					(name "HDMI_TX0P_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "182"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_D0P" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -10.16 180)
-					(length 3.81)
-					(name "HDMI_TX0N_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "184"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_D0N" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -12.7 180)
-					(length 3.81)
-					(name "HDMI_TX1P_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "176"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_D1P" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -15.24 180)
-					(length 3.81)
-					(name "HDMI_TX1N_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "178"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_D1N" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -17.78 180)
-					(length 3.81)
-					(name "HDMI_TX2P_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "170"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "--" bidirectional line)
-					(alternate "HDMI_TX_D2P" bidirectional line)
-				)
-				(pin passive line
-					(at 40.64 -20.32 180)
-					(length 3.81)
-					(name "HDMI_TX2N_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "172"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HDMI_TX_D2N" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 40.64 -22.86 180)
-					(length 3.81)
-					(name "HDMI_TXDDC_SCL_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "200"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO4_C7" bidirectional line)
-					(alternate "HDMITX_SCL" bidirectional line)
-					(alternate "I2C5_SCL_M1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 40.64 -25.4 180)
-					(length 3.81)
-					(name "HDMI_TXDDC_SDA_PORT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "199"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GPIO4_D0" bidirectional line)
-					(alternate "HDMITX_SDA" bidirectional line)
-					(alternate "I2C5_SDA_M1" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 40.64 -27.94 180)
@@ -5552,6 +5023,581 @@
 						)
 					)
 					(alternate "HDMI_TX_HPDIN" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -10.16 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D0N/LVDS_TX0_D0N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "157"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D0N" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D0N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -7.62 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D0P/LVDS_TX0_D0P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "159"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D0P" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D0P" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -15.24 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D1N/LVDS_TX0_D1N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "163"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D1N" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D1N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -12.7 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D1P/LVDS_TX0_D1P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "165"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D1P" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D1P" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -5.08 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_CLKN/LVDS_TX0_CLKN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "169"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_CLKN" bidirectional line)
+					(alternate "MIPI_DSI_TX0_CLKN" bidirectional line)
+				)
+				(pin passive line
+					(at 40.64 -17.78 180)
+					(length 3.81)
+					(name "HDMI_TX2P_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "170"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "--" bidirectional line)
+					(alternate "HDMI_TX_D2P" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -2.54 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_CLKP/LVDS_TX0_CLKP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "171"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_CLKP" bidirectional line)
+					(alternate "MIPI_DSI_TX0_CLKP" bidirectional line)
+				)
+				(pin passive line
+					(at 40.64 -20.32 180)
+					(length 3.81)
+					(name "HDMI_TX2N_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "172"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_D2N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -38.1 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D0N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "175"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -12.7 180)
+					(length 3.81)
+					(name "HDMI_TX1P_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "176"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_D1P" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -35.56 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D0P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "177"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -15.24 180)
+					(length 3.81)
+					(name "HDMI_TX1N_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "178"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_D1N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -43.18 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D1N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "181"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -7.62 180)
+					(length 3.81)
+					(name "HDMI_TX0P_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "182"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_D0P" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -40.64 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D1P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "183"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -10.16 180)
+					(length 3.81)
+					(name "HDMI_TX0N_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "184"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_D0N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -33.02 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_CLKN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "187"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -2.54 180)
+					(length 3.81)
+					(name "HDMI_TXCLKP_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "188"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_CLKP" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -30.48 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_CLKP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "189"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -5.08 180)
+					(length 3.81)
+					(name "HDMI_TXCLKN_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "190"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HDMI_TX_CLKN" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -48.26 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D2N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "193"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -40.64 -53.34 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D3N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "194"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -40.64 -45.72 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D2P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "195"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -40.64 -50.8 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX1_D3P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "196"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -25.4 180)
+					(length 3.81)
+					(name "HDMI_TXDDC_SDA_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "199"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO4_D0" bidirectional line)
+					(alternate "HDMITX_SDA" bidirectional line)
+					(alternate "I2C5_SDA_M1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 40.64 -22.86 180)
+					(length 3.81)
+					(name "HDMI_TXDDC_SCL_PORT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "200"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO4_C7" bidirectional line)
+					(alternate "HDMITX_SCL" bidirectional line)
+					(alternate "I2C5_SCL_M1" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -20.32 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D2N/LVDS_TX0_D2N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "203"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D2N" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D2N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -17.78 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D2P/LVDS_TX0_D2P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "205"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D2P" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D2P" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -25.4 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D3N/LVDS_TX0_D3N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "209"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D3N" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D3N" bidirectional line)
+				)
+				(pin passive line
+					(at -40.64 -22.86 0)
+					(length 3.81)
+					(name "MIPI_DSI_TX0_D3P/LVDS_TX0_D3P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "211"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "LVDS_TX0_D3P" bidirectional line)
+					(alternate "MIPI_DSI_TX0_D3P" bidirectional line)
 				)
 				(pin passive line
 					(at 40.64 -35.56 180)
@@ -6316,6 +6362,12 @@
 		(uuid "17a934f4-48f5-4925-aa10-d106cc377551")
 	)
 	(junction
+		(at 49.53 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3096a374-6dab-4acc-8aed-f5cc12870eea")
+	)
+	(junction
 		(at 107.95 8.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6334,6 +6386,18 @@
 		(uuid "52ad162b-ff45-47c8-86d7-adcae970f81e")
 	)
 	(junction
+		(at 53.34 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fe031b2-8784-4895-b9ee-e11188eb364e")
+	)
+	(junction
+		(at 49.53 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "989fabf1-9528-437e-a835-c10a677cc090")
+	)
+	(junction
 		(at 100.33 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6345,6 +6409,174 @@
 		(color 0 0 0 0)
 		(uuid "ce0d33a3-ff90-426a-97c2-016c9238270c")
 	)
+	(no_connect
+		(at 118.11 144.78)
+		(uuid "07dec88a-2376-46cc-8276-af015a8f10fe")
+	)
+	(no_connect
+		(at 118.11 116.84)
+		(uuid "0b1b8071-f45b-4516-b68f-511d7da4d189")
+	)
+	(no_connect
+		(at 290.83 71.12)
+		(uuid "0bbce554-d35c-4a05-8cfc-c89a080cfa8d")
+	)
+	(no_connect
+		(at 118.11 66.04)
+		(uuid "10561b46-f4f7-41aa-b372-3af91ce7cd7d")
+	)
+	(no_connect
+		(at 290.83 68.58)
+		(uuid "1901aebe-2b62-4c7a-99c7-8648ec89d159")
+	)
+	(no_connect
+		(at 118.11 78.74)
+		(uuid "1d4da34e-57c9-4419-850b-674e9b7d4971")
+	)
+	(no_connect
+		(at 118.11 99.06)
+		(uuid "1f21fb40-2ed5-42f7-b430-3092d005f555")
+	)
+	(no_connect
+		(at 118.11 147.32)
+		(uuid "21bb4e52-626a-4c4f-9d0e-6e3d5c3ce7c3")
+	)
+	(no_connect
+		(at 290.83 101.6)
+		(uuid "31a06ee5-35d5-45df-a364-d91ff2eafd52")
+	)
+	(no_connect
+		(at 118.11 132.08)
+		(uuid "34486f18-5ebf-4433-a569-cccd0af1e800")
+	)
+	(no_connect
+		(at 118.11 119.38)
+		(uuid "39f1cb8f-09b0-4099-9b64-0161e8b0132c")
+	)
+	(no_connect
+		(at 118.11 127)
+		(uuid "3b795952-34c9-4804-a10c-9e421ea5e46e")
+	)
+	(no_connect
+		(at 290.83 142.24)
+		(uuid "4250cf54-3aa2-4d81-983b-1730c0c3c6ed")
+	)
+	(no_connect
+		(at 118.11 149.86)
+		(uuid "4887ed38-4491-44c9-8e05-91bee8087c24")
+	)
+	(no_connect
+		(at 118.11 152.4)
+		(uuid "55cfec3e-7cec-47f5-8f45-b4ef9539a4c1")
+	)
+	(no_connect
+		(at 118.11 134.62)
+		(uuid "5664a66c-6ec6-471b-9659-726d9f58482c")
+	)
+	(no_connect
+		(at 290.83 66.04)
+		(uuid "679b7da5-1610-409a-a317-564c46558f0f")
+	)
+	(no_connect
+		(at 118.11 96.52)
+		(uuid "6972bfa0-4a65-4fa2-bd37-306375d575b2")
+	)
+	(no_connect
+		(at 118.11 137.16)
+		(uuid "6cbaca17-3e9e-40eb-a268-2ca0bcf4f147")
+	)
+	(no_connect
+		(at 118.11 86.36)
+		(uuid "6f112abf-4279-4b87-80c7-561bdcce8635")
+	)
+	(no_connect
+		(at 290.83 139.7)
+		(uuid "6fec21c5-822b-4809-b395-257d15bbd63c")
+	)
+	(no_connect
+		(at 290.83 114.3)
+		(uuid "75fd6a68-54af-40ce-a605-dcd9c7103ceb")
+	)
+	(no_connect
+		(at 118.11 88.9)
+		(uuid "7874c807-325e-438b-9b61-224989171cb5")
+	)
+	(no_connect
+		(at 118.11 101.6)
+		(uuid "7a29b2b3-8dd8-4a9d-9f4b-bdb50987cd5a")
+	)
+	(no_connect
+		(at 118.11 121.92)
+		(uuid "802b15d8-266d-4790-8ea1-f9957e7f9882")
+	)
+	(no_connect
+		(at 118.11 68.58)
+		(uuid "81cca3e4-5d19-48f5-bac6-e458cf53c213")
+	)
+	(no_connect
+		(at 118.11 81.28)
+		(uuid "9193d15b-275c-48eb-a728-61fe3caa7b20")
+	)
+	(no_connect
+		(at 118.11 93.98)
+		(uuid "9ef96aa1-ad25-4367-a323-627ec446efee")
+	)
+	(no_connect
+		(at 118.11 114.3)
+		(uuid "a2dc8b15-90b3-438f-b455-ba7be23fbd09")
+	)
+	(no_connect
+		(at 290.83 73.66)
+		(uuid "ad30ee0f-57fc-4274-a11e-ef0678b223be")
+	)
+	(no_connect
+		(at 290.83 99.06)
+		(uuid "b3391b29-2601-497a-b80e-268c723f6990")
+	)
+	(no_connect
+		(at 118.11 91.44)
+		(uuid "b76ecea7-71a5-4db6-acbf-cf928fbb0551")
+	)
+	(no_connect
+		(at 118.11 104.14)
+		(uuid "b8005281-c0dd-433d-bd77-29af9613fc57")
+	)
+	(no_connect
+		(at 118.11 83.82)
+		(uuid "c859f8d7-8ce6-47e4-8cd7-92509a641564")
+	)
+	(no_connect
+		(at 290.83 76.2)
+		(uuid "cad1aa55-75e9-48df-a309-df7828aebcaf")
+	)
+	(no_connect
+		(at 290.83 78.74)
+		(uuid "cbccbf57-5fc4-4cad-8c3a-a44c4d9ec972")
+	)
+	(no_connect
+		(at 118.11 109.22)
+		(uuid "cfc658a9-c9ac-4d4a-bb94-5821e5e03b12")
+	)
+	(no_connect
+		(at 118.11 139.7)
+		(uuid "daded115-2d49-401c-af8f-78e356fca9a7")
+	)
+	(no_connect
+		(at 118.11 154.94)
+		(uuid "e553b63d-ab44-414a-a911-b0686691673c")
+	)
+	(no_connect
+		(at 118.11 142.24)
+		(uuid "eaf0828e-2897-4c04-a570-6a8f7b99a5fa")
+	)
+	(no_connect
+		(at 118.11 106.68)
+		(uuid "f63063f1-5600-4a8b-9138-515193f94c4d")
+	)
+	(no_connect
+		(at 118.11 76.2)
+		(uuid "f88dcbb8-669b-4787-9f2c-002ea1f1aba0")
+	)
 	(bus_entry
 		(at 95.25 41.91)
 		(size 2.54 2.54)
@@ -6353,6 +6585,15 @@
 			(type default)
 		)
 		(uuid "09c9a4cf-37f7-44db-a1e7-d9fe2751e389")
+	)
+	(bus_entry
+		(at 306.07 86.36)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12f13ee1-4bcd-47e0-b017-288b1471544b")
 	)
 	(bus_entry
 		(at 96.52 17.78)
@@ -6373,6 +6614,24 @@
 		(uuid "4ce120c9-bf29-4c87-b3cb-ef8fe0edbdaf")
 	)
 	(bus_entry
+		(at 306.07 81.28)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4efde80d-7fdb-470f-948b-0cfe4d97e347")
+	)
+	(bus_entry
+		(at 44.45 67.31)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51828cae-69e8-496a-899e-84f24956cff3")
+	)
+	(bus_entry
 		(at 95.25 44.45)
 		(size 2.54 2.54)
 		(stroke
@@ -6380,6 +6639,44 @@
 			(type default)
 		)
 		(uuid "8b31bc68-92bf-4650-a802-fc106a6a5120")
+	)
+	(bus_entry
+		(at 306.07 83.82)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a85e639d-f648-4a24-9b4a-6a4152657faf")
+	)
+	(bus_entry
+		(at 44.45 69.85)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f27ada-7f21-458f-80e0-e9568d7db25e")
+	)
+	(wire
+		(pts
+			(xy 290.83 137.16) (xy 298.45 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0402e0f8-0ba3-44f7-abf0-9c849dda1a74")
+	)
+	(wire
+		(pts
+			(xy 46.99 72.39) (xy 49.53 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d69bc46-a28f-4eea-9daa-4055d86cacaf")
 	)
 	(wire
 		(pts
@@ -6393,6 +6690,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 121.92) (xy 298.45 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194ebf43-0b6c-4da8-8a32-4e983397103d")
+	)
+	(wire
+		(pts
 			(xy 104.14 34.29) (xy 104.14 35.56)
 		)
 		(stroke
@@ -6400,6 +6707,46 @@
 			(type default)
 		)
 		(uuid "1be8ec5e-8b6c-4eb9-a05c-87e41a543606")
+	)
+	(wire
+		(pts
+			(xy 290.83 96.52) (xy 298.45 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c413f57-7a31-4d25-9aea-513697415fff")
+	)
+	(bus
+		(pts
+			(xy 308.61 78.74) (xy 308.61 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22141d97-3377-42db-ac1d-beb5a0d466d5")
+	)
+	(wire
+		(pts
+			(xy 290.83 88.9) (xy 298.45 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e0b233-52b6-4701-9574-5d58c9ace7a6")
+	)
+	(wire
+		(pts
+			(xy 49.53 59.69) (xy 53.34 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "251fe36e-0961-4964-b1d1-1b241a4e7f97")
 	)
 	(wire
 		(pts
@@ -6463,6 +6810,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 58.42) (xy 49.53 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c135851-19d1-4e67-877e-9a99e44642bd")
+	)
+	(wire
+		(pts
 			(xy 107.95 7.62) (xy 107.95 8.89)
 		)
 		(stroke
@@ -6470,6 +6827,16 @@
 			(type default)
 		)
 		(uuid "3c163200-3d45-463b-8745-718412d1e69e")
+	)
+	(wire
+		(pts
+			(xy 290.83 124.46) (xy 298.45 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d1bbbf8-b4ab-4f19-834d-701e361af8e3")
 	)
 	(wire
 		(pts
@@ -6490,6 +6857,56 @@
 			(type default)
 		)
 		(uuid "41fa4bc9-7e8e-4a49-a443-7cf36e6ee7c1")
+	)
+	(bus
+		(pts
+			(xy 308.61 78.74) (xy 313.69 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "452e711c-640d-4848-9bc8-aa9c2036f91f")
+	)
+	(wire
+		(pts
+			(xy 290.83 127) (xy 298.45 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "456adc20-eb52-4a73-bfd9-3dc930281136")
+	)
+	(wire
+		(pts
+			(xy 49.53 59.69) (xy 49.53 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cc7f8d1-dd76-467f-8582-ab400f96bd57")
+	)
+	(wire
+		(pts
+			(xy 46.99 69.85) (xy 53.34 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f8b21ac-7534-4a4d-8f3d-65fd72a05cee")
+	)
+	(wire
+		(pts
+			(xy 290.83 106.68) (xy 298.45 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57bfd86e-cdc2-41f6-8ff8-425da42afe17")
 	)
 	(wire
 		(pts
@@ -6513,6 +6930,26 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 83.82) (xy 306.07 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a35d17-15df-4f3b-b5fc-ced4b2bd3de5")
+	)
+	(wire
+		(pts
+			(xy 290.83 81.28) (xy 306.07 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61d41343-d3ae-485e-823e-bea9585d3c1e")
+	)
+	(wire
+		(pts
 			(xy 100.33 43.18) (xy 100.33 46.99)
 		)
 		(stroke
@@ -6520,6 +6957,36 @@
 			(type default)
 		)
 		(uuid "70e1392d-5130-4ddd-8834-c097eb523ca1")
+	)
+	(wire
+		(pts
+			(xy 290.83 93.98) (xy 298.45 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "719ab02d-e5dc-47db-8fcc-f2f399deb0c3")
+	)
+	(wire
+		(pts
+			(xy 290.83 111.76) (xy 298.45 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "764032e2-75de-436a-a642-2761c2acd427")
+	)
+	(wire
+		(pts
+			(xy 118.11 73.66) (xy 110.49 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e118374-76bf-45a0-b07d-2a753adf9d35")
 	)
 	(bus
 		(pts
@@ -6530,6 +6997,36 @@
 			(type default)
 		)
 		(uuid "7f02e189-494e-44eb-acde-7e7cd042f56f")
+	)
+	(wire
+		(pts
+			(xy 53.34 68.58) (xy 53.34 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87e69d2f-f387-46fc-b1a5-81b6053ad6e8")
+	)
+	(wire
+		(pts
+			(xy 290.83 132.08) (xy 298.45 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b12d021-9f7b-4a64-98c1-d79b366544c7")
+	)
+	(wire
+		(pts
+			(xy 49.53 68.58) (xy 49.53 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ebd283-1eab-46e3-9c33-93ecee7037f6")
 	)
 	(wire
 		(pts
@@ -6563,6 +7060,36 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 116.84) (xy 298.45 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b2a9b9e-caec-4690-9ec7-8fc4f73dfb3c")
+	)
+	(wire
+		(pts
+			(xy 290.83 86.36) (xy 306.07 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0e0a77e-b768-482d-9707-f1180188525f")
+	)
+	(wire
+		(pts
+			(xy 290.83 109.22) (xy 298.45 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4171124-a519-4240-ac6e-59ee019a4fca")
+	)
+	(wire
+		(pts
 			(xy 124.46 22.86) (xy 107.95 22.86)
 		)
 		(stroke
@@ -6570,6 +7097,26 @@
 			(type default)
 		)
 		(uuid "aa48dd7d-1aa4-4318-9009-dac383a12b2a")
+	)
+	(wire
+		(pts
+			(xy 49.53 72.39) (xy 66.04 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2ca51b-7414-47ac-9776-c5241f1b6032")
+	)
+	(bus
+		(pts
+			(xy 44.45 67.31) (xy 44.45 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abda32f1-ca72-40a4-9af5-b4aa8bcbe27c")
 	)
 	(bus
 		(pts
@@ -6580,6 +7127,36 @@
 			(type default)
 		)
 		(uuid "be6a0ecb-c37d-4456-8da5-40eabb3c642a")
+	)
+	(wire
+		(pts
+			(xy 290.83 91.44) (xy 298.45 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf0b59eb-e00e-427b-a628-c4b3dd357c5f")
+	)
+	(wire
+		(pts
+			(xy 290.83 134.62) (xy 298.45 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c19ed253-f404-4721-8d8a-7f815ab11a1d")
+	)
+	(wire
+		(pts
+			(xy 53.34 69.85) (xy 66.04 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c350af02-6a91-467d-867f-e6b9c89c5c9e")
 	)
 	(wire
 		(pts
@@ -6603,6 +7180,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 71.12) (xy 110.49 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc49b95e-909d-44cd-bba4-08a87e484f2b")
+	)
+	(wire
+		(pts
 			(xy 100.33 34.29) (xy 100.33 35.56)
 		)
 		(stroke
@@ -6610,6 +7197,36 @@
 			(type default)
 		)
 		(uuid "d2b59b3a-7ae0-4900-b1f8-ba1fc624bbdd")
+	)
+	(wire
+		(pts
+			(xy 290.83 129.54) (xy 298.45 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2de8eaf-b70c-4982-b866-8cfdd449cd32")
+	)
+	(wire
+		(pts
+			(xy 53.34 59.69) (xy 53.34 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e18ad1-4996-4b8c-9ef1-32212faef43e")
+	)
+	(wire
+		(pts
+			(xy 290.83 119.38) (xy 298.45 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed9c0be5-a43e-4f9a-8dff-c9c7893fa0bb")
 	)
 	(wire
 		(pts
@@ -6621,6 +7238,16 @@
 		)
 		(uuid "f1c2c8cc-6f11-4d9a-b3cc-1fd38edd0263")
 	)
+	(label "power.sda"
+		(at 66.04 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1061fffb-88d7-4170-ae79-3b31893e2928")
+	)
 	(label "input.sda"
 		(at 124.46 22.86 180)
 		(effects
@@ -6631,6 +7258,26 @@
 		)
 		(uuid "256fd0e2-0e75-41ed-be1d-f07c1de51297")
 	)
+	(label "audio.sda"
+		(at 298.45 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33e97b07-e11a-403a-8dec-b7e28b0ee64c")
+	)
+	(label "input.sda"
+		(at 110.49 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3adc19e9-6353-462b-9f96-f4db99daadc6")
+	)
 	(label "input.scl"
 		(at 124.46 20.32 180)
 		(effects
@@ -6640,6 +7287,56 @@
 			(justify right bottom)
 		)
 		(uuid "58c2780e-a4c5-43a4-8abf-de3a136d0d83")
+	)
+	(label "i2s.sd"
+		(at 292.1 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6349aac6-5a73-404d-a9d8-8fa22754f0f6")
+	)
+	(label "i2s.bclk"
+		(at 292.1 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63518e28-4567-4ceb-adab-69fae4514362")
+	)
+	(label "power.scl"
+		(at 66.04 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "72e12ef6-36cb-4ab2-8716-11dd33ec0d11")
+	)
+	(label "i2s.ws"
+		(at 292.1 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75c72534-5bce-4ba1-a6a9-d5052ef4a9a1")
+	)
+	(label "input.scl"
+		(at 110.49 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4a07cf3-e4eb-44d3-901b-0b0e42b834d0")
 	)
 	(label "audio.sda"
 		(at 116.84 46.99 180)
@@ -6652,6 +7349,16 @@
 		(uuid "a53b4d76-8706-4c66-8fbf-f5a57dbeed13")
 	)
 	(label "audio.scl"
+		(at 298.45 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "beb5b021-1d2e-4011-ad9b-23b08873c1a5")
+	)
+	(label "audio.scl"
 		(at 116.84 44.45 180)
 		(effects
 			(font
@@ -6661,9 +7368,29 @@
 		)
 		(uuid "c363f17c-c63d-4eb0-9244-8c8cc565bc09")
 	)
+	(label "power.sda"
+		(at 298.45 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de837bf9-d3a8-4067-9052-744f671d740c")
+	)
+	(label "power.scl"
+		(at 298.45 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef072415-e6c7-4c65-aa10-40406c2278c7")
+	)
 	(hierarchical_label "hp_en"
 		(shape output)
-		(at 81.28 134.62 0)
+		(at 298.45 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6674,7 +7401,7 @@
 	)
 	(hierarchical_label "clk_en"
 		(shape output)
-		(at 81.28 144.78 0)
+		(at 298.45 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6685,7 +7412,7 @@
 	)
 	(hierarchical_label "plug_det"
 		(shape output)
-		(at 81.28 129.54 0)
+		(at 298.45 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6694,20 +7421,31 @@
 		)
 		(uuid "37d03940-2a46-49dd-861d-ff319f462c56")
 	)
-	(hierarchical_label "input_updi"
+	(hierarchical_label "lcd_rst"
 		(shape output)
-		(at 55.88 140.97 180)
+		(at 298.45 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
+		)
+		(uuid "49817d17-c4e9-479a-9bc0-e937da133075")
+	)
+	(hierarchical_label "input_updi"
+		(shape output)
+		(at 298.45 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
 		(uuid "628e8afd-3b3a-4de1-8ac8-a060d776e913")
 	)
 	(hierarchical_label "sel_mid"
 		(shape output)
-		(at 81.28 142.24 0)
+		(at 298.45 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6729,7 +7467,7 @@
 	)
 	(hierarchical_label "~{dac_en}"
 		(shape output)
-		(at 81.28 137.16 0)
+		(at 298.45 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6749,9 +7487,9 @@
 		)
 		(uuid "8ba8d995-ce30-44d9-a334-14e218d5683f")
 	)
-	(hierarchical_label "blacklight_pwm"
+	(hierarchical_label "backlight_pwm"
 		(shape output)
-		(at 81.28 147.32 0)
+		(at 298.45 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6762,18 +7500,18 @@
 	)
 	(hierarchical_label "i2s{bclk ws sd}"
 		(shape output)
-		(at 69.85 182.88 180)
+		(at 313.69 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "9e71d0dd-a8cb-46ca-8695-1498559430b4")
 	)
 	(hierarchical_label "sel_iem"
 		(shape output)
-		(at 81.28 139.7 0)
+		(at 298.45 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6782,9 +7520,20 @@
 		)
 		(uuid "a5e89f5f-be46-4e88-ab1c-b87a61878188")
 	)
+	(hierarchical_label "input_irq"
+		(shape output)
+		(at 298.45 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a746da7b-c21c-4b27-9e24-4df57318149a")
+	)
 	(hierarchical_label "~{mute}"
 		(shape output)
-		(at 81.28 127 0)
+		(at 298.45 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6795,7 +7544,7 @@
 	)
 	(hierarchical_label "power{i2c}"
 		(shape input)
-		(at 123.19 58.42 180)
+		(at 44.45 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6806,7 +7555,7 @@
 	)
 	(hierarchical_label "fault_clr"
 		(shape output)
-		(at 81.28 132.08 0)
+		(at 298.45 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6819,13 +7568,17 @@
 		(lib_id "Device:R")
 		(at 107.95 13.97 180)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b1ff873-573f-47bf-907c-8f3ee6765e07")
-		(property "Reference" "R37"
+		(property "Reference" "R43"
 			(at 110.49 12.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6835,6 +7588,8 @@
 		)
 		(property "Value" "10k"
 			(at 110.49 15.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6842,31 +7597,37 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 109.728 13.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 107.95 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
 			(at 107.95 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6878,7 +7639,7 @@
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
-					(reference "R37")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -6889,23 +7650,29 @@
 		(at 107.95 7.62 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e4caa8a-49a4-49b1-bf17-ed2a31f1d581")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0127"
 			(at 107.95 11.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "+3V3"
 			(at 107.95 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6914,29 +7681,35 @@
 		)
 		(property "Footprint" ""
 			(at 107.95 7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 107.95 7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 107.95 7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6945,7 +7718,89 @@
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
-					(reference "#PWR0106")
+					(reference "#PWR0127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 49.53 64.77 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fe57e5b-fc10-469b-9b8c-7ea7c7092a34")
+		(property "Reference" "R44"
+			(at 46.99 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 46.99 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 47.752 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 49.53 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee10d20e-5dff-40b9-811b-947643612e4f")
+		)
+		(pin "2"
+			(uuid "6d200b40-3bf0-4652-b639-e96a9af8f880")
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -6955,14 +7810,18 @@
 		(lib_id "soc_footprints:Radxa_CM3")
 		(at 204.47 63.5 0)
 		(unit 3)
+		(body_style 1)
 		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63df1528-f347-4b40-b37b-d8f835d88591")
 		(property "Reference" "U1"
 			(at 204.47 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6971,6 +7830,8 @@
 		)
 		(property "Value" "Radxa_CM3"
 			(at 204.47 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6979,31 +7840,37 @@
 		)
 		(property "Footprint" "soc_footprints:Radxa_CM3_Carrier"
 			(at 241.3 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right bottom)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/soc_footprints/datasheets/radxa_cm3_datasheet.pdf"
 			(at 167.64 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Description" "Radxa CM3 compute module (Rockchip RK3566), carrier-board side, 3x 100-pin Hirose DF40 board-to-board connectors. Pin names per Radxa CM3 V1.32 pinout. One unit per function: 1 Power, 2 Control/system, 3 IO (all I2C/SPI/UART, GPIO/PWM/ADC and audio pins; GPIO pins named GPIOx_yn/alternate functions per Radxa CM3 datasheet Appendix C), 4 SD card, 5 Ethernet, 6 USB, 7 PCIe, 8 Camera, 9 Display, 10 NC. Pin numbers: 1-100 = connector 1 (J69), 101-200 = connector 2 (J68), 201-300 = connector 3 (J1, Radxa pins 1-100)."
 			(at 204.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "125"
@@ -7907,7 +8774,7 @@
 			(uuid "32f6a01c-a861-4455-b638-202bc603b638")
 		)
 		(instances
-			(project ""
+			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
 					(reference "U1")
 					(unit 3)
@@ -7919,23 +8786,29 @@
 		(lib_id "power:+3V3")
 		(at 100.33 33.02 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67115ae1-ffc6-48cd-99f3-b4bbc14dcd16")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0126"
 			(at 100.33 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "+3V3"
 			(at 100.33 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7944,29 +8817,35 @@
 		)
 		(property "Footprint" ""
 			(at 100.33 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 100.33 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 100.33 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7975,7 +8854,7 @@
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
-					(reference "#PWR0105")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -7986,14 +8865,18 @@
 		(at 104.14 13.97 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f26327f-a205-44fa-9344-ef6eb517c90d")
-		(property "Reference" "R38"
+		(property "Reference" "R41"
 			(at 101.6 12.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8003,6 +8886,8 @@
 		)
 		(property "Value" "10k"
 			(at 101.6 15.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8010,31 +8895,37 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 105.918 13.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 104.14 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
 			(at 104.14 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8046,7 +8937,7 @@
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
-					(reference "R38")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -8057,13 +8948,17 @@
 		(at 100.33 39.37 0)
 		(mirror x)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a497cde-e82e-4633-89de-fae585d64921")
-		(property "Reference" "R36"
+		(property "Reference" "R40"
 			(at 97.79 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8073,6 +8968,8 @@
 		)
 		(property "Value" "10k"
 			(at 97.79 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8080,31 +8977,37 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 98.552 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 100.33 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
 			(at 100.33 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8116,7 +9019,7 @@
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
-					(reference "R36")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -8126,14 +9029,18 @@
 		(lib_id "Device:R")
 		(at 104.14 39.37 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd3339ad-e922-4e35-be11-1c106366f1a0")
-		(property "Reference" "R35"
+		(property "Reference" "R42"
 			(at 106.68 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8143,6 +9050,8 @@
 		)
 		(property "Value" "10k"
 			(at 106.68 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8150,31 +9059,37 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.362 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 104.14 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
 			(at 104.14 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8186,7 +9101,167 @@
 		(instances
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
-					(reference "R35")
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd4c4d8b-b1b7-4b7c-bf9b-b35f03c14f67")
+		(property "Reference" "R45"
+			(at 55.88 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 55.88 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 51.562 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 53.34 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80be2f5f-1902-4c03-ab61-dc9145e21022")
+		)
+		(pin "2"
+			(uuid "71b095e0-e7e1-4e5d-914a-4f76ef4da61f")
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 49.53 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e939b0b9-5909-43f2-83de-9737fd290dba")
+		(property "Reference" "#PWR0129"
+			(at 49.53 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 49.53 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 49.53 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a467bb5c-0dde-4b15-b509-f18126d57778")
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/7c6392ec-2c5b-46d3-a551-cab6ffd08c90/37d86e83-eb16-40c2-944c-a0e441ccd8a0"
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)

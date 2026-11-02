@@ -1,0 +1,105 @@
+ERC report (2026-11-01T16:32:36, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'USB_C_Receptacle_USB2.0_16P' doesn't match copy in library 'Connector'
+    ; warning
+    @(2400 mils, 3450 mils): Symbol J1 [USB_C_Receptacle_USB2.0_16P]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(2650 mils, 5450 mils): Symbol C3 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(9650 mils, 2100 mils): Symbol C6 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(9700 mils, 3150 mils): Symbol C7 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(9750 mils, 1700 mils): Symbol C8 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(10000 mils, 2500 mils): Symbol C9 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(10300 mils, 2100 mils): Symbol C10 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(1600 mils, 2750 mils): Symbol C11 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(2200 mils, 2750 mils): Symbol C12 [C_Small]
+[lib_symbol_mismatch]: Symbol 'TPS61088' doesn't match copy in library 'soc_footprints'
+    ; warning
+    @(2650 mils, 4100 mils): Symbol U5 [TPS61088]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(2900 mils, 2800 mils): Symbol C13 [C_Small]
+[no_connect_connected]: Pin with 'no connection' type is connected
+    ; warning
+    @(3050 mils, 4200 mils): Symbol U5 Pin 11 [NC, Unconnected, Line]
+    @(3050 mils, 4200 mils): Symbol U5 Hidden pin 12 [NC, Passive, Line]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(3650 mils, 4100 mils): Symbol C16 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(4000 mils, 4100 mils): Symbol C18 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(4350 mils, 4100 mils): Symbol C19 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(6700 mils, 3150 mils): Symbol C41 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(7000 mils, 3700 mils): Symbol C42 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(8100 mils, 4000 mils): Symbol C43 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(8900 mils, 3100 mils): Symbol C44 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(8900 mils, 3500 mils): Symbol C45 [C_Small]
+[lib_symbol_mismatch]: Symbol 'C_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(6550 mils, 3950 mils): Symbol C29 [C_Small]
+
+***** Sheet /usb c/
+
+***** Sheet /power/
+
+***** Sheet /screen/
+
+***** Sheet /power/battery/
+
+***** Sheet /power/digital power/
+
+***** Sheet /sob/sd card/
+
+***** Sheet /sob/
+
+***** Sheet /power/high voltage analog/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(5300 mils, 3850 mils): Symbol U8 Pin 4 [VIN, Power input, Line]
+
+***** Sheet /power/low-voltage analog/
+
+***** Sheet /screen/backlight driver/
+
+***** Sheet /DAC Interface/
+
+***** Sheet /IO Interface/
+
+***** Sheet /sob/gpio/
+
+ ** ERC messages: 22  Errors 1  Warnings 21
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
