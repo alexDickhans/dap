@@ -17879,7 +17879,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
-		(path "/d7551edf-f45f-4823-9599-dde15f16339d/fee81573-b2e7-4208-a7d1-058f6c0ea42f")
+		(path "/d7551edf-f45f-4823-9599-dde15f16339d/bb7c677a-87ab-47ae-b9a8-5ff4dbfe48dc")
 		(sheetname "/left lpf/")
 		(sheetfile "lpf.kicad_sch")
 		(units
@@ -19726,7 +19726,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
-		(path "/2fd733aa-a4b9-4a25-9d7a-c596328f15c8/fee81573-b2e7-4208-a7d1-058f6c0ea42f")
+		(path "/2fd733aa-a4b9-4a25-9d7a-c596328f15c8/bb7c677a-87ab-47ae-b9a8-5ff4dbfe48dc")
 		(sheetname "/right lpf/")
 		(sheetfile "lpf.kicad_sch")
 		(units
@@ -27176,7 +27176,7 @@
 			(at 4.75 -1.85 270)
 			(size 0.3 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "-3V3")
+			(net "GND")
 			(pinfunction "Pin_25_25")
 			(pintype "passive")
 			(uuid "532e422c-9c49-49e9-9728-d405d78cfb41")
