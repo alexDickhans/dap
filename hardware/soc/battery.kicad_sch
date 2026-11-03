@@ -4792,7 +4792,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 81.28) (xy 219.71 76.2)
+			(xy 219.71 86.36) (xy 219.71 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5109,6 +5109,16 @@
 			(type default)
 		)
 		(uuid "a5a6758c-662b-4b95-a07a-73a01ce4f7cf")
+	)
+	(wire
+		(pts
+			(xy 123.19 80.01) (xy 123.19 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a753bd28-4914-48cd-a9ce-c5438948abac")
 	)
 	(wire
 		(pts
@@ -5725,12 +5735,12 @@
 	)
 	(hierarchical_label "~{chg_int}"
 		(shape output)
-		(at 254 88.9 0)
+		(at 254 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d39bc390-8aef-4e7b-97e0-bdb7b67a6597")
 	)
@@ -6769,6 +6779,84 @@
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3/79a765a1-cbe3-42f4-a49a-d6b5e5217595"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 123.19 82.55 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44690faf-9032-43ee-a656-ad4e0b4de5fb")
+		(property "Reference" "#PWR064"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "r_sense+"
+			(at 123.19 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a25614af-0d6c-450b-be97-a193cb60ddc2")
+		)
+		(instances
+			(project "soc"
+				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3/79a765a1-cbe3-42f4-a49a-d6b5e5217595"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
