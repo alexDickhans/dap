@@ -1960,16 +1960,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 140.97) (xy 152.4 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "596f7ae7-74ae-4efe-9e64-09d53b84e106")
-	)
-	(wire
-		(pts
 			(xy 101.6 125.73) (xy 101.6 128.27)
 		)
 		(stroke
@@ -2736,85 +2726,6 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 152.4 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d6a2eb2-07fe-4dca-b137-03856936357e")
-		(property "Reference" "TP14"
-			(at 154.305 137.795 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.305 137.795 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 152.4 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 152.4 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d8a2e29a-945c-42fa-904c-50bb060925ef")
-		)
-		(instances
-			(project "soc"
-				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
-					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
 		(at 101.6 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -3548,7 +3459,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 139.7 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -3744,83 +3655,6 @@
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
 					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 152.4 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c88bdd17-2b27-49a9-8662-8b7bdc0ecf5d")
-		(property "Reference" "#PWR0147"
-			(at 152.4 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 152.4 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "320174ac-3ae0-40ca-a91a-27c46c7358bb")
-		)
-		(instances
-			(project "soc"
-				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3"
-					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -4172,7 +4006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 127 140.97 0)
 			(hide yes)
 			(show_name no)
