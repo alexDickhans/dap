@@ -1,0 +1,67 @@
+(version 1)
+# JLCPCB 4-layer, tier: reasonable
+# Sweet spot: 5 mil, 0.2/0.45 via (smallest size with no via surcharge per JLC)
+# track 0.127 / clearance 0.127 / via hole 0.2 / via pad 0.45 / via annular 0.125 / PTH annular 0.2
+# hole-to-hole 0.3 / hole-to-copper 0.2 / edge 0.3 / silk width 0.15 / silk-to-pad 0.15 / mask bridge 0.10
+# 4L: via-in-pad (epoxy filled & capped) is an optional paid process.
+# Source: https://jlcpcb.com/capabilities/pcb-capabilities (fetched 2026-11-03); https://jlcpcb.com/6-layer-pcb
+# Assumes 1 oz outer copper. For 2 oz outer, min track/space is 0.15 mm.
+# Solder mask expansion is board setup (Board Setup > Solder Mask): JLC supports 1:1 (0 mm) since Jun 2025; use 0.05 mm if unsure. Min mask web 0.10 mm (0.13 black/white).
+
+(rule "Track width"
+  (condition "A.Type == 'Track'")
+  (constraint track_width (min 0.127mm)))
+
+(rule "Copper clearance"
+  (constraint clearance (min 0.127mm)))
+
+(rule "Pad to pad (SMD, different nets)"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Net != B.Net")
+  (constraint clearance (min 0.15mm)))
+
+(rule "BGA pad to track"
+  (condition "A.Type == 'Pad' && A.Fabrication_Property == 'BGA pad' && B.Type == 'Track'")
+  (constraint clearance (min 0.1mm)))
+
+(rule "Via hole"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.2mm))
+  (constraint via_diameter (min 0.45mm))
+  (constraint annular_width (min 0.125mm)))
+
+(rule "PTH hole and annular"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_size (min 0.20mm))
+  (constraint annular_width (min 0.2mm)))
+
+(rule "NPTH min hole"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_size (min 0.50mm)))
+
+(rule "Via hole-to-hole"
+  (condition "A.Type == 'Via' && B.Type == 'Via'")
+  (constraint hole_to_hole (min 0.3mm)))
+
+(rule "Pad hole-to-hole"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+  (constraint hole_to_hole (min 0.45mm)))
+
+(rule "Via hole to copper"
+  (condition "A.Type == 'Via'")
+  (constraint hole_clearance (min 0.2mm)))
+
+(rule "PTH hole to copper"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_clearance (min 0.35mm)))
+
+(rule "Board edge"
+  (constraint edge_clearance (min 0.3mm)))
+
+(rule "Silk width"
+  (layer "?.Silkscreen")
+  (constraint text_thickness (min 0.15mm))
+  (constraint text_height (min 1.0mm)))
+
+(rule "Silk to pad / mask"
+  (layer "?.Silkscreen")
+  (constraint silk_clearance (min 0.15mm)))

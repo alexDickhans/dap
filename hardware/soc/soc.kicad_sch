@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "f3a8877d-6656-4e9e-b626-9cb36798c6e8")
 	(paper "A4")
 	(title_block
@@ -330,11 +330,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "27c8bcb2-e46d-4803-a310-c913eb3fc0f3")
 		(property "Sheetname" "power"
 			(at 90.17 58.3434 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -344,6 +346,8 @@
 		)
 		(property "Sheetfile" "power.kicad_sch"
 			(at 90.17 59.436 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -391,7 +395,7 @@
 				(justify left)
 			)
 		)
-		(pin "~{5v_en}" input
+		(pin "5v_en" input
 			(at 106.68 83.82 270)
 			(uuid "24a94ef6-98c6-4205-8a1d-69c2a4ff400d")
 			(effects
@@ -432,11 +436,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "58f80872-3475-4944-831a-c4e908a8aa71")
 		(property "Sheetname" "usb c"
 			(at 64.77 58.3434 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -446,6 +452,8 @@
 		)
 		(property "Sheetfile" "usb_c.kicad_sch"
 			(at 64.77 83.7696 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -483,11 +491,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "7c6392ec-2c5b-46d3-a551-cab6ffd08c90")
 		(property "Sheetname" "sob"
 			(at 115.57 56.4384 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -497,6 +507,8 @@
 		)
 		(property "Sheetfile" "uc.kicad_sch"
 			(at 116.078 57.912 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -514,7 +526,7 @@
 				(justify left)
 			)
 		)
-		(pin "blacklight_pwm" output
+		(pin "backlight_pwm" output
 			(at 130.81 106.68 270)
 			(uuid "57937a29-78b6-4672-9084-c3041cf001f5")
 			(effects
@@ -634,7 +646,7 @@
 				(justify right)
 			)
 		)
-		(pin "hp_rail_en" output
+		(pin "hp_en" output
 			(at 115.57 68.58 180)
 			(uuid "3526ee2c-ccff-4949-8ca7-612ae4a02bda")
 			(effects
@@ -705,11 +717,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "8239bc6b-9e91-45a4-b323-8296a5284055")
 		(property "Sheetname" "DAC Interface"
 			(at 172.72 56.4384 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -719,6 +733,8 @@
 		)
 		(property "Sheetfile" "dac.kicad_sch"
 			(at 172.72 83.7696 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -847,11 +863,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "9299dc04-f5ff-4877-b08b-ecd484240cb0")
 		(property "Sheetname" "IO Interface"
 			(at 172.72 86.9184 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -861,6 +879,8 @@
 		)
 		(property "Sheetfile" "io.kicad_sch"
 			(at 172.72 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -888,7 +908,7 @@
 				(justify right)
 			)
 		)
-		(pin "fuel_gauge_alrt" input
+		(pin "fuel_gauge_alert" input
 			(at 194.31 95.25 0)
 			(uuid "1ccfc03e-ccd3-4034-a409-ec139c476b36")
 			(effects
@@ -898,7 +918,7 @@
 				(justify right)
 			)
 		)
-		(pin "~{5v_en}" output
+		(pin "5v_en" output
 			(at 194.31 97.79 0)
 			(uuid "63ba9d3d-77df-43a2-a7dc-5cc17415fbac")
 			(effects
@@ -949,11 +969,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a8330057-9059-46a8-a008-8a6f44134d68")
 		(property "Sheetname" "screen"
 			(at 115.57 108.5084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -963,6 +985,8 @@
 		)
 		(property "Sheetfile" "screen.kicad_sch"
 			(at 115.57 130.4421 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
