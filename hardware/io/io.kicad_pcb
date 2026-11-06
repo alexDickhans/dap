@@ -49606,14 +49606,6 @@
 		(net "GND")
 		(uuid "cea9de7f-86ba-44a5-a6ef-56d5d4b422e4")
 	)
-	(via
-		(at 119 101)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "e0727930-e833-4e6b-853b-4609ba5edd57")
-	)
 	(segment
 		(start 115.85 98.15)
 		(end 115.75 98.25)

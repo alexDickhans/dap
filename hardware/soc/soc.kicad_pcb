@@ -13413,7 +13413,7 @@
 				)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "S2B-XH-A(LF)(SN)"
 			(at 1.25 10.4 90)
 			(layer "F.Fab")
 			(uuid "c23710d5-d267-4564-9285-993115a98ee4")

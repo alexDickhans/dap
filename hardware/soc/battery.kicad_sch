@@ -7693,7 +7693,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "S2B-XH-A(LF)(SN)"
 			(at 35.56 54.0384 0)
 			(show_name no)
 			(do_not_autoplace no)
