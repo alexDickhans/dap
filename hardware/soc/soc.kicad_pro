@@ -214,8 +214,10 @@
       ],
       "track_widths": [
         0.0,
+        0.15,
         0.2,
         0.3,
+        0.4,
         0.5
       ],
       "tuning_pattern_settings": {
@@ -857,7 +859,7 @@
         "uuid": "f3a8877d-6656-4e9e-b626-9cb36798c6e8"
       }
     ],
-    "used_designators": "#FLG12,#PWR8-9,#PWR64,C49-50",
+    "used_designators": "#FLG12-18,#PWR4,#PWR8-10,#PWR64,C49-50,U12",
     "variants": []
   },
   "sheets": [
