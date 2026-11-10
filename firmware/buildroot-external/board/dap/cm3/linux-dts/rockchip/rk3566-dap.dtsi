@@ -1,0 +1,352 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * DAP carrier on a Radxa CM3 (RK3566), SKU M116-D2E16W2.
+ *
+ * Pin map is the soc schematic as routed on hardware/soc/soc.kicad_pcb
+ * (U1, Radxa_CM3) at main 2b3fc59. Pad numbers below are CM3 connector
+ * pads, not SoC ball guesses. Mainline group names are the v6.12.28
+ * labels in rk3568-pinctrl.dtsi whose rockchip,pins match those balls.
+ *
+ * Anything not on that netlist is TBD. No panel init sequence lives
+ * here. Linux 6.12.28 has no newhaven,nhd-3.5-640480ef-msxp compatible,
+ * so the DSI graph stays status = "disabled".
+ *
+ * This file is included by rk3566-dap.dts and by rk3566-dap.dtso.
+ * Do not apply the dtbo on top of rk3566-dap.dtb (it would apply twice)
+ * and do not apply it on the RC119 CM3-IO image.
+ */
+
+#include <dt-bindings/gpio/gpio.h>
+#include <dt-bindings/pinctrl/rockchip.h>
+#include <dt-bindings/soc/rockchip,vop2.h>
+
+/ {
+	/*
+	 * MST8011AI-11-33E80.000000, 80 MHz, Audio-board XI.
+	 * Not a SoC clock. SiT8209 is an alternate footprint, not the
+	 * placed part.
+	 */
+	mst8011: mst8011-80mhz {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <80000000>;
+	};
+
+	/*
+	 * OE is CM3 pad 54, GPIO3_D5, net clk_en, wired to MST8011 pin 1.
+	 * Symbol text: low drives CLK Hi-Z. Active-high.
+	 * The hog below owns this GPIO while the codec node is disabled.
+	 * Delete that hog before pointing enable-gpios at it.
+	 */
+	mst8011_oe: mst8011-oe {
+		compatible = "gpio-gate-clock";
+		#clock-cells = <0>;
+		clocks = <&mst8011>;
+		enable-gpios = <&gpio3 RK_PD5 GPIO_ACTIVE_HIGH>;
+		status = "disabled";
+	};
+
+	/*
+	 * Card stays disabled until the ES9038Q2M codec module exists.
+	 * mclk-fs = 256 is the unproven SoC divider ratio, not the DAC XI.
+	 * Do not write it into the DAC clk_gear field.
+	 */
+	sound {
+		compatible = "simple-audio-card";
+		simple-audio-card,name = "dap-es9038q2m";
+		simple-audio-card,format = "i2s";
+		simple-audio-card,mclk-fs = <256>;
+		simple-audio-card,bitclock-master = <&dap_i2s_cpu>;
+		simple-audio-card,frame-master = <&dap_i2s_cpu>;
+		status = "disabled";
+
+		dap_i2s_cpu: simple-audio-card,cpu {
+			sound-dai = <&i2s1_8ch>;
+		};
+
+		simple-audio-card,codec {
+			sound-dai = <&es9038q2m>;
+		};
+	};
+};
+
+&i2s1_8ch {
+	/*
+	 * SoC is I2S master, DAC is slave. TX only.
+	 *   bclk  pad 49  GPIO3_C7  I2S1_SCLK_TX_M1  -> DATA_CLK
+	 *   ws    pad 26  GPIO3_D0  I2S1_LRCK_TX_M1  -> DATA1
+	 *   sd    pad 25  GPIO3_D1  I2S1_SDO0_M1     -> DATA2
+	 * i2s1m1_mclk is GPIO3_C6 and is not routed. The DAC XI is the
+	 * MST8011. The SoC node's assigned-clock-rates <1188000000> is
+	 * left alone; 44.1 kHz on that parent is unmeasured.
+	 */
+	pinctrl-names = "default";
+	pinctrl-0 = <&i2s1m1_sclktx &i2s1m1_lrcktx &i2s1m1_sdo0>;
+	status = "okay";
+};
+
+/* Audio board. 10k pull-ups to +3V3 (R42, R40). */
+&i2c2 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+	pinctrl-names = "default";
+	/* Default in rk356x.dtsi is i2c2m0. This carrier is M1. */
+	pinctrl-0 = <&i2c2m1_xfer>;
+	/* 100 kHz until the bus is proven. fSCL < MCLK/20 at 80 MHz. */
+	clock-frequency = <100000>;
+	status = "okay";
+
+	/*
+	 * ADDR (chip pad 25) is tied to GND. Datasheet ADDR=0 is 8-bit
+	 * write 0x90, Linux reg 0x48. No child driver in 6.12.
+	 *
+	 * ~{dac_en} (CM3 pad 47, GPIO3_D4) is one wire to RESETB, with
+	 * no inverter. The tilde in the net name is wrong: driving the
+	 * GPIO high releases RESETB (DAC runs), so the enable is
+	 * active-high. reset-gpios uses GPIO_ACTIVE_LOW because that
+	 * binding's active level is "assert reset", and reset is
+	 * asserted by driving the wire low. Same wire, two names.
+	 */
+	es9038q2m: es9038q2m@48 {
+		compatible = "ess,es9038q2m";
+		reg = <0x48>;
+		#sound-dai-cells = <0>;
+		clocks = <&mst8011_oe>;
+		clock-names = "mclk";
+		reset-gpios = <&gpio3 RK_PD4 GPIO_ACTIVE_LOW>;
+		status = "disabled";
+	};
+};
+
+/*
+ * Power bus. 10k to +3V3 (R45, R44).
+ * On the bus: U4 BQ25601DRTWR, U2 MAX17055ETB+.
+ * 7-bit addresses are not on the schematic. No nodes until they are.
+ */
+&i2c4 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+	pinctrl-names = "default";
+	pinctrl-0 = <&i2c4m0_xfer>;
+	status = "okay";
+};
+
+/*
+ * Input board. 10k to +3V3 (R41, R43).
+ * ATtiny1616 address is TBD. IRQ is CM3 pad 281, GPIO4_A1, net
+ * input_irq. Trigger type is TBD, so there is no interrupt specifier.
+ * UPDI is CM3 pad 283, GPIO4_A2. It is a programming pin, not a
+ * runtime function. 5v_en is on the IO connector and TPS61088, not
+ * a CM3 pad.
+ */
+&i2c1 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+	pinctrl-names = "default";
+	pinctrl-0 = <&i2c1_xfer>;
+	status = "okay";
+};
+
+/*
+ * Safe levels for enables whose idle state is known.
+ * Delete the clk_en and dac_en hogs before enabling mst8011_oe or
+ * the codec node; both would request the same GPIO.
+ *
+ * Lines whose active level is not on the schematic are inputs so
+ * firmware does not drive them. GPIO_ACTIVE_HIGH on those means
+ * "no inversion", not a measured polarity.
+ */
+&gpio3 {
+	dap-clk-en {
+		gpio-hog;
+		gpios = <RK_PD5 GPIO_ACTIVE_HIGH>;
+		output-low;
+		line-name = "clk_en";
+	};
+
+	dap-dac-en {
+		gpio-hog;
+		gpios = <RK_PD4 GPIO_ACTIVE_HIGH>;
+		output-low;
+		line-name = "dac_en";
+	};
+
+	/* sel_iem, CM3 pad 45, GPIO3_D3. Gain encoding TBD. */
+	dap-sel-iem {
+		gpio-hog;
+		gpios = <RK_PD3 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "sel_iem";
+	};
+
+	/* sel_mid, CM3 pad 27, GPIO3_D2. Gain encoding TBD. */
+	dap-sel-mid {
+		gpio-hog;
+		gpios = <RK_PD2 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "sel_mid";
+	};
+};
+
+&gpio4 {
+	/*
+	 * hp_en, CM3 pad 39, GPIO4_A6. R29 is 100k to GND.
+	 * hv_analog sheet: pulldown defaults to shutoff. Active-high.
+	 * Also enables the TPS65131 ±12V rails (U8).
+	 */
+	dap-hp-en {
+		gpio-hog;
+		gpios = <RK_PA6 GPIO_ACTIVE_HIGH>;
+		output-low;
+		line-name = "hp_en";
+	};
+
+	/* ~{mute}, CM3 pad 40, GPIO4_B0. Polarity TBD. Do not drive. */
+	dap-mute {
+		gpio-hog;
+		gpios = <RK_PB0 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "mute";
+	};
+
+	/* plug_det, CM3 pad 34, GPIO4_B1. Active level TBD. */
+	dap-plug-det {
+		gpio-hog;
+		gpios = <RK_PB1 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "plug_det";
+	};
+
+	/* fault_clr, CM3 pad 29, GPIO4_A7. Active level TBD. */
+	dap-fault-clr {
+		gpio-hog;
+		gpios = <RK_PA7 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "fault_clr";
+	};
+
+	/* input_irq, CM3 pad 281, GPIO4_A1. Trigger TBD. */
+	dap-input-irq {
+		gpio-hog;
+		gpios = <RK_PA1 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "input_irq";
+	};
+
+	/* input_updi, CM3 pad 283, GPIO4_A2. Programming pin. */
+	dap-input-updi {
+		gpio-hog;
+		gpios = <RK_PA2 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "input_updi";
+	};
+};
+
+/*
+ * MicroSD. SDMMC0_* balls are wired (pads 57, 61-63, 67, 69).
+ * Card detect is pad 76, SDMMC0_DET_L, alternate GPIO0_A4, which is
+ * the in-tree &sdmmc0_det group. There is no SD power-switch GPIO
+ * on the CM3 (do not use &sdmmc0_pwren / GPIO0_A5).
+ * vccio_sd is the RK817 LDO on the module.
+ */
+&sdmmc0 {
+	bus-width = <4>;
+	cap-mmc-highspeed;
+	cap-sd-highspeed;
+	disable-wp;
+	vqmmc-supply = <&vccio_sd>;
+	pinctrl-names = "default";
+	pinctrl-0 = <&sdmmc0_bus4 &sdmmc0_clk &sdmmc0_cmd &sdmmc0_det>;
+	status = "okay";
+};
+
+/*
+ * One USB-C, USB2 OTG. D+/D- are pads 105/103. VBUSDET is the
+ * dedicated ball, pad 297. No VBUS regulator GPIO is on the netlist.
+ * USB3 host is not enabled.
+ */
+&usb2phy0_otg {
+	status = "okay";
+};
+
+&usb_host0_xhci {
+	status = "okay";
+};
+
+/*
+ * backlight_pwm is CM3 pad 31, GPIO4_C0, function PWM11_IR_M1.
+ * The SoC default pinctrl for pwm11 is pwm11m0 (GPIO3_B6). That is
+ * the wrong ball. R38 is 800 ohm from this net to GND, so CTRL idles
+ * low. TPS61160 period is not on the schematic. Leave the controller
+ * disabled rather than invent a period. No pwm-backlight node.
+ */
+&pwm11 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pwm11m1_pins>;
+	status = "disabled";
+};
+
+/*
+ * NHD-3.5-640480EF-MSXP on MIPI_DSI_TX0 (dsi0). Schematic text:
+ * 640x480, 24-bit, 2-lane. Routed pairs are D0, D1, and CLK
+ * (pads 157/159, 163/165, 169/171). Panel pads D2 and D3 are tied
+ * to GND. The SoC D2/D3 balls are unconnected.
+ * Straps on DS1: T_IM = GND (MIPI), IM1 = +3V0, IM0 = GND,
+ * LANSEL = GND. RESX is lcd_rst, CM3 pad 279, GPIO4_A0, with R5
+ * 10k to +3V0, so idle is not in reset. Active-low.
+ * VDD is the board +3V0 rail. No regulator node for that rail yet,
+ * so vcc-supply / iovcc-supply are omitted.
+ * Orientation TBD. No init sequence in this tree.
+ */
+&dsi0 {
+	status = "disabled";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	panel@0 {
+		compatible = "newhaven,nhd-3.5-640480ef-msxp";
+		reg = <0>;
+		reset-gpios = <&gpio4 RK_PA0 GPIO_ACTIVE_LOW>;
+		status = "disabled";
+
+		port {
+			panel_in_dsi0: endpoint {
+				remote-endpoint = <&dsi0_out_panel>;
+			};
+		};
+	};
+};
+
+&dsi0_in {
+	dsi0_in_vp1: endpoint {
+		remote-endpoint = <&vp1_out_dsi0>;
+	};
+};
+
+&dsi0_out {
+	dsi0_out_panel: endpoint {
+		remote-endpoint = <&panel_in_dsi0>;
+	};
+};
+
+&dsi_dphy0 {
+	status = "disabled";
+};
+
+&vop {
+	status = "disabled";
+};
+
+&vop_mmu {
+	status = "disabled";
+};
+
+&vp1 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	vp1_out_dsi0: endpoint@ROCKCHIP_VOP2_EP_MIPI0 {
+		reg = <ROCKCHIP_VOP2_EP_MIPI0>;
+		remote-endpoint = <&dsi0_in_vp1>;
+	};
+};

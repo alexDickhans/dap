@@ -52,7 +52,12 @@ make -j"$(nproc)"
 
 Outputs (typical):
 - `output/images/rootfs.tar.gz` — root filesystem
-- `output/images/rootfs.ext2` / `.ext4` — ext4 image for later eMMC slotting
+- `output/images/rootfs.ext2` / `.ext4` — ext4 image slotted into `emmc.img`
+- `output/images/emmc.img` — GPT image for the CM3 eMMC: U-Boot at 32 KiB, rootfs (`PARTLABEL=rootfs`) at 16 MiB. Flash over USB. The microSD is the music library, not this image.
+- `output/images/u-boot-rockchip.bin`, `bl31.elf`, `rk3566_ddr_1056MHz_v1.18.bin`
+- `output/images/Image` — Linux. The defconfig currently selects mainline 6.12.28. That choice is not locked; see `configs/kernel-radxa-rkr4.1.config`.
+- `output/images/rockchip/rk3566-radxa-cm3-io.dtb` — stock RC119 CM3-IO, the default extlinux label
+- `output/images/rockchip/rk3566-dap.dtb` — DAP carrier. Not the default boot.
 - `output/host/` — host tools + cross toolchain (also packaged by `make sdk`)
 
 Dev Image (SSH)

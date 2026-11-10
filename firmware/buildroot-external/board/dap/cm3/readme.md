@@ -9,28 +9,67 @@ What this tree builds today
 - Packages: ALSA, FFmpeg, BlueZ + bluez-alsa, FS tools, libusbgx
 - 'make sdk' for out-of-tree app development against the same toolchai
 
-What is intentionally stubbed until CM3 IO / custom carrier
------------------------------------------------------------
-- U-Boot (community tip: radxa-cm3-io-rk3566) + Rockchip ATF/BL31 blobs
-- Kernel + DTS (start from rk3566-radxa-cm3-io; custom dap DTS later)
-- ES9038Q2M ASoC driver / DT bindings
-- Wireless firmware blobs (match purchased CM3 Wi-Fi/BT SKU)
-- genimage / full eMMC flash layout
+Boot chain
+----------
+- U-Boot v2025.01 defconfig `radxa-cm3-io-rk3566` (file
+  `radxa-cm3-io-rk3566_defconfig` in that tag)
+- TF-A v2.12 built from source, `PLAT=rk3568`, installed as `bl31.elf`
+- rkbin DDR blob only: `bin/rk35/rk3566_ddr_1056MHz_v1.18.bin`
+  (Buildroot 2025.02.18 pins rkbin commit b4558da0; that commit's
+  `RKBOOT/RK3566MINIALL.ini` names this file as FlashData)
+- `genimage.cfg` writes `emmc.img`: `u-boot-rockchip.bin` at 32 KiB,
+  ext4 rootfs (`PARTLABEL=rootfs`) at 16 MiB. That image is flashed
+  to the module eMMC over USB. The microSD is the music card.
+
+Kernel and device tree
+----------------------
+BusyBox init. Not systemd.
+
+The kernel choice is still open. `dap_cm3_defconfig` currently selects
+mainline 6.12.28 so the tree builds. That is a recommendation, not a
+decision. `configs/kernel-mainline-6.12.config` and
+`configs/kernel-radxa-rkr4.1.config` are the two blocks. Do not merge
+them together.
+
+Default extlinux label `cm3-io` boots in-tree
+`rockchip/rk3566-radxa-cm3-io.dtb` (stock RC119-CM3-IO, SKU
+M116-D2E16W2). Label `dap` boots `rockchip/rk3566-dap.dtb`, the custom
+carrier. The carrier dts is not applied on the IO board.
+
+Still stubbed
+-------------
+- ES9038Q2M codec (the card node is disabled; no register program)
+- Panel init sequence (DSI graph is disabled; 6.12 has no this compatible)
+- PWM backlight period
+- Wireless firmware blobs (match the purchased CM3 Wi-Fi/BT SKU)
+- I2C addresses for the BQ25601, the MAX17055, and the ATtiny1616
 
 Kernel strategy (open)
 ----------------------
-Prefer a pragmatic bring-up: vendor Radxa kernel for Wi-Fi/BT/eMMC speed, or
-mainline + board DTS for cleaner long-term. Decide when CM3 IO hardware is on
-the bench; do not block rootfs/toolchain work on that choice.
+Recommend mainline 6.12.28: it is the RK3566 version Buildroot 2025.02.x
+already builds, and `rk3566-radxa-cm3-io.dts` has been in mainline since
+6.3. Radxa `linux-6.1-stan-rkr4.1` is the fallback if the bench shows
+44.1 kHz or the FL7703 init will not fit mainline. Do not use rkr5.1
+(CM3 board dts removed) or the 5.10 BSP profile. The DAP dts includes
+mainline soc dtsi and does not build against the vendor tree as written.
 
-Flashing (later)
-----------------
-Once U-Boot + kernel + genimage are wired:
-1. Build: `make` produces images under `output/images/`.
-2. Flash eMMC via USB gadget / rkdevtool / dd to SD for first boot — exact
-   steps depend on the boot chain chosen above; document here when verified
-   on CM3 IO.
-3. Do not reformat user MicroSD media cards; mount for libraries only.
+Flashing
+--------
+1. Build: `make` produces `output/images/emmc.img`.
+2. First flash is Maskrom on the RC119, with the microSD removed.
+   Build the loader with rkbin `tools/boot_merger` on
+   `RKBOOT/RK3566MINIALL.ini` (this tree's rkbin commit names the
+   output in that ini), then `rkdeveloptool db <loader>`,
+   `wl 0 emmc.img`, `rd`. `ef` erases the eMMC first when a bad image
+   has to go. The RC119 OTG receptacle is the Micro-USB port, and the
+   button held at power-on is SPI Disable (Radxa CM3 maskrom page).
+3. Later reflashes: U-Boot `ums 0 mmc 0` (mmc 0 is the eMMC alias)
+   exports the eMMC as a USB disk. `rockusb 0 mmc 0` is the same port
+   for rkdeveloptool without Maskrom. Confirm `mmc list` before you
+   export. Do not ums the microSD.
+4. The microSD is the music library. Format it exFAT on the host and
+   do not name the partition `rootfs`. The board mounts it read-only
+   at `/media/music`.
 
 Overlay notes
 -------------
@@ -38,3 +77,6 @@ rootfs-overlay/ provides:
   /etc/dap/version          image identity stub
   /etc/asound.conf          ALSA placeholder (card name TBD → ES9038Q2M)
   /usr/bin/dap-usb-gadget.sh  configfs gadget helper sketch (needs kernel)
+  /usr/sbin/dap-music        mount sdmmc0 exFAT at /media/music, read-only
+  /etc/udev/rules.d/99-dap-music.rules
+  /etc/init.d/S45dap-music   coldplug fallback for that mount

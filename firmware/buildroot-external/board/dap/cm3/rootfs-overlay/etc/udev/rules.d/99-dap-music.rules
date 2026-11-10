@@ -1,0 +1,6 @@
+# sdmmc0 is mmc@fe2b0000. eMMC is fe310000 and does not match.
+# The helper is idempotent: disk and partition events both call it.
+# A missing card is not an error. Removal lazy-unmounts /media/music.
+
+ACTION=="add", SUBSYSTEM=="block", KERNEL=="mmcblk*", ENV{DEVPATH}=="*fe2b0000*", RUN+="/usr/sbin/dap-music add"
+ACTION=="remove", SUBSYSTEM=="block", KERNEL=="mmcblk*", ENV{DEVPATH}=="*fe2b0000*", RUN+="/usr/sbin/dap-music remove"

@@ -1,14 +1,17 @@
 #!/bin/sh
-# post-image.sh — DAP CM3
+# post-image.sh — DAP CM3 eMMC image.
 #
-# Full eMMC/SD image assembly (genimage + U-Boot/ITB) is deferred until the
-# Rockchip boot chain and kernel/DTS are brought up on CM3 IO hardware.
-# Today this script only summarizes what Buildroot already produced.
+# Buildroot runs this with the Buildroot tree as cwd (Makefile
+# target-post-image) and exports BINARIES_DIR, BUILD_DIR, HOST_DIR.
+# support/scripts/genimage.sh is that tree's script. It reads
+# u-boot-rockchip.bin and rootfs.ext4 from BINARIES_DIR and writes
+# emmc.img there. That file is the OS image for the module eMMC.
+# The microSD is not a target of this script.
+#
+# Kernel and DTB are not inputs. See extlinux.conf.in.
 
 set -e
 
-IMAGES="${BINARIES_DIR:-}"
-echo "DAP CM3 post-image: bootloader/kernel packaging stubbed."
-echo "Available images in ${IMAGES}:"
-ls -la "${IMAGES}" 2>/dev/null || true
-echo "Next: wire U-Boot (radxa-cm3-io-rk3566) + ATF + kernel DTS, then genimage."
+BOARD_DIR=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
+
+support/scripts/genimage.sh -c "${BOARD_DIR}/genimage.cfg"

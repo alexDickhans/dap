@@ -1,0 +1,98 @@
+#!/bin/sh
+# Mount the microSD (sdmmc0, MMIO fe2b0000) at /media/music.
+# The eMMC (fe310000) is the OS disk and is never selected here.
+# Identify the slot by the sysfs path, not by mmcblkN.
+#
+# Filesystem is exFAT, mounted read-only. The player only reads.
+# A read-only mount survives a yanked card without a dirty journal.
+# A later on-card database would change the options in this script.
+#
+# A partition whose GPT name is rootfs is refused. The kernel
+# command line is root=PARTLABEL=rootfs, so a music card with that
+# name can be chosen as the root disk.
+
+MNT=/media/music
+MARK=fe2b0000
+
+mounted()
+{
+	awk -v m="$MNT" '$2 == m { found = 1 } END { exit !found }' /proc/mounts
+}
+
+# Print the block device to mount, or nothing.
+find_dev()
+{
+	for devdir in /sys/class/block/mmcblk*; do
+		[ -e "$devdir" ] || continue
+		name=${devdir##*/}
+		case "$name" in
+		*p*)
+			continue
+			;;
+		esac
+		target=$(readlink -f "$devdir/device" 2>/dev/null || true)
+		case "$target" in
+		*"$MARK"*)
+			;;
+		*)
+			continue
+			;;
+		esac
+		if [ -b "/dev/${name}p1" ]; then
+			echo "/dev/${name}p1"
+		else
+			echo "/dev/${name}"
+		fi
+		return 0
+	done
+	return 1
+}
+
+# GPT partition name. Empty when the filesystem sits on the raw disk.
+partname()
+{
+	base=${1##*/}
+	sed -n 's/^PARTNAME=//p' "/sys/class/block/${base}/uevent" 2>/dev/null
+}
+
+do_add()
+{
+	dev=$(find_dev) || return 0
+	name=$(partname "$dev")
+	if [ "$name" = "rootfs" ]; then
+		echo "dap-music: $dev PARTLABEL=rootfs, not a music card" >&2
+		return 0
+	fi
+	if mounted; then
+		return 0
+	fi
+	mkdir -p "$MNT"
+	if mount -t exfat -o ro,noatime "$dev" "$MNT"; then
+		echo "dap-music: $dev on $MNT ro"
+		return 0
+	fi
+	echo "dap-music: $dev is not exfat; left unmounted" >&2
+	rmdir "$MNT" 2>/dev/null || true
+	return 0
+}
+
+do_remove()
+{
+	if mounted; then
+		umount -l "$MNT" || true
+	fi
+	return 0
+}
+
+case "$1" in
+add | start | "")
+	do_add
+	;;
+remove | stop)
+	do_remove
+	;;
+*)
+	echo "Usage: $0 {add|remove}" >&2
+	exit 1
+	;;
+esac

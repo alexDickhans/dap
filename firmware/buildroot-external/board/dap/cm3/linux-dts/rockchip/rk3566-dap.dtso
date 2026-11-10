@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Same carrier fragment as rk3566-dap.dtsi, packaged as an overlay.
+ *
+ * Apply it to a base that has the rk356x labels (i2s1_8ch, i2c1,
+ * i2c2, i2c4, dsi0, pwm11, gpio3, gpio4) and was built with -@.
+ * Do not apply it on top of rk3566-dap.dtb. Do not apply it to the
+ * stock RC119 CM3-IO image: several of these balls are not the IO
+ * header pins, and this replaces sdmmc0's pinctrl.
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "rk3566-dap.dtsi"
