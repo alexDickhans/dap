@@ -1,0 +1,15 @@
+#!/bin/sh
+# Load the ES9038Q2M module if eudev has not already.
+# The card node is simple-audio-card "dap-es9038q2m".
+
+case "$1" in
+start)
+	modprobe es9038q2m || echo "es9038q2m: modprobe failed" >&2
+	;;
+stop)
+	;;
+*)
+	echo "Usage: $0 {start|stop}" >&2
+	exit 1
+	;;
+esac

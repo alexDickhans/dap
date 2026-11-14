@@ -1,0 +1,9 @@
+config BR2_PACKAGE_ES9038Q2M
+	bool "es9038q2m I2S-slave codec"
+	depends on BR2_LINUX_KERNEL
+	help
+	  ES9038Q2M codec for the DAP. I2S slave, I2C at 0x48.
+	  Sequences clk_en and RESETB, reads register 64, and
+	  exposes the board headphone enable, mute, and gain selects.
+	  Mute and the selects boot low. Polarity and dB are TBD.
+	  Does not write DAC registers.

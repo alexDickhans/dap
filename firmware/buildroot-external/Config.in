@@ -1,2 +1,2 @@
 # DAP BR2_EXTERNAL — local packages go under package/ and are sourced here.
-# v1 ships board support + defconfig only; add custom packages as needed.
+source "$BR2_EXTERNAL_DAP_PATH/package/es9038q2m/Config.in"

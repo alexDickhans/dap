@@ -1,0 +1,411 @@
+// SPDX-License-Identifier: GPL-2.0
+/*
+ * ES9038Q2M for DAP: RK3566 I2S master, DAC slave, 80 MHz XI.
+ *
+ * Does not write registers. Datasheet bit notes exist (clk_gear,
+ * auto_select, soft-start bit 7, master_mode) but the packed bytes
+ * have not been reviewed on the bench, so hw_params only checks the
+ * PCM shape and lets the SoC I2S block run.
+ *
+ * Board GPIOs that are not ES9038 pins:
+ *   clk_en   MST8011 OE, active-high, owned by the mclk gate
+ *   reset    ~{dac_en} wired straight to RESETB. The enable is
+ *            active-high; this driver's reset-gpios flag is
+ *            GPIO_ACTIVE_LOW because that means "assert reset".
+ *   hp-en    active-high, default off (R29 pulldown, TPS65131)
+ *   mute     SoC output into SN74LVC1G11 pin C on the audio board.
+ *            Boot low, which holds that AND output low. Whether low
+ *            is "muted" at the photorelay is TBD.
+ *   sel-iem  SoC output to ADG1412 IN1 and IN3. Logic 1 turns those
+ *            switches on. Boot low (switches off). dB is TBD.
+ *   sel-mid  SoC output to ADG1412 IN2 and IN4. Same rule.
+ */
+#include <linux/clk.h>
+#include <linux/delay.h>
+#include <linux/gpio/consumer.h>
+#include <linux/i2c.h>
+#include <linux/module.h>
+#include <linux/regmap.h>
+#include <sound/pcm.h>
+#include <sound/pcm_params.h>
+#include <sound/soc.h>
+
+#include "es9038q2m.h"
+
+struct es9038q2m_priv {
+	struct regmap *regmap;
+	struct clk *mclk;
+	struct gpio_desc *reset;
+	struct gpio_desc *hp_en;
+	struct gpio_desc *mute;
+	struct gpio_desc *sel_iem;
+	struct gpio_desc *sel_mid;
+	unsigned int status64;
+	bool hp_on;
+	bool mute_level;
+	bool sel_iem_level;
+	bool sel_mid_level;
+	bool warned;
+};
+
+static void es9038q2m_quiesce(void *data)
+{
+	struct es9038q2m_priv *priv = data;
+
+	if (priv->hp_en)
+		gpiod_set_value_cansleep(priv->hp_en, 0);
+	if (priv->mute)
+		gpiod_set_value_cansleep(priv->mute, 0);
+	if (priv->sel_iem)
+		gpiod_set_value_cansleep(priv->sel_iem, 0);
+	if (priv->sel_mid)
+		gpiod_set_value_cansleep(priv->sel_mid, 0);
+	if (priv->reset)
+		gpiod_set_value_cansleep(priv->reset, 1);
+	clk_disable_unprepare(priv->mclk);
+}
+
+static int es9038q2m_set_fmt(struct snd_soc_dai *dai, unsigned int fmt)
+{
+	unsigned int provider = fmt & SND_SOC_DAIFMT_CLOCK_PROVIDER_MASK;
+	unsigned int format = fmt & SND_SOC_DAIFMT_FORMAT_MASK;
+
+	/* Codec consumes BCLK and WS. CBC_CFC is the 6.12 name. */
+	if (provider != SND_SOC_DAIFMT_CBC_CFC)
+		return -EINVAL;
+	if (format != SND_SOC_DAIFMT_I2S)
+		return -EINVAL;
+
+	return 0;
+}
+
+static int es9038q2m_hw_params(struct snd_pcm_substream *substream,
+			       struct snd_pcm_hw_params *params,
+			       struct snd_soc_dai *dai)
+{
+	struct es9038q2m_priv *priv = snd_soc_dai_get_drvdata(dai);
+
+	if (substream->stream != SNDRV_PCM_STREAM_PLAYBACK)
+		return -EINVAL;
+
+	switch (params_rate(params)) {
+	case 48000:
+	case 96000:
+		break;
+	default:
+		/*
+		 * 44.1 kHz is not accepted. i2s1_8ch takes MCLK from
+		 * the CRU (MCLK_I2S1_8CH_TX). The in-tree node leaves
+		 * CLK_I2S1_8CH_TX_SRC at 1188000000, which is not an
+		 * integer multiple of 44100. Native 44.1 needs that
+		 * CRU source retuned (the frac divider
+		 * CLK_I2S1_8CH_TX_FRAC, or another parent that divides
+		 * evenly). dap-play resamples to 48 kHz until then.
+		 */
+		return -EINVAL;
+	}
+	if (params_channels(params) != 2)
+		return -EINVAL;
+
+	switch (params_format(params)) {
+	case SNDRV_PCM_FORMAT_S16_LE:
+	case SNDRV_PCM_FORMAT_S24_LE:
+	case SNDRV_PCM_FORMAT_S32_LE:
+		break;
+	default:
+		return -EINVAL;
+	}
+
+	if (!priv->warned) {
+		dev_warn(dai->dev,
+			 "no DAC register write; analog program is TBD\n");
+		priv->warned = true;
+	}
+	return 0;
+}
+
+static const struct snd_soc_dai_ops es9038q2m_dai_ops = {
+	.set_fmt = es9038q2m_set_fmt,
+	.hw_params = es9038q2m_hw_params,
+};
+
+static struct snd_soc_dai_driver es9038q2m_dai = {
+	.name = "es9038q2m-hifi",
+	.playback = {
+		.stream_name = "Playback",
+		.channels_min = 2,
+		.channels_max = 2,
+		.rates = SNDRV_PCM_RATE_48000 | SNDRV_PCM_RATE_96000,
+		.formats = SNDRV_PCM_FMTBIT_S16_LE |
+			   SNDRV_PCM_FMTBIT_S24_LE |
+			   SNDRV_PCM_FMTBIT_S32_LE,
+	},
+	.ops = &es9038q2m_dai_ops,
+};
+
+static int es9038q2m_hp_get(struct snd_kcontrol *kcontrol,
+			    struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+
+	ucontrol->value.integer.value[0] = priv->hp_on;
+	return 0;
+}
+
+static int es9038q2m_hp_put(struct snd_kcontrol *kcontrol,
+			    struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+	bool on = !!ucontrol->value.integer.value[0];
+
+	if (!priv->hp_en)
+		return -ENODEV;
+	if (priv->hp_on == on)
+		return 0;
+	gpiod_set_value_cansleep(priv->hp_en, on);
+	priv->hp_on = on;
+	return 1;
+}
+
+/*
+ * Control value is the GPIO level, not a confirmed mute or dB step.
+ * 0 is the boot level on all three lines.
+ */
+static int es9038q2m_line_get(struct snd_kcontrol *kcontrol,
+			      struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+	bool level;
+
+	switch (kcontrol->private_value) {
+	case 0:
+		level = priv->mute_level;
+		break;
+	case 1:
+		level = priv->sel_iem_level;
+		break;
+	case 2:
+		level = priv->sel_mid_level;
+		break;
+	default:
+		return -EINVAL;
+	}
+	ucontrol->value.integer.value[0] = level;
+	return 0;
+}
+
+static int es9038q2m_line_put(struct snd_kcontrol *kcontrol,
+			      struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+	struct gpio_desc *gpio;
+	bool *level;
+	bool on = !!ucontrol->value.integer.value[0];
+
+	switch (kcontrol->private_value) {
+	case 0:
+		gpio = priv->mute;
+		level = &priv->mute_level;
+		break;
+	case 1:
+		gpio = priv->sel_iem;
+		level = &priv->sel_iem_level;
+		break;
+	case 2:
+		gpio = priv->sel_mid;
+		level = &priv->sel_mid_level;
+		break;
+	default:
+		return -EINVAL;
+	}
+	if (!gpio)
+		return -ENODEV;
+	if (*level == on)
+		return 0;
+	gpiod_set_value_cansleep(gpio, on);
+	*level = on;
+	return 1;
+}
+
+static int es9038q2m_status_info(struct snd_kcontrol *kcontrol,
+				 struct snd_ctl_elem_info *uinfo)
+{
+	uinfo->type = SNDRV_CTL_ELEM_TYPE_INTEGER;
+	uinfo->count = 1;
+	uinfo->value.integer.min = 0;
+	uinfo->value.integer.max = 255;
+	return 0;
+}
+
+static int es9038q2m_status_get(struct snd_kcontrol *kcontrol,
+				struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+
+	ucontrol->value.integer.value[0] = priv->status64;
+	return 0;
+}
+
+static const struct snd_kcontrol_new es9038q2m_controls[] = {
+	{
+		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
+		.name = "Headphone Enable",
+		.info = snd_ctl_boolean_mono_info,
+		.get = es9038q2m_hp_get,
+		.put = es9038q2m_hp_put,
+	},
+	{
+		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
+		.name = "Mute",
+		.info = snd_ctl_boolean_mono_info,
+		.get = es9038q2m_line_get,
+		.put = es9038q2m_line_put,
+		.private_value = 0,
+	},
+	{
+		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
+		.name = "SEL IEM",
+		.info = snd_ctl_boolean_mono_info,
+		.get = es9038q2m_line_get,
+		.put = es9038q2m_line_put,
+		.private_value = 1,
+	},
+	{
+		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
+		.name = "SEL MID",
+		.info = snd_ctl_boolean_mono_info,
+		.get = es9038q2m_line_get,
+		.put = es9038q2m_line_put,
+		.private_value = 2,
+	},
+	{
+		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
+		.name = "Register 64",
+		.access = SNDRV_CTL_ELEM_ACCESS_READ |
+			  SNDRV_CTL_ELEM_ACCESS_VOLATILE,
+		.info = es9038q2m_status_info,
+		.get = es9038q2m_status_get,
+	},
+};
+
+static const struct snd_soc_component_driver es9038q2m_component = {
+	.name = "es9038q2m",
+	.controls = es9038q2m_controls,
+	.num_controls = ARRAY_SIZE(es9038q2m_controls),
+};
+
+static const struct regmap_config es9038q2m_regmap = {
+	.reg_bits = 8,
+	.val_bits = 8,
+	.max_register = ES9038Q2M_REG_DPLL + 3,
+	.use_single_read = true,
+	.use_single_write = true,
+	.cache_type = REGCACHE_NONE,
+};
+
+static int es9038q2m_i2c_probe(struct i2c_client *client)
+{
+	struct device *dev = &client->dev;
+	struct es9038q2m_priv *priv;
+	unsigned int status;
+	int ret;
+
+	priv = devm_kzalloc(dev, sizeof(*priv), GFP_KERNEL);
+	if (!priv)
+		return -ENOMEM;
+
+	priv->mclk = devm_clk_get(dev, "mclk");
+	if (IS_ERR(priv->mclk))
+		return dev_err_probe(dev, PTR_ERR(priv->mclk), "mclk\n");
+
+	priv->reset = devm_gpiod_get_optional(dev, "reset", GPIOD_OUT_HIGH);
+	if (IS_ERR(priv->reset))
+		return dev_err_probe(dev, PTR_ERR(priv->reset), "reset\n");
+
+	priv->hp_en = devm_gpiod_get_optional(dev, "hp-en", GPIOD_OUT_LOW);
+	if (IS_ERR(priv->hp_en))
+		return dev_err_probe(dev, PTR_ERR(priv->hp_en), "hp-en\n");
+
+	/* Boot low: AND input held low, ADG1412 switches off. */
+	priv->mute = devm_gpiod_get_optional(dev, "mute", GPIOD_OUT_LOW);
+	if (IS_ERR(priv->mute))
+		return dev_err_probe(dev, PTR_ERR(priv->mute), "mute\n");
+
+	priv->sel_iem = devm_gpiod_get_optional(dev, "sel-iem", GPIOD_OUT_LOW);
+	if (IS_ERR(priv->sel_iem))
+		return dev_err_probe(dev, PTR_ERR(priv->sel_iem), "sel-iem\n");
+
+	priv->sel_mid = devm_gpiod_get_optional(dev, "sel-mid", GPIOD_OUT_LOW);
+	if (IS_ERR(priv->sel_mid))
+		return dev_err_probe(dev, PTR_ERR(priv->sel_mid), "sel-mid\n");
+
+	priv->regmap = devm_regmap_init_i2c(client, &es9038q2m_regmap);
+	if (IS_ERR(priv->regmap))
+		return PTR_ERR(priv->regmap);
+
+	i2c_set_clientdata(client, priv);
+
+	/*
+	 * XI before releasing RESETB. Datasheet: hold RESETB low until
+	 * supplies and XI have been stable for at least 1 ms.
+	 * clk_en high turns the MST8011 on (active-high OE).
+	 */
+	ret = clk_prepare_enable(priv->mclk);
+	if (ret)
+		return ret;
+	msleep(1);
+	if (priv->reset) {
+		gpiod_set_value_cansleep(priv->reset, 1);
+		msleep(1);
+		gpiod_set_value_cansleep(priv->reset, 0);
+	}
+
+	ret = regmap_read(priv->regmap, ES9038Q2M_REG_CHIP_STATUS, &status);
+	if (ret) {
+		dev_err(dev, "register 64 read failed (%d); check XI and RESETB\n",
+			ret);
+		if (priv->reset)
+			gpiod_set_value_cansleep(priv->reset, 1);
+		clk_disable_unprepare(priv->mclk);
+		return ret;
+	}
+	priv->status64 = status;
+	dev_info(dev, "register 64 raw 0x%02x (id match TBD)\n", status);
+
+	ret = devm_add_action_or_reset(dev, es9038q2m_quiesce, priv);
+	if (ret)
+		return ret;
+
+	return devm_snd_soc_register_component(dev, &es9038q2m_component,
+					       &es9038q2m_dai, 1);
+}
+
+static const struct of_device_id es9038q2m_of_match[] = {
+	{ .compatible = "ess,es9038q2m" },
+	{ }
+};
+MODULE_DEVICE_TABLE(of, es9038q2m_of_match);
+
+static const struct i2c_device_id es9038q2m_i2c_id[] = {
+	{ "es9038q2m", 0 },
+	{ }
+};
+MODULE_DEVICE_TABLE(i2c, es9038q2m_i2c_id);
+
+static struct i2c_driver es9038q2m_i2c_driver = {
+	.driver = {
+		.name = "es9038q2m",
+		.of_match_table = es9038q2m_of_match,
+	},
+	.probe = es9038q2m_i2c_probe,
+	.id_table = es9038q2m_i2c_id,
+};
+module_i2c_driver(es9038q2m_i2c_driver);
+
+MODULE_DESCRIPTION("ES9038Q2M I2S slave (DAP, no register program)");
+MODULE_LICENSE("GPL");

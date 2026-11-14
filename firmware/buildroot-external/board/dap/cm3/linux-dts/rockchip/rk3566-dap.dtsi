@@ -35,21 +35,22 @@
 	/*
 	 * OE is CM3 pad 54, GPIO3_D5, net clk_en, wired to MST8011 pin 1.
 	 * Symbol text: low drives CLK Hi-Z. Active-high.
-	 * The hog below owns this GPIO while the codec node is disabled.
-	 * Delete that hog before pointing enable-gpios at it.
+	 * The codec enables this clock before it releases RESETB.
+	 * pinctrl pull-down holds the net low until that driver probes.
 	 */
 	mst8011_oe: mst8011-oe {
 		compatible = "gpio-gate-clock";
 		#clock-cells = <0>;
 		clocks = <&mst8011>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&dap_clk_en>;
 		enable-gpios = <&gpio3 RK_PD5 GPIO_ACTIVE_HIGH>;
-		status = "disabled";
 	};
 
 	/*
-	 * Card stays disabled until the ES9038Q2M codec module exists.
 	 * mclk-fs = 256 is the unproven SoC divider ratio, not the DAC XI.
-	 * Do not write it into the DAC clk_gear field.
+	 * Do not write it into the DAC clk_gear field. The codec refuses
+	 * to be BCLK/WS master.
 	 */
 	sound {
 		compatible = "simple-audio-card";
@@ -58,7 +59,6 @@
 		simple-audio-card,mclk-fs = <256>;
 		simple-audio-card,bitclock-master = <&dap_i2s_cpu>;
 		simple-audio-card,frame-master = <&dap_i2s_cpu>;
-		status = "disabled";
 
 		dap_i2s_cpu: simple-audio-card,cpu {
 			sound-dai = <&i2s1_8ch>;
@@ -78,7 +78,10 @@
 	 *   sd    pad 25  GPIO3_D1  I2S1_SDO0_M1     -> DATA2
 	 * i2s1m1_mclk is GPIO3_C6 and is not routed. The DAC XI is the
 	 * MST8011. The SoC node's assigned-clock-rates <1188000000> is
-	 * left alone; 44.1 kHz on that parent is unmeasured.
+	 * CLK_I2S1_8CH_TX_SRC and is left alone. 1188000000 is not an
+	 * integer multiple of 44100, so native 44.1 kHz needs the CRU
+	 * MCLK path retuned (CLK_I2S1_8CH_TX_FRAC, or another parent).
+	 * dap-play resamples to 48 kHz until that exists.
 	 */
 	pinctrl-names = "default";
 	pinctrl-0 = <&i2s1m1_sclktx &i2s1m1_lrcktx &i2s1m1_sdo0>;
@@ -98,7 +101,8 @@
 
 	/*
 	 * ADDR (chip pad 25) is tied to GND. Datasheet ADDR=0 is 8-bit
-	 * write 0x90, Linux reg 0x48. No child driver in 6.12.
+	 * write 0x90, Linux reg 0x48. The out-of-tree es9038q2m module
+	 * binds this node. It reads register 64 and does not write.
 	 *
 	 * ~{dac_en} (CM3 pad 47, GPIO3_D4) is one wire to RESETB, with
 	 * no inverter. The tilde in the net name is wrong: driving the
@@ -114,7 +118,20 @@
 		clocks = <&mst8011_oe>;
 		clock-names = "mclk";
 		reset-gpios = <&gpio3 RK_PD4 GPIO_ACTIVE_LOW>;
-		status = "disabled";
+		/*
+		 * hp_en is active-high (R29 to GND, TPS65131 shutoff).
+		 * mute, sel-iem, and sel-mid are SoC outputs onto the
+		 * audio board. GPIO_ACTIVE_HIGH means the driver does
+		 * not invert the pin. Boot level is low. Polarity of
+		 * "muted" and the gain in dB are TBD.
+		 */
+		hp-en-gpios = <&gpio4 RK_PA6 GPIO_ACTIVE_HIGH>;
+		mute-gpios = <&gpio4 RK_PB0 GPIO_ACTIVE_HIGH>;
+		sel-iem-gpios = <&gpio3 RK_PD3 GPIO_ACTIVE_HIGH>;
+		sel-mid-gpios = <&gpio3 RK_PD2 GPIO_ACTIVE_HIGH>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&dap_dac_en &dap_hp_en &dap_mute &dap_sel_iem &dap_sel_mid>;
+		status = "okay";
 	};
 };
 
@@ -148,67 +165,46 @@
 };
 
 /*
- * Safe levels for enables whose idle state is known.
- * Delete the clk_en and dac_en hogs before enabling mst8011_oe or
- * the codec node; both would request the same GPIO.
- *
- * Lines whose active level is not on the schematic are inputs so
- * firmware does not drive them. GPIO_ACTIVE_HIGH on those means
- * "no inversion", not a measured polarity.
+ * clk_en, dac_en, hp_en, mute, sel_iem, and sel_mid are requested by
+ * the es9038q2m driver as outputs. Pull-downs hold them low until
+ * probe. mute, sel_iem, and sel_mid have no board resistor.
+ * The driver boots those three low. dB and mute polarity are TBD.
  */
-&gpio3 {
-	dap-clk-en {
-		gpio-hog;
-		gpios = <RK_PD5 GPIO_ACTIVE_HIGH>;
-		output-low;
-		line-name = "clk_en";
-	};
+&pinctrl {
+	dap-audio {
+		/* clk_en, pad 54, GPIO3_D5. Active-high MST8011 OE. */
+		dap_clk_en: dap-clk-en {
+			rockchip,pins = <3 RK_PD5 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
 
-	dap-dac-en {
-		gpio-hog;
-		gpios = <RK_PD4 GPIO_ACTIVE_HIGH>;
-		output-low;
-		line-name = "dac_en";
-	};
+		/* dac_en, pad 47, GPIO3_D4. Low holds RESETB asserted. */
+		dap_dac_en: dap-dac-en {
+			rockchip,pins = <3 RK_PD4 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
 
-	/* sel_iem, CM3 pad 45, GPIO3_D3. Gain encoding TBD. */
-	dap-sel-iem {
-		gpio-hog;
-		gpios = <RK_PD3 GPIO_ACTIVE_HIGH>;
-		input;
-		line-name = "sel_iem";
-	};
+		/* hp_en, pad 39, GPIO4_A6. Active-high, board pulldown. */
+		dap_hp_en: dap-hp-en {
+			rockchip,pins = <4 RK_PA6 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
 
-	/* sel_mid, CM3 pad 27, GPIO3_D2. Gain encoding TBD. */
-	dap-sel-mid {
-		gpio-hog;
-		gpios = <RK_PD2 GPIO_ACTIVE_HIGH>;
-		input;
-		line-name = "sel_mid";
+		/* ~{mute}, pad 40, GPIO4_B0. Driven low until probe. */
+		dap_mute: dap-mute {
+			rockchip,pins = <4 RK_PB0 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+
+		/* sel_iem, pad 45, GPIO3_D3. Driven low until probe. */
+		dap_sel_iem: dap-sel-iem {
+			rockchip,pins = <3 RK_PD3 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
+
+		/* sel_mid, pad 27, GPIO3_D2. Driven low until probe. */
+		dap_sel_mid: dap-sel-mid {
+			rockchip,pins = <3 RK_PD2 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
 	};
 };
 
 &gpio4 {
-	/*
-	 * hp_en, CM3 pad 39, GPIO4_A6. R29 is 100k to GND.
-	 * hv_analog sheet: pulldown defaults to shutoff. Active-high.
-	 * Also enables the TPS65131 ±12V rails (U8).
-	 */
-	dap-hp-en {
-		gpio-hog;
-		gpios = <RK_PA6 GPIO_ACTIVE_HIGH>;
-		output-low;
-		line-name = "hp_en";
-	};
-
-	/* ~{mute}, CM3 pad 40, GPIO4_B0. Polarity TBD. Do not drive. */
-	dap-mute {
-		gpio-hog;
-		gpios = <RK_PB0 GPIO_ACTIVE_HIGH>;
-		input;
-		line-name = "mute";
-	};
-
 	/* plug_det, CM3 pad 34, GPIO4_B1. Active level TBD. */
 	dap-plug-det {
 		gpio-hog;

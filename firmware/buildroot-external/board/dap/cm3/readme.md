@@ -38,11 +38,27 @@ carrier. The carrier dts is not applied on the IO board.
 
 Still stubbed
 -------------
-- ES9038Q2M codec (the card node is disabled; no register program)
+- ES9038Q2M register writes. The module binds, turns clk_en on, releases
+  RESETB, and reads register 64. hw_params accepts 48/96 kHz stereo and
+  does not program the chip. Analog audio stays at the power-on default.
+- Mute polarity at the photorelay, and sel_iem / sel_mid gain in dB.
+  Both selects and mute are outputs and boot low (ADG1412 switches off,
+  AND input held low).
+- Headphone enable is a switch, default off.
+- Native 44.1 kHz. i2s1_8ch MCLK comes from the CRU. CLK_I2S1_8CH_TX_SRC
+  stays at 1188000000, which does not divide evenly by 44100. That needs
+  CLK_I2S1_8CH_TX_FRAC or another parent. dap-play resamples to 48 kHz.
 - Panel init sequence (DSI graph is disabled; 6.12 has no this compatible)
 - PWM backlight period
 - Wireless firmware blobs (match the purchased CM3 Wi-Fi/BT SKU)
 - I2C addresses for the BQ25601, the MAX17055, and the ATtiny1616
+
+Playback
+--------
+`/usr/bin/dap-play FILE` runs ffmpeg into the `dap-es9038q2m` ALSA card
+at 48 kHz. `/etc/asound.conf` names that card and puts softvol in front
+of it. The script prints that the register program is still TBD.
+Native 44.1 kHz is not used: it needs a CRU MCLK source.
 
 Kernel strategy (open)
 ----------------------
