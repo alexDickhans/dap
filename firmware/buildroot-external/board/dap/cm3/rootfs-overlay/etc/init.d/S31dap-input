@@ -1,0 +1,19 @@
+#!/bin/sh
+# Dev input path: USB keyboard standing in for the click wheel.
+# Swap later with: dap-input -b input-board
+# That backend is a stub until the ATtiny1616 driver exists.
+
+case "$1" in
+start)
+	mkdir -p /run
+	start-stop-daemon -S -b -m -p /run/dap-input.pid \
+		-x /usr/bin/dap-input -- -b usb-kbd
+	;;
+stop)
+	start-stop-daemon -K -p /run/dap-input.pid -x /usr/bin/dap-input
+	;;
+*)
+	echo "Usage: $0 {start|stop}" >&2
+	exit 1
+	;;
+esac

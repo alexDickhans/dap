@@ -60,6 +60,22 @@ at 48 kHz. `/etc/asound.conf` names that card and puts softvol in front
 of it. The script prints that the register program is still TBD.
 Native 44.1 kHz is not used: it needs a CRU MCLK source.
 
+Input
+-----
+`/usr/bin/dap-input` is the dev click-wheel stand-in. The default
+backend `usb-kbd` reads a USB keyboard via evdev and writes one event
+line per key to `/run/dap-input.sock`:
+
+- up / down: `scroll +1` / `scroll -1` (repeats count)
+- enter: `select`
+- esc: `menu`
+- space: `play`
+- left / right: `prev` / `next`
+
+`dap-input -b input-board` is the swap point for the ATtiny1616 driver.
+That backend exits and says the address and IRQ are TBD. S31dap-input
+starts the USB backend.
+
 Kernel strategy (open)
 ----------------------
 Recommend mainline 6.12.28: it is the RK3566 version Buildroot 2025.02.x
