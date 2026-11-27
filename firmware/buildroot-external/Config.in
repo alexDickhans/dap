@@ -1,3 +1,4 @@
 # DAP BR2_EXTERNAL — local packages go under package/ and are sourced here.
 source "$BR2_EXTERNAL_DAP_PATH/package/es9038q2m/Config.in"
 source "$BR2_EXTERNAL_DAP_PATH/package/dap-input/Config.in"
+source "$BR2_EXTERNAL_DAP_PATH/package/dap-ui/Config.in"

@@ -76,6 +76,23 @@ line per key to `/run/dap-input.sock`:
 That backend exits and says the address and IRQ are TBD. S31dap-input
 starts the USB backend.
 
+Player
+------
+`/usr/bin/dap-ui` is the 640x480 player. It reads the same event lines
+from `/run/dap-input.sock` and draws a list and a now-playing screen.
+On the device it presents through a DRM/KMS dumb buffer (libdrm, no X).
+S40dap-ui starts it. The panel node is still disabled, so a missing
+DRM card is logged and the process keeps reading events.
+
+`make host` in `package/dap-ui` builds a desktop binary that writes
+PNG frames with `--dump-shots`. That binary is not installed on the
+target. With no card mounted at `/media/music`, the screen uses a
+built-in demo library. When `dap-music` has mounted an exFAT card
+there, the list is that tree (flac, mp3, wav, ogg, aac, m4a). Pulling
+the card returns the demo list. Volume on the now-playing screen is a
+unitless step, not a dB value. Peak meters are not connected to PCM.
+Album art is an empty box.
+
 Kernel strategy (open)
 ----------------------
 Recommend mainline 6.12.28: it is the RK3566 version Buildroot 2025.02.x
