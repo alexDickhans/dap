@@ -41,8 +41,9 @@ CONFIG_PHY_ROCKCHIP_INNO_DSIDPHY=m
 # Panel stubs. v6.12.28 panel-sitronix-st7703.c has no
 # forcelead,fl7703 or Newhaven NHD compatible. panel-simple has
 # none either. These two are the in-tree stand-ins for the
-# NHD-3.5-640480EF-MSXP (FL7703NI) until an out-of-tree init
-# sequence lands. They do not make that panel work by themselves.
+# NHD-3.5-640480EF-MSXP (FL7703NI). The dts nodes are on. The
+# init bytes are still TBD. These options do not light the glass
+# by themselves.
 CONFIG_DRM_PANEL_SIMPLE=m
 CONFIG_DRM_PANEL_SITRONIX_ST7703=m
 
@@ -65,10 +66,9 @@ CONFIG_GPIO_ROCKCHIP=y
 # CONFIG_DRM_PANFROST is not set
 # CONFIG_DRM_LIMA is not set
 
-# PWM11_M1 is the DAP backlight pin (GPIO4_C0, CM3 pad 31). The
-# pwm-backlight period is not in the schematic, so the node stays
-# disabled. The driver is built so the pin can be enabled later
-# without a kernel rebuild.
+# PWM11_M1 is the DAP backlight pin (GPIO4_C0, CM3 pad 31).
+# pwm11 is on. The schematic and the BOM do not give a period,
+# so there is still no pwm-backlight node.
 CONFIG_PWM=y
 CONFIG_PWM_ROCKCHIP=m
 

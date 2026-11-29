@@ -8,8 +8,9 @@
  * labels in rk3568-pinctrl.dtsi whose rockchip,pins match those balls.
  *
  * Anything not on that netlist is TBD. No panel init sequence lives
- * here. Linux 6.12.28 has no newhaven,nhd-3.5-640480ef-msxp compatible,
- * so the DSI graph stays status = "disabled".
+ * here or on the schematic. Linux 6.12.28 has no
+ * newhaven,nhd-3.5-640480ef-msxp compatible. VOP2, dsi0, and the
+ * panel are on. ST7703 init bytes are TBD.
  *
  * This file is included by rk3566-dap.dts and by rk3566-dap.dtso.
  * Do not apply the dtbo on top of rk3566-dap.dtb (it would apply twice)
@@ -272,14 +273,16 @@
 /*
  * backlight_pwm is CM3 pad 31, GPIO4_C0, function PWM11_IR_M1.
  * The SoC default pinctrl for pwm11 is pwm11m0 (GPIO3_B6). That is
- * the wrong ball. R38 is 800 ohm from this net to GND, so CTRL idles
- * low. TPS61160 period is not on the schematic. Leave the controller
- * disabled rather than invent a period. No pwm-backlight node.
+ * the wrong ball. R38 is 806 ohm to GND (BOM 0402WGF8060TCE,
+ * LCSC C407662; schematic value was 800), so CTRL idles low.
+ * TPS61160DRVR (LCSC C165143) is PWM on CTRL. No I2C address.
+ * SLVS791E fdim is 5 kHz to 100 kHz. The schematic and the BOM
+ * do not pick one. Controller is on. No pwm-backlight node.
  */
 &pwm11 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pwm11m1_pins>;
-	status = "disabled";
+	status = "okay";
 };
 
 /*
@@ -292,10 +295,15 @@
  * 10k to +3V0, so idle is not in reset. Active-low.
  * VDD is the board +3V0 rail. No regulator node for that rail yet,
  * so vcc-supply / iovcc-supply are omitted.
- * Orientation TBD. No init sequence in this tree.
+ * SCL/SDA are no-connect. Test mode is 9-bit SPI, not I2C.
+ * No address.
+ * Datasheet Rev 4 timing belongs in the st7703 desc, not here:
+ * 31.2 MHz, HFP/HSW/HBP 120/120/120, VFP/VSW/VBP 25/5/12.
+ * Init bytes are not in the datasheet or on the schematic. TBD.
+ * Orientation TBD.
  */
 &dsi0 {
-	status = "disabled";
+	status = "okay";
 	#address-cells = <1>;
 	#size-cells = <0>;
 
@@ -303,7 +311,7 @@
 		compatible = "newhaven,nhd-3.5-640480ef-msxp";
 		reg = <0>;
 		reset-gpios = <&gpio4 RK_PA0 GPIO_ACTIVE_LOW>;
-		status = "disabled";
+		status = "okay";
 
 		port {
 			panel_in_dsi0: endpoint {
@@ -326,15 +334,15 @@
 };
 
 &dsi_dphy0 {
-	status = "disabled";
+	status = "okay";
 };
 
 &vop {
-	status = "disabled";
+	status = "okay";
 };
 
 &vop_mmu {
-	status = "disabled";
+	status = "okay";
 };
 
 &vp1 {

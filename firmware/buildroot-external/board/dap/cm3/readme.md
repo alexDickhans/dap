@@ -48,8 +48,11 @@ Still stubbed
 - Native 44.1 kHz. i2s1_8ch MCLK comes from the CRU. CLK_I2S1_8CH_TX_SRC
   stays at 1188000000, which does not divide evenly by 44100. That needs
   CLK_I2S1_8CH_TX_FRAC or another parent. dap-play resamples to 48 kHz.
-- Panel init sequence (DSI graph is disabled; 6.12 has no this compatible)
-- PWM backlight period
+- Panel init sequence. VOP2, dsi0, the DPHY, and the panel node are
+  on. 6.12 has no this compatible. Bytes are TBD. SCL/SDA are
+  no-connect (9-bit SPI test mode, not I2C).
+- PWM backlight period. pwm11 is on. No pwm-backlight node. The
+  schematic and the BOM do not give a period. TPS61160 has no I2C.
 - Wireless firmware blobs (match the purchased CM3 Wi-Fi/BT SKU)
 - I2C addresses for the BQ25601, the MAX17055, and the ATtiny1616
 
@@ -81,8 +84,9 @@ Player
 `/usr/bin/dap-ui` is the 640x480 player. It reads the same event lines
 from `/run/dap-input.sock` and draws a list and a now-playing screen.
 On the device it presents through a DRM/KMS dumb buffer (libdrm, no X).
-S40dap-ui starts it. The panel node is still disabled, so a missing
-DRM card is logged and the process keeps reading events.
+S40dap-ui starts it. The panel node is on, and 6.12 still has no
+this compatible, so a missing DRM card is logged and the process
+keeps reading events.
 
 `make host` in `package/dap-ui` builds a desktop binary that writes
 PNG frames with `--dump-shots`. That binary is not installed on the
