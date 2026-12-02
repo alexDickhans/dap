@@ -1,0 +1,10 @@
+diff a/firmware/buildroot-external/board/dap/cm3/readme.md b/firmware/buildroot-external/board/dap/cm3/readme.md	(rejected hunks)
+@@ -51,7 +54,7 @@ Still stubbed
+ - Panel init sequence (DSI graph is disabled; 6.12 has no this compatible)
+ - PWM backlight period
+ - Wireless firmware blobs (match the purchased CM3 Wi-Fi/BT SKU)
+-- I2C addresses for the BQ25601, the MAX17055, and the ATtiny1616
++- I2C addresses for the BQ25601 and the ATtiny1616
+ 
+ Playback
+ --------

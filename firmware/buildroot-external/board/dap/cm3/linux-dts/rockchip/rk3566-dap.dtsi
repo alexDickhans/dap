@@ -139,7 +139,7 @@
 /*
  * Power bus. 10k to +3V3 (R45, R44).
  * On the bus: U4 BQ25601DRTWR, U2 MAX17055ETB+.
- * 7-bit addresses are not on the schematic. No nodes until they are.
+ * BQ25601 7-bit address is not on the schematic. No node.
  */
 &i2c4 {
 	#address-cells = <1>;
@@ -147,6 +147,28 @@
 	pinctrl-names = "default";
 	pinctrl-0 = <&i2c4m0_xfer>;
 	status = "okay";
+
+	/*
+	 * U2 MAX17055ETB+. BOM MPN MAX17055ETB+T. SCL/SDA are
+	 * /power/i2c. The TDFN has no address pin. Datasheet
+	 * 19-8726 slave address is 8-bit write 0x6C, Linux reg
+	 * 0x36.
+	 * R8 is 10 mOhm (FRM121WFR010TM) from r_sense+ to GND.
+	 * CSN is r_sense+, CSP is GND. 10000 uOhm.
+	 * ALRT is fuel_gauge_alert on the IO connector, not a
+	 * CM3 pad. No interrupt specifier.
+	 * 6.12.28 binds maxim,max17055 with max17042_battery
+	 * (already =m in the arm64 defconfig).
+	 * capacity is the RepSOC register at
+	 * /sys/class/power_supply/max170xx_battery/capacity.
+	 * No cell model is loaded.
+	 */
+	max17055: max17055@36 {
+		compatible = "maxim,max17055";
+		reg = <0x36>;
+		maxim,rsns-microohm = <10000>;
+		status = "okay";
+	};
 };
 
 /*

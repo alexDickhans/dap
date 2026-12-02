@@ -36,6 +36,9 @@ Default extlinux label `cm3-io` boots in-tree
 M116-D2E16W2). Label `dap` boots `rockchip/rk3566-dap.dtb`, the custom
 carrier. The carrier dts is not applied on the IO board.
 
+Fuel gauge U2 is the MAX17055 on i2c4, reg 0x36. R8 is 10 mOhm.
+Read `/sys/class/power_supply/max170xx_battery/capacity`.
+
 Still stubbed
 -------------
 - ES9038Q2M register writes. The module binds, turns clk_en on, releases
@@ -54,7 +57,7 @@ Still stubbed
 - PWM backlight period. pwm11 is on. No pwm-backlight node. The
   schematic and the BOM do not give a period. TPS61160 has no I2C.
 - Wireless firmware blobs (match the purchased CM3 Wi-Fi/BT SKU)
-- I2C addresses for the BQ25601, the MAX17055, and the ATtiny1616
+- I2C addresses for the BQ25601 and the ATtiny1616
 
 Playback
 --------
