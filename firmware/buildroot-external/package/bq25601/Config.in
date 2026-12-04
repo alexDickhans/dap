@@ -1,0 +1,7 @@
+config BR2_PACKAGE_BQ25601
+	bool "bq25601 USB input current"
+	help
+	  Holds the BQ25601D input current at USB500 (500 mA)
+	  until the CM3 UDC state is configured, then writes
+	  2 A (1C of a 2 Ah cell). Does not write ICHG.
+	  Address is 0x6b (SLUSDA2B).

@@ -1,0 +1,24 @@
+diff a/firmware/buildroot-external/board/dap/cm3/linux-dts/rockchip/rk3566-dap.dtsi b/firmware/buildroot-external/board/dap/cm3/linux-dts/rockchip/rk3566-dap.dtsi	(rejected hunks)
+@@ -138,7 +138,8 @@
+ /*
+  * Power bus. 10k to +3V3 (R45, R44).
+  * On the bus: U4 BQ25601DRTWR, U2 MAX17055ETB+.
+- * 7-bit addresses are not on the schematic. No nodes until they are.
++ * BQ25601D has no address strap. SLUSDA2B slave address is 6BH.
++ * MAX17055 7-bit address is not on the schematic.
+  */
+ &i2c4 {
+ 	#address-cells = <1>;
+@@ -146,6 +147,12 @@
+ 	pinctrl-names = "default";
+ 	pinctrl-0 = <&i2c4m0_xfer>;
+ 	status = "okay";
++
++	bq25601: charger@6b {
++		compatible = "ti,bq25601d";
++		reg = <0x6b>;
++		status = "okay";
++	};
+ };
+ 
+ /*

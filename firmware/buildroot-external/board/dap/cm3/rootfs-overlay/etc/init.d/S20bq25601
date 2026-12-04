@@ -1,0 +1,18 @@
+#!/bin/sh
+# Hold BQ25601 IINDPM at USB500 until the UDC is configured,
+# then set 2 A.
+
+case "$1" in
+start)
+	mkdir -p /run
+	start-stop-daemon -S -b -m -p /run/bq25601.pid \
+		-x /usr/sbin/bq25601
+	;;
+stop)
+	start-stop-daemon -K -p /run/bq25601.pid -x /usr/sbin/bq25601
+	;;
+*)
+	echo "Usage: $0 {start|stop}" >&2
+	exit 1
+	;;
+esac
