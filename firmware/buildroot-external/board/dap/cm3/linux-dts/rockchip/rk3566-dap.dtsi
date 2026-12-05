@@ -103,7 +103,8 @@
 	/*
 	 * ADDR (chip pad 25) is tied to GND. Datasheet ADDR=0 is 8-bit
 	 * write 0x90, Linux reg 0x48. The out-of-tree es9038q2m module
-	 * binds this node. It reads register 64 and does not write.
+	 * binds this node. It reads register 64, clears register 1
+	 * auto_select, and sets register 14 bit 7.
 	 *
 	 * ~{dac_en} (CM3 pad 47, GPIO3_D4) is one wire to RESETB, with
 	 * no inverter. The tilde in the net name is wrong: driving the

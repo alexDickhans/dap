@@ -1,11 +1,13 @@
 // SPDX-License-Identifier: GPL-2.0
 /*
- * ES9038Q2M for DAP: RK3566 I2S master, DAC slave, 80 MHz XI.
+ * ES9038Q2M for DAP: RK3566 I2S master, DAC slave.
+ * XI is MST8011AI-11-33E80.000000, 80.000000 MHz, on the audio board.
  *
- * Does not write registers. Datasheet bit notes exist (clk_gear,
- * auto_select, soft-start bit 7, master_mode) but the packed bytes
- * have not been reviewed on the bench, so hw_params only checks the
- * PCM shape and lets the SoC I2S block run.
+ * After the register 64 read, probe clears register 1 auto_select
+ * and sets register 14 bit 7 (datasheet v1.4). The rest of each
+ * byte stays at the chip value. clk_gear, master_mode, and the
+ * volume registers are not written (TBD). hw_params only checks
+ * the PCM shape and lets the SoC I2S block run.
  *
  * Board GPIOs that are not ES9038 pins:
  *   clk_en   MST8011 OE, active-high, owned by the mclk gate
@@ -45,7 +47,6 @@ struct es9038q2m_priv {
 	bool mute_level;
 	bool sel_iem_level;
 	bool sel_mid_level;
-	bool warned;
 };
 
 static void es9038q2m_quiesce(void *data)
@@ -81,10 +82,8 @@ static int es9038q2m_set_fmt(struct snd_soc_dai *dai, unsigned int fmt)
 
 static int es9038q2m_hw_params(struct snd_pcm_substream *substream,
 			       struct snd_pcm_hw_params *params,
-			       struct snd_soc_dai *dai)
+			       struct snd_soc_dai *dai __maybe_unused)
 {
-	struct es9038q2m_priv *priv = snd_soc_dai_get_drvdata(dai);
-
 	if (substream->stream != SNDRV_PCM_STREAM_PLAYBACK)
 		return -EINVAL;
 
@@ -116,11 +115,6 @@ static int es9038q2m_hw_params(struct snd_pcm_substream *substream,
 		return -EINVAL;
 	}
 
-	if (!priv->warned) {
-		dev_warn(dai->dev,
-			 "no DAC register write; analog program is TBD\n");
-		priv->warned = true;
-	}
 	return 0;
 }
 
@@ -308,6 +302,38 @@ static const struct regmap_config es9038q2m_regmap = {
 	.cache_type = REGCACHE_NONE,
 };
 
+/*
+ * Datasheet v1.4 fields the audio board fixes. The written byte is
+ * the chip's own value with one field changed.
+ *
+ * Register 1 [3:2] auto_select. Power-on 2'b11 hunts DSD, SPDIF, or
+ * serial. The sheet wires I2S slave: BCLK to DATA_CLK, WS to DATA1,
+ * SD to DATA2. 2'b00 uses input_select, which reset leaves at serial.
+ * serial_length and serial_mode stay at the chip value.
+ *
+ * Register 14 [7] soft_start. Power-on 0 ramps the analog to ground.
+ * soft_start_time is not on the sheet. Leave it.
+ *
+ * Not written:
+ *   reg 0     clk_gear is already MCLK = XI. osc_drv TBD.
+ *             Do not write mclk-fs into clk_gear.
+ *   reg 10    master_mode and 128fs_mode power on at 0. 80 MHz is
+ *             not 128*fs. lock_speed TBD.
+ *   reg 15/16 volume. dB TBD.
+ */
+static int es9038q2m_program(struct es9038q2m_priv *priv)
+{
+	int ret;
+
+	ret = regmap_update_bits(priv->regmap, ES9038Q2M_REG_INPUT,
+				 0x0c, 0x00);
+	if (ret)
+		return ret;
+
+	return regmap_update_bits(priv->regmap, ES9038Q2M_REG_SOFT_START,
+				  0x80, 0x80);
+}
+
 static int es9038q2m_i2c_probe(struct i2c_client *client)
 {
 	struct device *dev = &client->dev;
@@ -377,6 +403,15 @@ static int es9038q2m_i2c_probe(struct i2c_client *client)
 	priv->status64 = status;
 	dev_info(dev, "register 64 raw 0x%02x (id match TBD)\n", status);
 
+	ret = es9038q2m_program(priv);
+	if (ret) {
+		dev_err(dev, "DAC register program failed (%d)\n", ret);
+		if (priv->reset)
+			gpiod_set_value_cansleep(priv->reset, 1);
+		clk_disable_unprepare(priv->mclk);
+		return ret;
+	}
+
 	ret = devm_add_action_or_reset(dev, es9038q2m_quiesce, priv);
 	if (ret)
 		return ret;
@@ -407,5 +442,5 @@ static struct i2c_driver es9038q2m_i2c_driver = {
 };
 module_i2c_driver(es9038q2m_i2c_driver);
 
-MODULE_DESCRIPTION("ES9038Q2M I2S slave (DAP, no register program)");
+MODULE_DESCRIPTION("ES9038Q2M I2S slave (DAP)");
 MODULE_LICENSE("GPL");

@@ -42,8 +42,9 @@ Read `/sys/class/power_supply/max170xx_battery/capacity`.
 Still stubbed
 -------------
 - ES9038Q2M register writes. The module binds, turns clk_en on, releases
-  RESETB, and reads register 64. hw_params accepts 48/96 kHz stereo and
-  does not program the chip. Analog audio stays at the power-on default.
+  RESETB, reads register 64, clears register 1 auto_select, and sets
+  register 14 bit 7. clk_gear, master_mode, and volume 15/16 stay at
+  the power-on value (TBD). hw_params checks 48/96 kHz stereo only.
 - Mute polarity at the photorelay, and sel_iem / sel_mid gain in dB.
   Both selects and mute are outputs and boot low (ADG1412 switches off,
   AND input held low).

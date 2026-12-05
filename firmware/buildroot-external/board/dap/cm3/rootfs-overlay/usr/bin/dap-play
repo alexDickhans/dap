@@ -1,7 +1,7 @@
 #!/bin/sh
 # Decode a file and open the DAP ALSA card.
-# Analog output is not programmed: the codec does not write ES9038
-# registers, and Headphone Enable stays off until something sets it.
+# Probe clears auto_select and sets soft-start bit 7. Volume,
+# clk_gear, and Headphone Enable are still TBD.
 # Usage: dap-play FILE
 
 set -eu
@@ -11,7 +11,7 @@ if [ "$#" -ne 1 ]; then
 	exit 2
 fi
 
-echo "dap-play: I2S path only. DAC register program is TBD." >&2
+echo "dap-play: volume and clk_gear are TBD. Headphone Enable stays off." >&2
 echo "dap-play: resampling to 48 kHz. Native 44.1 needs a CRU MCLK source." >&2
 
 exec ffmpeg -hide_banner -nostdin -vn -i "$1" -ac 2 -ar 48000 -f alsa default
