@@ -7,4 +7,6 @@ config BR2_PACKAGE_ES9038Q2M
 	  register 1 auto_select, and sets register 14 bit 7.
 	  clk_gear, master_mode, and volume stay at the chip default.
 	  Exposes headphone enable, mute, and the gain selects.
-	  Mute and the selects boot low. Polarity and dB are TBD.
+	  Play drives hp_en high and releases ~{mute}. Stop
+	  asserts ~{mute} and drops hp_en. sel_iem is -20.8 dB,
+	  sel_mid is -9.6 dB, both open is 0 dB on that divider.

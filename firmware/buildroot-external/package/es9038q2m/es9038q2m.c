@@ -14,13 +14,14 @@
  *   reset    ~{dac_en} wired straight to RESETB. The enable is
  *            active-high; this driver's reset-gpios flag is
  *            GPIO_ACTIVE_LOW because that means "assert reset".
- *   hp-en    active-high, default off (R29 pulldown, TPS65131)
- *   mute     SoC output into SN74LVC1G11 pin C on the audio board.
- *            Boot low, which holds that AND output low. Whether low
- *            is "muted" at the photorelay is TBD.
- *   sel-iem  SoC output to ADG1412 IN1 and IN3. Logic 1 turns those
- *            switches on. Boot low (switches off). dB is TBD.
- *   sel-mid  SoC output to ADG1412 IN2 and IN4. Same rule.
+ *   hp-en    active-high. TPS65131 ENP/ENN (R29 to GND), OPA1622
+ *            EN, and SN74LVC1G11 pin B. Play drives it high.
+ *   mute     ~{mute}, active-low, AND pin C. Low keeps Q1 off
+ *            (GAQW212GS open). High closes it. R33 is 100k to GNDD.
+ *   sel-iem  ADG1412 IN1 and IN3. High closes the 100 ohm shunt
+ *            (-20.8 dB, series 1k). R26 is 100k to +3V3.
+ *   sel-mid  ADG1412 IN2 and IN4. High closes the 499 ohm shunt
+ *            (-9.6 dB). R25 is 100k to +3V3. Both open is 0 dB.
  */
 #include <linux/clk.h>
 #include <linux/delay.h>
@@ -44,6 +45,7 @@ struct es9038q2m_priv {
 	struct gpio_desc *sel_mid;
 	unsigned int status64;
 	bool hp_on;
+	bool playing;
 	bool mute_level;
 	bool sel_iem_level;
 	bool sel_mid_level;
@@ -53,14 +55,15 @@ static void es9038q2m_quiesce(void *data)
 {
 	struct es9038q2m_priv *priv = data;
 
-	if (priv->hp_en)
-		gpiod_set_value_cansleep(priv->hp_en, 0);
+	/* ~{mute} asserted, selects low, then hp_en low. */
 	if (priv->mute)
-		gpiod_set_value_cansleep(priv->mute, 0);
+		gpiod_set_value_cansleep(priv->mute, 1);
 	if (priv->sel_iem)
 		gpiod_set_value_cansleep(priv->sel_iem, 0);
 	if (priv->sel_mid)
 		gpiod_set_value_cansleep(priv->sel_mid, 0);
+	if (priv->hp_en)
+		gpiod_set_value_cansleep(priv->hp_en, 0);
 	if (priv->reset)
 		gpiod_set_value_cansleep(priv->reset, 1);
 	clk_disable_unprepare(priv->mclk);
@@ -118,9 +121,50 @@ static int es9038q2m_hw_params(struct snd_pcm_substream *substream,
 	return 0;
 }
 
+/* hp_en, then the selects, then ~{mute}. Stop is that order reversed. */
+static void es9038q2m_path(struct es9038q2m_priv *priv, bool play)
+{
+	priv->playing = play;
+	if (play) {
+		if (priv->hp_en) {
+			gpiod_set_value_cansleep(priv->hp_en, 1);
+			priv->hp_on = true;
+		}
+		if (priv->sel_iem)
+			gpiod_set_value_cansleep(priv->sel_iem, priv->sel_iem_level);
+		if (priv->sel_mid)
+			gpiod_set_value_cansleep(priv->sel_mid, priv->sel_mid_level);
+		if (priv->mute)
+			gpiod_set_value_cansleep(priv->mute, priv->mute_level);
+		return;
+	}
+
+	if (priv->mute)
+		gpiod_set_value_cansleep(priv->mute, 1);
+	if (priv->sel_iem)
+		gpiod_set_value_cansleep(priv->sel_iem, 0);
+	if (priv->sel_mid)
+		gpiod_set_value_cansleep(priv->sel_mid, 0);
+	if (priv->hp_en) {
+		gpiod_set_value_cansleep(priv->hp_en, 0);
+		priv->hp_on = false;
+	}
+}
+
+static int es9038q2m_mute_stream(struct snd_soc_dai *dai, int mute, int stream)
+{
+	struct es9038q2m_priv *priv = snd_soc_dai_get_drvdata(dai);
+
+	if (stream != SNDRV_PCM_STREAM_PLAYBACK)
+		return 0;
+	es9038q2m_path(priv, !mute);
+	return 0;
+}
+
 static const struct snd_soc_dai_ops es9038q2m_dai_ops = {
 	.set_fmt = es9038q2m_set_fmt,
 	.hw_params = es9038q2m_hw_params,
+	.mute_stream = es9038q2m_mute_stream,
 };
 
 static struct snd_soc_dai_driver es9038q2m_dai = {
@@ -164,8 +208,9 @@ static int es9038q2m_hp_put(struct snd_kcontrol *kcontrol,
 }
 
 /*
- * Control value is the GPIO level, not a confirmed mute or dB step.
- * 0 is the boot level on all three lines.
+ * Mute 1 asserts ~{mute} (wire low, GAQW212GS open).
+ * SEL IEM / SEL MID 1 closes that ADG1412 shunt.
+ * While stopped the pins stay in the stop state.
  */
 static int es9038q2m_line_get(struct snd_kcontrol *kcontrol,
 			      struct snd_ctl_elem_value *ucontrol)
@@ -220,8 +265,9 @@ static int es9038q2m_line_put(struct snd_kcontrol *kcontrol,
 		return -ENODEV;
 	if (*level == on)
 		return 0;
-	gpiod_set_value_cansleep(gpio, on);
 	*level = on;
+	if (priv->playing)
+		gpiod_set_value_cansleep(gpio, on);
 	return 1;
 }
 
@@ -357,8 +403,8 @@ static int es9038q2m_i2c_probe(struct i2c_client *client)
 	if (IS_ERR(priv->hp_en))
 		return dev_err_probe(dev, PTR_ERR(priv->hp_en), "hp-en\n");
 
-	/* Boot low: AND input held low, ADG1412 switches off. */
-	priv->mute = devm_gpiod_get_optional(dev, "mute", GPIOD_OUT_LOW);
+	/* ~{mute} asserted. Wire low, GAQW212GS open. */
+	priv->mute = devm_gpiod_get_optional(dev, "mute", GPIOD_OUT_HIGH);
 	if (IS_ERR(priv->mute))
 		return dev_err_probe(dev, PTR_ERR(priv->mute), "mute\n");
 

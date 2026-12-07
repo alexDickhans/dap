@@ -121,14 +121,16 @@
 		clock-names = "mclk";
 		reset-gpios = <&gpio3 RK_PD4 GPIO_ACTIVE_LOW>;
 		/*
-		 * hp_en is active-high (R29 to GND, TPS65131 shutoff).
-		 * mute, sel-iem, and sel-mid are SoC outputs onto the
-		 * audio board. GPIO_ACTIVE_HIGH means the driver does
-		 * not invert the pin. Boot level is low. Polarity of
-		 * "muted" and the gain in dB are TBD.
+		 * hp_en is active-high (R29 to GND). TPS65131 ENP and
+		 * ENN, OPA1622 EN, SN74LVC1G11 pin B.
+		 * ~{mute} is active-low. GPIO_ACTIVE_LOW asserts mute
+		 * by driving the wire low (GAQW212GS open). R33 on the
+		 * audio board is 100k to GNDD.
+		 * sel-iem and sel-mid are active-high. High closes that
+		 * ADG1412 shunt. Both open is 0 dB.
 		 */
 		hp-en-gpios = <&gpio4 RK_PA6 GPIO_ACTIVE_HIGH>;
-		mute-gpios = <&gpio4 RK_PB0 GPIO_ACTIVE_HIGH>;
+		mute-gpios = <&gpio4 RK_PB0 GPIO_ACTIVE_LOW>;
 		sel-iem-gpios = <&gpio3 RK_PD3 GPIO_ACTIVE_HIGH>;
 		sel-mid-gpios = <&gpio3 RK_PD2 GPIO_ACTIVE_HIGH>;
 		pinctrl-names = "default";
@@ -195,10 +197,13 @@
 };
 
 /*
- * clk_en, dac_en, hp_en, mute, sel_iem, and sel_mid are requested by
- * the es9038q2m driver as outputs. Pull-downs hold them low until
- * probe. mute, sel_iem, and sel_mid have no board resistor.
- * The driver boots those three low. dB and mute polarity are TBD.
+ * clk_en, dac_en, hp_en, mute, sel_iem, and sel_mid are requested
+ * by the es9038q2m driver as outputs.
+ * hp_en: SoC R29 100k to GND, audio-board R34 100k to GNDD.
+ * ~{mute}: audio-board R33 100k to GNDD. Low is muted.
+ * sel_iem / sel_mid: R26 and R25 are 100k to +3V3. The driver
+ * holds those two low until play, so the ADG1412 inputs are
+ * low while the +/-12V rails are down.
  */
 &pinctrl {
 	dap-audio {
@@ -212,22 +217,22 @@
 			rockchip,pins = <3 RK_PD4 RK_FUNC_GPIO &pcfg_pull_down>;
 		};
 
-		/* hp_en, pad 39, GPIO4_A6. Active-high, board pulldown. */
+		/* hp_en, pad 39, GPIO4_A6. Active-high. R29 to GND. */
 		dap_hp_en: dap-hp-en {
 			rockchip,pins = <4 RK_PA6 RK_FUNC_GPIO &pcfg_pull_down>;
 		};
 
-		/* ~{mute}, pad 40, GPIO4_B0. Driven low until probe. */
+		/* ~{mute}, pad 40, GPIO4_B0. Active-low. Low is open relay. */
 		dap_mute: dap-mute {
 			rockchip,pins = <4 RK_PB0 RK_FUNC_GPIO &pcfg_pull_down>;
 		};
 
-		/* sel_iem, pad 45, GPIO3_D3. Driven low until probe. */
+		/* sel_iem, pad 45, GPIO3_D3. High closes the 100 ohm shunt. */
 		dap_sel_iem: dap-sel-iem {
 			rockchip,pins = <3 RK_PD3 RK_FUNC_GPIO &pcfg_pull_down>;
 		};
 
-		/* sel_mid, pad 27, GPIO3_D2. Driven low until probe. */
+		/* sel_mid, pad 27, GPIO3_D2. High closes the 499 ohm shunt. */
 		dap_sel_mid: dap-sel-mid {
 			rockchip,pins = <3 RK_PD2 RK_FUNC_GPIO &pcfg_pull_down>;
 		};

@@ -45,10 +45,6 @@ Still stubbed
   RESETB, reads register 64, clears register 1 auto_select, and sets
   register 14 bit 7. clk_gear, master_mode, and volume 15/16 stay at
   the power-on value (TBD). hw_params checks 48/96 kHz stereo only.
-- Mute polarity at the photorelay, and sel_iem / sel_mid gain in dB.
-  Both selects and mute are outputs and boot low (ADG1412 switches off,
-  AND input held low).
-- Headphone enable is a switch, default off.
 - Native 44.1 kHz. i2s1_8ch MCLK comes from the CRU. CLK_I2S1_8CH_TX_SRC
   stays at 1188000000, which does not divide evenly by 44100. That needs
   CLK_I2S1_8CH_TX_FRAC or another parent. dap-play resamples to 48 kHz.
@@ -67,6 +63,11 @@ Playback
 `/usr/bin/dap-play FILE` runs ffmpeg into the `dap-es9038q2m` ALSA card
 at 48 kHz. `/etc/asound.conf` names that card and puts softvol in front
 of it. The script prints that the register program is still TBD.
+Play drives hp_en high and releases ~{mute} (wire high, GAQW212GS
+closed). Stop asserts ~{mute} (wire low), drops sel_iem and sel_mid,
+then drops hp_en. sel_iem is the 100 ohm shunt, -20.8 dB. sel_mid is
+the 499 ohm shunt, -9.6 dB. Both open is 0 dB on that divider.
+Mute 1 holds the photorelay open during play.
 Native 44.1 kHz is not used: it needs a CRU MCLK source.
 
 Input
