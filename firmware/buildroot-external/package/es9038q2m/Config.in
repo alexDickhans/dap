@@ -5,8 +5,10 @@ config BR2_PACKAGE_ES9038Q2M
 	  ES9038Q2M codec for the DAP. I2S slave, I2C at 0x48.
 	  Sequences clk_en and RESETB, reads register 64, clears
 	  register 1 auto_select, and sets register 14 bit 7.
-	  clk_gear, master_mode, and volume stay at the chip default.
-	  Exposes headphone enable, mute, and the gain selects.
+	  clk_gear and master_mode stay at the chip default.
+	  Volume registers 15 and 16 follow the Volume control
+	  (0x00 is 0 dB, 0.5 dB steps). Exposes headphone enable,
+	  mute, and the gain selects.
 	  Play drives hp_en high, clocks fault_clr once, and
 	  releases ~{mute}. Stop asserts ~{mute} and drops hp_en.
 	  sel_iem is -20.8 dB, sel_mid is -9.6 dB, both open

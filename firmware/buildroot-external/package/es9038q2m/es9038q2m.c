@@ -5,9 +5,10 @@
  *
  * After the register 64 read, probe clears register 1 auto_select
  * and sets register 14 bit 7 (datasheet v1.4). The rest of each
- * byte stays at the chip value. clk_gear, master_mode, and the
- * volume registers are not written (TBD). hw_params only checks
- * the PCM shape and lets the SoC I2S block run.
+ * byte stays at the chip value. clk_gear and master_mode are not
+ * written (TBD). Volume is registers 15 and 16: 0x00 is 0 dB,
+ * 0.5 dB steps. The Volume control writes one code to both.
+ * hw_params only checks the PCM shape and lets the SoC I2S block run.
  *
  * Board GPIOs that are not ES9038 pins:
  *   clk_en   MST8011 OE, active-high, owned by the mclk gate
@@ -300,7 +301,73 @@ static int es9038q2m_status_get(struct snd_kcontrol *kcontrol,
 	return 0;
 }
 
+/*
+ * Registers 15 (left) and 16 (right). Datasheet v1.4: 0x00 is 0 dB,
+ * one code is 0.5 dB of attenuation, through 0xFF at -127.5 dB.
+ * Both channels get the same code. dap-ui sends that code.
+ */
+static int es9038q2m_volume_info(struct snd_kcontrol *kcontrol __maybe_unused,
+				 struct snd_ctl_elem_info *uinfo)
+{
+	uinfo->type = SNDRV_CTL_ELEM_TYPE_INTEGER;
+	uinfo->count = 1;
+	uinfo->value.integer.min = 0;
+	uinfo->value.integer.max = 255;
+	return 0;
+}
+
+static int es9038q2m_volume_get(struct snd_kcontrol *kcontrol,
+				struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+	unsigned int code;
+	int ret;
+
+	ret = regmap_read(priv->regmap, ES9038Q2M_REG_VOLUME1, &code);
+	if (ret)
+		return ret;
+	ucontrol->value.integer.value[0] = code;
+	return 0;
+}
+
+static int es9038q2m_volume_put(struct snd_kcontrol *kcontrol,
+				struct snd_ctl_elem_value *ucontrol)
+{
+	struct snd_soc_component *component = snd_kcontrol_chip(kcontrol);
+	struct es9038q2m_priv *priv = snd_soc_component_get_drvdata(component);
+	unsigned int code = ucontrol->value.integer.value[0];
+	unsigned int left, right;
+	int ret;
+
+	if (code > 255)
+		return -EINVAL;
+	ret = regmap_read(priv->regmap, ES9038Q2M_REG_VOLUME1, &left);
+	if (ret)
+		return ret;
+	ret = regmap_read(priv->regmap, ES9038Q2M_REG_VOLUME2, &right);
+	if (ret)
+		return ret;
+	if (left == code && right == code)
+		return 0;
+
+	ret = regmap_write(priv->regmap, ES9038Q2M_REG_VOLUME1, code);
+	if (ret)
+		return ret;
+	ret = regmap_write(priv->regmap, ES9038Q2M_REG_VOLUME2, code);
+	if (ret)
+		return ret;
+	return 1;
+}
+
 static const struct snd_kcontrol_new es9038q2m_controls[] = {
+	{
+		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
+		.name = "Volume",
+		.info = es9038q2m_volume_info,
+		.get = es9038q2m_volume_get,
+		.put = es9038q2m_volume_put,
+	},
 	{
 		.iface = SNDRV_CTL_ELEM_IFACE_MIXER,
 		.name = "Headphone Enable",
@@ -374,7 +441,7 @@ static const struct regmap_config es9038q2m_regmap = {
  *             Do not write mclk-fs into clk_gear.
  *   reg 10    master_mode and 128fs_mode power on at 0. 80 MHz is
  *             not 128*fs. lock_speed TBD.
- *   reg 15/16 volume. dB TBD.
+ * Volume registers 15 and 16 are the Volume control, not probe.
  */
 static int es9038q2m_program(struct es9038q2m_priv *priv)
 {

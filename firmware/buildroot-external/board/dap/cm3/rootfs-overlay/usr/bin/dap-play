@@ -1,8 +1,8 @@
 #!/bin/sh
 # Decode a file and open the DAP ALSA card.
 # The stream drives hp_en high, clocks fault_clr once, and releases
-# ~{mute}. Stop drops hp_en and asserts ~{mute}. The codec still
-# does not write ES9038 registers.
+# ~{mute}. Stop drops hp_en and asserts ~{mute}. Volume is registers
+# 15 and 16, written by dap-ui. Softvol stays at 0 dB.
 # Usage: dap-play FILE
 
 set -eu
@@ -12,7 +12,7 @@ if [ "$#" -ne 1 ]; then
 	exit 2
 fi
 
-echo "dap-play: hp_en on, fault_clr clocked once, ~{mute} released. DAC register program is TBD." >&2
+echo "dap-play: hp_en on, fault_clr clocked once, ~{mute} released. Volume is dap-ui." >&2
 echo "dap-play: resampling to 48 kHz. Native 44.1 needs a CRU MCLK source." >&2
 
 exec ffmpeg -hide_banner -nostdin -vn -i "$1" -ac 2 -ar 48000 -f alsa default

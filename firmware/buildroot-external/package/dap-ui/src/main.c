@@ -46,7 +46,7 @@ static void usage(void)
 static void shot(struct ui *ui, uint32_t *fb, const char *dir, const char *name)
 {
 	char path[512];
-	char st[192];
+	char st[256];
 
 	snprintf(path, sizeof path, "%s/%s", dir, name);
 	ui_draw(ui, fb);
@@ -62,7 +62,7 @@ static int dump_shots(const char *dir)
 {
 	struct ui *ui;
 	uint32_t *fb;
-	char st[192];
+	char st[256];
 
 	if (mkdir(dir, 0755) < 0 && errno != EEXIST) {
 		fprintf(stderr, "dap-ui: mkdir %s: %s\n", dir, strerror(errno));
@@ -72,10 +72,13 @@ static int dump_shots(const char *dir)
 	fb = calloc((size_t)DAP_W * DAP_H, sizeof *fb);
 	if (!ui || !fb)
 		return 1;
+	if (dap_vol_code(100) != 0 || dap_vol_code(0) != 102 ||
+	    dap_vol_code(50) != 51)
+		return 1;
 
 	shot(ui, fb, dir, "dap-ui-library.png");
 	ui_status(ui, st, sizeof st);
-	if (!strstr(st, "row=North Room"))
+	if (!strstr(st, "row=Why I Like the Robins"))
 		return 1;
 
 	if (!ui_handle_line(ui, "scroll -1"))
@@ -89,7 +92,7 @@ static int dump_shots(const char *dir)
 		return 1;
 	shot(ui, fb, dir, "dap-ui-tracks.png");
 	ui_status(ui, st, sizeof st);
-	if (!strstr(st, "row=01 First Light.flac"))
+	if (!strstr(st, "row=01 Why I Like the Robins.flac"))
 		return 1;
 
 	if (!ui_handle_line(ui, "select"))
@@ -97,22 +100,24 @@ static int dump_shots(const char *dir)
 	ui_tick(ui, 72000);
 	shot(ui, fb, dir, "dap-ui-now-playing.png");
 	ui_status(ui, st, sizeof st);
-	if (!strstr(st, "track=First Light") || !strstr(st, "paused=0") ||
-	    !strstr(st, "elapsed=72000"))
+	if (!strstr(st, "track=Why I Like the Robins") || !strstr(st, "paused=0") ||
+	    !strstr(st, "elapsed=72000") || !strstr(st, "art=1"))
 		return 1;
 
 	if (!ui_handle_line(ui, "scroll +1"))
 		return 1;
 	shot(ui, fb, dir, "dap-ui-volume.png");
 	ui_status(ui, st, sizeof st);
-	if (!strstr(st, "showvol=1") || !strstr(st, "vol=13"))
+	if (!strstr(st, "showvol=1") || !strstr(st, "vol=13") ||
+	    !strstr(st, "art=1"))
 		return 1;
 
 	if (!ui_handle_line(ui, "play"))
 		return 1;
 	shot(ui, fb, dir, "dap-ui-paused.png");
 	ui_status(ui, st, sizeof st);
-	if (!strstr(st, "paused=1") || !strstr(st, "showvol=0"))
+	if (!strstr(st, "paused=1") || !strstr(st, "showvol=0") ||
+	    !strstr(st, "art=1"))
 		return 1;
 
 	if (!ui_handle_line(ui, "next"))
@@ -120,14 +125,31 @@ static int dump_shots(const char *dir)
 	shot(ui, fb, dir, "dap-ui-next.png");
 	ui_status(ui, st, sizeof st);
 	if (!strstr(st, "track=Window") || !strstr(st, "paused=0") ||
-	    !strstr(st, "elapsed=0"))
+	    !strstr(st, "elapsed=0") || !strstr(st, "art=1"))
 		return 1;
 
 	if (!ui_handle_line(ui, "menu"))
 		return 1;
 	shot(ui, fb, dir, "dap-ui-menu.png");
 	ui_status(ui, st, sizeof st);
-	if (!strstr(st, "screen=list") || !strstr(st, "path=North Room"))
+	if (!strstr(st, "screen=files") ||
+	    !strstr(st, "path=Why I Like the Robins"))
+		return 1;
+
+	if (!ui_handle_line(ui, "menu") || !ui_handle_line(ui, "menu"))
+		return 1;
+	shot(ui, fb, dir, "dap-ui-search.png");
+	ui_status(ui, st, sizeof st);
+	if (!strstr(st, "screen=search") || !strstr(st, "path=robins") ||
+	    !strstr(st, "row=Why I Like the Robins"))
+		return 1;
+
+	if (!ui_handle_line(ui, "menu"))
+		return 1;
+	shot(ui, fb, dir, "dap-ui-files.png");
+	ui_status(ui, st, sizeof st);
+	if (!strstr(st, "screen=files") || !strstr(st, "path=Music") ||
+	    !strstr(st, "row=Why I Like the Robins"))
 		return 1;
 
 	if (ui_handle_line(ui, "not-an-event"))

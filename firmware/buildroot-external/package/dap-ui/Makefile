@@ -3,7 +3,7 @@
 
 CC ?= gcc
 CFLAGS ?= -Wall -Wextra -Isrc
-COMMON = src/main.c src/ui.c src/draw.c
+COMMON = src/main.c src/ui.c src/draw.c src/art.c
 
 .PHONY: all host clean
 

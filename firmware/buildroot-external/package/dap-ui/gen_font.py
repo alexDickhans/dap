@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Emit src/font5x7.h. Original 5x7 glyphs, not ProFont and not the theme."""
+"""Write src/font5x7.h. 5x7 we drew. Not ProFont, not the theme."""
 
 GLYPHS = {
     " ": [".....", ".....", ".....", ".....", ".....", ".....", "....."],

@@ -1,6 +1,6 @@
 ################################################################################
 #
-# dap-ui — 640x480 player. DRM/KMS, no X.
+# dap-ui - 640x480 player. DRM/KMS, no X.
 #
 ################################################################################
 
@@ -19,6 +19,8 @@ endef
 
 define DAP_UI_INSTALL_TARGET_CMDS
 	$(INSTALL) -D -m 0755 $(@D)/dap-ui $(TARGET_DIR)/usr/bin/dap-ui
+	$(INSTALL) -D -m 0644 $(@D)/demo-cover.jpg \
+		$(TARGET_DIR)/usr/share/dap-ui/demo-cover.jpg
 endef
 
 $(eval $(generic-package))

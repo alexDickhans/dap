@@ -43,8 +43,9 @@ Still stubbed
 -------------
 - ES9038Q2M register writes. The module binds, turns clk_en on, releases
   RESETB, reads register 64, clears register 1 auto_select, and sets
-  register 14 bit 7. clk_gear, master_mode, and volume 15/16 stay at
-  the power-on value (TBD). hw_params checks 48/96 kHz stereo only.
+  register 14 bit 7. clk_gear and master_mode stay at the power-on
+  value (TBD). Volume is registers 15 and 16 (0x00 is 0 dB, 0.5 dB
+  steps). hw_params checks 48/96 kHz stereo only.
 - Native 44.1 kHz. i2s1_8ch MCLK comes from the CRU. CLK_I2S1_8CH_TX_SRC
   stays at 1188000000, which does not divide evenly by 44100. That needs
   CLK_I2S1_8CH_TX_FRAC or another parent. dap-play resamples to 48 kHz.
@@ -62,7 +63,8 @@ Playback
 --------
 `/usr/bin/dap-play FILE` runs ffmpeg into the `dap-es9038q2m` ALSA card
 at 48 kHz. `/etc/asound.conf` names that card and puts softvol in front
-of it. The script prints that the register program is still TBD.
+of it. Softvol stays at 0 dB. Volume is ES9038 registers 15 and 16,
+written by dap-ui.
 Play drives hp_en high, clocks fault_clr once, and releases ~{mute}
 (wire high, GAQW212GS closed). Stop asserts ~{mute} (wire low), drops
 sel_iem and sel_mid, then drops hp_en. That edge sets U11 Q (D is
@@ -91,7 +93,7 @@ starts the USB backend.
 Player
 ------
 `/usr/bin/dap-ui` is the 640x480 player. It reads the same event lines
-from `/run/dap-input.sock` and draws a list and a now-playing screen.
+from `/run/dap-input.sock` and draws files, search, and now-playing.
 On the device it presents through a DRM/KMS dumb buffer (libdrm, no X).
 S40dap-ui starts it. The panel node is on, and 6.12 still has no
 this compatible, so a missing DRM card is logged and the process
@@ -103,8 +105,26 @@ target. With no card mounted at `/media/music`, the screen uses a
 built-in demo library. When `dap-music` has mounted an exFAT card
 there, the list is that tree (flac, mp3, wav, ogg, aac, m4a). Pulling
 the card returns the demo list. Volume on the now-playing screen is a
-unitless step, not a dB value. Peak meters are not connected to PCM.
-Album art is an empty box.
+step from 0 to 100. The line under the bar is that step over 100, and
+centered, the dB (step 100 is 0 dB, step 0 is -51 dB). That step is
+`amixer -c dap-es9038q2m sset Volume` with code
+(102 * (100 - step) + 50) / 100. Softvol stays at 0 dB. The peak bars read `/run/dap-peak`
+(left and right, 0-100). No file, both are empty. `make host` steps
+the heights. Selecting a file runs `dap-play` on that path. Pause
+stops that process. Next and prev replace it.
+Album art is an embedded picture in the file (ffmpeg, one frame),
+or else cover.jpg, folder.jpg, cover.png beside it. No picture, no
+box. The demo album is Why I Like the Robins (Hum). Its cover is
+`demo-cover.jpg` in this package, installed at
+`/usr/share/dap-ui/demo-cover.jpg`. Files is the folder list. Search
+is a fixed query. Menu at the top of Files opens Search. `make host`
+writes both screens.
+Title, artist, album, and the length come from the file when ffprobe
+can see them. No title tag, and the line stays the filename without
+the extension.
+The corner percent is
+`/sys/class/power_supply/max170xx_battery/capacity`. No file, no
+readout.
 
 Kernel strategy (open)
 ----------------------

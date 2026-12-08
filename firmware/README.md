@@ -57,7 +57,7 @@ Outputs (typical):
 - `output/images/u-boot-rockchip.bin`, `bl31.elf`, `rk3566_ddr_1056MHz_v1.18.bin`
 - `output/images/Image` — Linux. The defconfig currently selects mainline 6.12.28. That choice is not locked; see `configs/kernel-radxa-rkr4.1.config`.
 - `output/images/rockchip/rk3566-radxa-cm3-io.dtb` — stock RC119 CM3-IO, the default extlinux label
-- `output/images/rockchip/rk3566-dap.dtb` — DAP carrier. Not the default boot. The `dap` label enables the ES9038Q2M card (`dap-es9038q2m`). `dap-play` sends ffmpeg to that card. Probe writes register 1 and register 14 bit 7. Volume is still TBD. `dap-ui` is the 640x480 player and reads `/run/dap-input.sock`.
+- `output/images/rockchip/rk3566-dap.dtb` — DAP carrier. Not the default boot. The `dap` label enables the ES9038Q2M card (`dap-es9038q2m`). `dap-play` sends ffmpeg to that card. Probe writes register 1 and register 14 bit 7. dap-ui writes volume registers 15 and 16. `dap-ui` is the 640x480 player and reads `/run/dap-input.sock`.
 - `output/host/` — host tools + cross toolchain (also packaged by `make sdk`)
 
 Dev Image (SSH)
