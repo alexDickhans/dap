@@ -22,6 +22,8 @@
  *            (-20.8 dB, series 1k). R26 is 100k to +3V3.
  *   sel-mid  ADG1412 IN2 and IN4. High closes the 499 ohm shunt
  *            (-9.6 dB). R25 is 100k to +3V3. Both open is 0 dB.
+ *   fault-clr U11 CLK. D and ~{PRE} are +3V3. R54 holds CLK
+ *            low. One rising edge after hp_en sets Q (AND pin A).
  */
 #include <linux/clk.h>
 #include <linux/delay.h>
@@ -43,6 +45,7 @@ struct es9038q2m_priv {
 	struct gpio_desc *mute;
 	struct gpio_desc *sel_iem;
 	struct gpio_desc *sel_mid;
+	struct gpio_desc *fault_clr;
 	unsigned int status64;
 	bool hp_on;
 	bool playing;
@@ -121,7 +124,7 @@ static int es9038q2m_hw_params(struct snd_pcm_substream *substream,
 	return 0;
 }
 
-/* hp_en, then the selects, then ~{mute}. Stop is that order reversed. */
+/* hp_en, one CLK rise, then the selects, then ~{mute}. */
 static void es9038q2m_path(struct es9038q2m_priv *priv, bool play)
 {
 	priv->playing = play;
@@ -130,6 +133,12 @@ static void es9038q2m_path(struct es9038q2m_priv *priv, bool play)
 			gpiod_set_value_cansleep(priv->hp_en, 1);
 			priv->hp_on = true;
 		}
+		/*
+		 * U11 D is +3V3. R54 holds CLK low, and nothing else
+		 * sets Q. This rising edge is the set. Stop leaves it.
+		 */
+		if (priv->fault_clr)
+			gpiod_set_value_cansleep(priv->fault_clr, 1);
 		if (priv->sel_iem)
 			gpiod_set_value_cansleep(priv->sel_iem, priv->sel_iem_level);
 		if (priv->sel_mid)
@@ -402,6 +411,13 @@ static int es9038q2m_i2c_probe(struct i2c_client *client)
 	priv->hp_en = devm_gpiod_get_optional(dev, "hp-en", GPIOD_OUT_LOW);
 	if (IS_ERR(priv->hp_en))
 		return dev_err_probe(dev, PTR_ERR(priv->hp_en), "hp-en\n");
+
+	/* CLK low until the play path. R54 is 100k to GNDD. */
+	priv->fault_clr = devm_gpiod_get_optional(dev, "fault-clr",
+						  GPIOD_OUT_LOW);
+	if (IS_ERR(priv->fault_clr))
+		return dev_err_probe(dev, PTR_ERR(priv->fault_clr),
+				     "fault-clr\n");
 
 	/* ~{mute} asserted. Wire low, GAQW212GS open. */
 	priv->mute = devm_gpiod_get_optional(dev, "mute", GPIOD_OUT_HIGH);

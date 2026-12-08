@@ -128,13 +128,16 @@
 		 * audio board is 100k to GNDD.
 		 * sel-iem and sel-mid are active-high. High closes that
 		 * ADG1412 shunt. Both open is 0 dB.
+		 * fault_clr is U11 CLK. D and ~{PRE} are +3V3. R54
+		 * is 100k to GNDD. One rising edge after hp_en sets Q.
 		 */
 		hp-en-gpios = <&gpio4 RK_PA6 GPIO_ACTIVE_HIGH>;
 		mute-gpios = <&gpio4 RK_PB0 GPIO_ACTIVE_LOW>;
 		sel-iem-gpios = <&gpio3 RK_PD3 GPIO_ACTIVE_HIGH>;
 		sel-mid-gpios = <&gpio3 RK_PD2 GPIO_ACTIVE_HIGH>;
+		fault-clr-gpios = <&gpio4 RK_PA7 GPIO_ACTIVE_HIGH>;
 		pinctrl-names = "default";
-		pinctrl-0 = <&dap_dac_en &dap_hp_en &dap_mute &dap_sel_iem &dap_sel_mid>;
+		pinctrl-0 = <&dap_dac_en &dap_hp_en &dap_mute &dap_sel_iem &dap_sel_mid &dap_fault_clr>;
 		status = "okay";
 	};
 };
@@ -197,10 +200,11 @@
 };
 
 /*
- * clk_en, dac_en, hp_en, mute, sel_iem, and sel_mid are requested
- * by the es9038q2m driver as outputs.
+ * clk_en, dac_en, hp_en, mute, sel_iem, sel_mid, and fault_clr
+ * are requested by the es9038q2m driver as outputs.
  * hp_en: SoC R29 100k to GND, audio-board R34 100k to GNDD.
  * ~{mute}: audio-board R33 100k to GNDD. Low is muted.
+ * fault_clr: audio-board R54 100k to GNDD. U11 CLK.
  * sel_iem / sel_mid: R26 and R25 are 100k to +3V3. The driver
  * holds those two low until play, so the ADG1412 inputs are
  * low while the +/-12V rails are down.
@@ -236,6 +240,11 @@
 		dap_sel_mid: dap-sel-mid {
 			rockchip,pins = <3 RK_PD2 RK_FUNC_GPIO &pcfg_pull_down>;
 		};
+
+		/* fault_clr, pad 29, GPIO4_A7. U11 CLK. R54 to GNDD. */
+		dap_fault_clr: dap-fault-clr {
+			rockchip,pins = <4 RK_PA7 RK_FUNC_GPIO &pcfg_pull_down>;
+		};
 	};
 };
 
@@ -246,14 +255,6 @@
 		gpios = <RK_PB1 GPIO_ACTIVE_HIGH>;
 		input;
 		line-name = "plug_det";
-	};
-
-	/* fault_clr, CM3 pad 29, GPIO4_A7. Active level TBD. */
-	dap-fault-clr {
-		gpio-hog;
-		gpios = <RK_PA7 GPIO_ACTIVE_HIGH>;
-		input;
-		line-name = "fault_clr";
 	};
 
 	/* input_irq, CM3 pad 281, GPIO4_A1. Trigger TBD. */

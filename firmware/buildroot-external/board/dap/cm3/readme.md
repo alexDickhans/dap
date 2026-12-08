@@ -63,10 +63,12 @@ Playback
 `/usr/bin/dap-play FILE` runs ffmpeg into the `dap-es9038q2m` ALSA card
 at 48 kHz. `/etc/asound.conf` names that card and puts softvol in front
 of it. The script prints that the register program is still TBD.
-Play drives hp_en high and releases ~{mute} (wire high, GAQW212GS
-closed). Stop asserts ~{mute} (wire low), drops sel_iem and sel_mid,
-then drops hp_en. sel_iem is the 100 ohm shunt, -20.8 dB. sel_mid is
-the 499 ohm shunt, -9.6 dB. Both open is 0 dB on that divider.
+Play drives hp_en high, clocks fault_clr once, and releases ~{mute}
+(wire high, GAQW212GS closed). Stop asserts ~{mute} (wire low), drops
+sel_iem and sel_mid, then drops hp_en. That edge sets U11 Q (D is
++3V3). Q is AND pin A. Power-up does not set it. sel_iem is the
+100 ohm shunt, -20.8 dB. sel_mid is the 499 ohm shunt, -9.6 dB.
+Both open is 0 dB on that divider.
 Mute 1 holds the photorelay open during play.
 Native 44.1 kHz is not used: it needs a CRU MCLK source.
 
