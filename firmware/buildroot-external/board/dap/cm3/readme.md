@@ -133,12 +133,25 @@ Flashing
    do not name the partition `rootfs`. The board mounts it read-only
    at `/media/music`.
 
+USB disk
+--------
+S46dap-usb runs `/usr/bin/dap-usb-gadget.sh` and binds the OTG
+port. The LUN is the sdmmc0 disk (sysfs `fe2b0000`), the whole
+card, not a partition. The eMMC (`fe310000`, U-Boot mmc 0, the
+rootfs) is never the LUN, and neither is a file on that rootfs.
+No card: the gadget still binds, with an empty LUN. While the
+LUN holds the card, `/media/music` is unmounted. `S46dap-usb stop`
+gives the card back to dap-music and releases the port.
+idVendor 0x1d6b is the Linux Foundation placeholder.
+
 Overlay notes
 -------------
 rootfs-overlay/ provides:
   /etc/dap/version          image identity stub
   /etc/asound.conf          ALSA placeholder (card name TBD → ES9038Q2M)
-  /usr/bin/dap-usb-gadget.sh  configfs gadget helper sketch (needs kernel)
+  /usr/bin/dap-usb-gadget.sh  USB disk: sdmmc0 (fe2b0000) only
+  /etc/init.d/S46dap-usb      start it; no card, empty LUN
+  /etc/udev/rules.d/99-dap-usb-gadget.rules
   /usr/sbin/dap-music        mount sdmmc0 exFAT at /media/music, read-only
   /etc/udev/rules.d/99-dap-music.rules
   /etc/init.d/S45dap-music   coldplug fallback for that mount

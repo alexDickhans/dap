@@ -13,8 +13,9 @@ CONFIG_SND_SIMPLE_CARD=m
 
 # DWC3 gadget. rk356x usb_host0_xhci is dr_mode = "otg"; rk3566.dtsi
 # limits that controller to high-speed on usb2phy0_otg. Dual-role
-# keeps the gadget function. dap-usb-gadget.sh binds configfs
-# mass-storage. FunctionFS stays available for a later function.
+# keeps the gadget function. S46dap-usb runs dap-usb-gadget.sh,
+# which binds configfs mass-storage to sdmmc0. FunctionFS stays
+# available for a later function.
 CONFIG_USB_DWC3=y
 CONFIG_USB_DWC3_DUAL_ROLE=y
 CONFIG_USB_GADGET=y
