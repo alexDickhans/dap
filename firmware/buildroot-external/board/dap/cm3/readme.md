@@ -57,7 +57,9 @@ Still stubbed
 - PWM backlight period. pwm11 is on. No pwm-backlight node. The
   schematic and the BOM do not give a period. TPS61160 has no I2C.
 - Wireless firmware blobs (match the purchased CM3 Wi-Fi/BT SKU)
-- I2C addresses for the BQ25601 and the ATtiny1616
+- BQ25601 address is 0x6b. IINDPM stays at USB500 until the
+  UDC is configured, then 2 A (1C of a 2 Ah cell).
+- I2C addresses for the ATtiny1616
 
 Playback
 --------

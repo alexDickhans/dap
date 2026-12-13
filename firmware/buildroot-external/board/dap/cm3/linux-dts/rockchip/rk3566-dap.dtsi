@@ -139,7 +139,7 @@
 /*
  * Power bus. 10k to +3V3 (R45, R44).
  * On the bus: U4 BQ25601DRTWR, U2 MAX17055ETB+.
- * BQ25601 7-bit address is not on the schematic. No node.
+ * BQ25601D has no address strap. SLUSDA2B slave address is 6BH.
  */
 &i2c4 {
 	#address-cells = <1>;
@@ -167,6 +167,12 @@
 		compatible = "maxim,max17055";
 		reg = <0x36>;
 		maxim,rsns-microohm = <10000>;
+		status = "okay";
+	};
+
+	bq25601: charger@6b {
+		compatible = "ti,bq25601d";
+		reg = <0x6b>;
 		status = "okay";
 	};
 };
