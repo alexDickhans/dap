@@ -1,0 +1,7 @@
+config BR2_PACKAGE_DAP_UI
+	bool "dap-ui player"
+	select BR2_PACKAGE_LIBDRM
+	help
+	  640x480 player for the DAP panel. Reads click-wheel
+	  events from /run/dap-input.sock and presents them on
+	  a DRM/KMS dumb buffer. No X server.

@@ -1,0 +1,23 @@
+# Installed by post-build.sh. The cm3-io fdt line is filled from
+# BR2_LINUX_KERNEL_INTREE_DTS_NAME (rockchip/rk3566-radxa-cm3-io.dtb
+# when the dirname is kept).
+# root=PARTLABEL=rootfs matches genimage.cfg. Do not hard-code
+# /dev/mmcblkN: which MMC is the SD slot versus eMMC is TBD until
+# a boot on this SKU.
+# ttyS2,1500000n8 matches the CM3-IO uart2 console and the getty.
+# The on-target tty name has not been confirmed on hardware.
+
+DEFAULT cm3-io
+
+LABEL cm3-io
+	kernel /boot/Image
+	fdt @IO_FDT@
+	append root=PARTLABEL=rootfs rootwait console=ttyS2,1500000n8
+
+# DAP carrier. UART2_M0 is unconnected on that board, so this label
+# has no console=. Do not boot it on the RC119 CM3-IO: the pinmux
+# is the custom carrier, not the IO board header.
+LABEL dap
+	kernel /boot/Image
+	fdt /boot/rockchip/rk3566-dap.dtb
+	append root=PARTLABEL=rootfs rootwait

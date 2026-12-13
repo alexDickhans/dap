@@ -1,0 +1,7 @@
+config BR2_PACKAGE_DAP_INPUT
+	bool "dap-input click-wheel stand-in"
+	help
+	  Reads a USB keyboard through evdev and emits click-wheel
+	  events (scroll, select, menu, play, prev, next) on a
+	  local socket. The input-board backend is a stub for the
+	  ATtiny1616 driver, which is not written yet.

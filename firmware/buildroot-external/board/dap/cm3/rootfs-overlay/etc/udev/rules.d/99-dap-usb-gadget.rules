@@ -1,0 +1,5 @@
+# sdmmc0 is mmc@fe2b0000. eMMC is fe310000 and does not match.
+# add exports that disk. remove clears the LUN. No other disk.
+
+ACTION=="add", SUBSYSTEM=="block", KERNEL=="mmcblk[0-9]", ENV{DEVPATH}=="*fe2b0000*", RUN+="/usr/bin/dap-usb-gadget.sh add"
+ACTION=="remove", SUBSYSTEM=="block", KERNEL=="mmcblk[0-9]", ENV{DEVPATH}=="*fe2b0000*", RUN+="/usr/bin/dap-usb-gadget.sh remove"

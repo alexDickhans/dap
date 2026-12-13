@@ -1,0 +1,25 @@
+From: DAP <dap@localhost>
+Subject: [PATCH] arm64: dts: rockchip: list the DAP board dtb
+
+The DAP carrier sources live outside the kernel tree and are copied
+into arch/arm64/boot/dts/rockchip/ before the dtbs target runs.
+6.12 only builds dtbs named in this Makefile.
+
+---
+ arch/arm64/boot/dts/rockchip/Makefile | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/arch/arm64/boot/dts/rockchip/Makefile b/arch/arm64/boot/dts/rockchip/Makefile
+--- a/arch/arm64/boot/dts/rockchip/Makefile
++++ b/arch/arm64/boot/dts/rockchip/Makefile
+@@ -97,6 +97,8 @@
+ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-quartz64-a.dtb
+ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-quartz64-b.dtb
+ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-radxa-cm3-io.dtb
++dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-dap.dtb
++dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-dap.dtbo
+ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-radxa-zero-3e.dtb
+ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-radxa-zero-3w.dtb
+ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-roc-pc.dtb
+-- 
+2.47.0

@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * DAP carrier board. Not the Radxa RC119 CM3-IO.
+ * Stock CM3-IO bring-up keeps using rk3566-radxa-cm3-io.dts.
+ *
+ * UART2_M0 (GPIO0_D0 / GPIO0_D1, CM3 pads 51 and 55) is unconnected
+ * on this carrier, so there is no stdout-path. The extlinux "dap"
+ * label therefore has no console=.
+ */
+
+/dts-v1/;
+#include "rk3566.dtsi"
+#include "rk3566-radxa-cm3.dtsi"
+#include "rk3566-dap.dtsi"
+
+/ {
+	model = "DAP (Radxa CM3, RK3566)";
+	compatible = "dap,cm3", "radxa,cm3", "rockchip,rk3566";
+
+	aliases {
+		mmc1 = &sdmmc0;
+	};
+};

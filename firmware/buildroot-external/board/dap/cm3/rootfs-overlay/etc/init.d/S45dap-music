@@ -1,0 +1,17 @@
+#!/bin/sh
+# Coldplug fallback. S10udev runs first. If the card was already in
+# the slot, the udev rule may have mounted it; dap-music add is
+# idempotent. A missing card exits 0.
+
+case "$1" in
+start)
+	/usr/sbin/dap-music add
+	;;
+stop)
+	/usr/sbin/dap-music remove
+	;;
+*)
+	echo "Usage: $0 {start|stop}" >&2
+	exit 1
+	;;
+esac

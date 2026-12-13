@@ -1,0 +1,16 @@
+#!/bin/sh
+# Bind the mass-storage gadget. The LUN is sdmmc0 or empty.
+# No card: do not bind the root disk.
+
+case "$1" in
+start)
+	/usr/bin/dap-usb-gadget.sh start
+	;;
+stop)
+	/usr/bin/dap-usb-gadget.sh stop
+	;;
+*)
+	echo "Usage: $0 {start|stop}" >&2
+	exit 1
+	;;
+esac
