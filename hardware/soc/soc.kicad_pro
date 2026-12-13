@@ -60,9 +60,9 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.254,
           "min_island_area": 10.0,
-          "min_thickness": 0.2,
+          "min_thickness": 0.25,
           "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
@@ -148,7 +148,7 @@
         "max_error": 0.005,
         "min_clearance": 0.15,
         "min_connection": 0.12,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -214,10 +214,8 @@
       ],
       "track_widths": [
         0.0,
-        0.15,
         0.2,
         0.3,
-        0.4,
         0.5
       ],
       "tuning_pattern_settings": {
@@ -614,11 +612,11 @@
       },
       {
         "netclass": "USB",
-        "pattern": "*usb*.d*"
+        "pattern": "*usb.d*"
       },
       {
         "netclass": "DSI",
-        "pattern": "/screen/CLK_?"
+        "pattern": "/screen/clk_*"
       },
       {
         "netclass": "Analog",
@@ -638,7 +636,7 @@
       },
       {
         "netclass": "DSI",
-        "pattern": "/screen/D?_?"
+        "pattern": "/screen/d*_*"
       },
       {
         "netclass": "Power",
@@ -675,7 +673,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "/home/ender/Desktop/dap/",
+      "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -799,12 +797,12 @@
     },
     "bus_aliases": {
       "dsi": [
-        "CLK_P",
-        "CLK_N",
-        "D0_P",
-        "D0_N",
-        "D1_P",
-        "D1_N"
+        "clk_p",
+        "clk_n",
+        "d0_p",
+        "d0_n",
+        "d1_p",
+        "d1_n"
       ],
       "i2c": [
         "sda",
@@ -859,7 +857,7 @@
         "uuid": "f3a8877d-6656-4e9e-b626-9cb36798c6e8"
       }
     ],
-    "used_designators": "#FLG12-18,#PWR4-5,#PWR8-10,#PWR64-66,C49-50,H1-3,U12",
+    "used_designators": "#FLG12,#PWR8-9,#PWR64,C49-50",
     "variants": []
   },
   "sheets": [

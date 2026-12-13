@@ -2070,7 +2070,7 @@
 		)
 		(uuid "fbf437b8-4318-4369-95e1-35cd184d44b4")
 	)
-	(label "D0_N"
+	(label "d0_n"
 		(at 123.19 76.2 0)
 		(effects
 			(font
@@ -2080,7 +2080,7 @@
 		)
 		(uuid "5ba687b2-91f4-4625-a3c4-5a236b0ce2b2")
 	)
-	(label "D0_P"
+	(label "d0_p"
 		(at 123.19 71.12 0)
 		(effects
 			(font
@@ -2090,7 +2090,7 @@
 		)
 		(uuid "92a561e4-8a47-4d32-b785-ae6df7c57bc8")
 	)
-	(label "D1_N"
+	(label "d1_n"
 		(at 123.19 86.36 0)
 		(effects
 			(font
@@ -2100,7 +2100,7 @@
 		)
 		(uuid "936f51e0-ede3-4763-a6d8-53c0c344f3f4")
 	)
-	(label "CLK_N"
+	(label "clk_n"
 		(at 123.19 63.5 0)
 		(effects
 			(font
@@ -2110,7 +2110,7 @@
 		)
 		(uuid "a825d1be-1dbd-452a-b99b-a4e1341cb4fc")
 	)
-	(label "CLK_P"
+	(label "clk_p"
 		(at 123.19 58.42 0)
 		(effects
 			(font
@@ -2120,7 +2120,7 @@
 		)
 		(uuid "dbcbf98e-e0dd-4f65-8d88-810e09cebabb")
 	)
-	(label "D1_P"
+	(label "d1_p"
 		(at 123.19 81.28 0)
 		(effects
 			(font

@@ -4102,9 +4102,9 @@
 		)
 		(uuid "5fba375f-ee27-45b7-8ee0-5cc6965b310e")
 	)
-	(text "Defaults to 500mA until IINDPM\nis rewritten. CM3 needs to do\nnegotiation over D+ ad D- then\nwrite over I2C"
+	(text "usb connection to negotiate\nhigher power when possible"
 		(exclude_from_sim no)
-		(at 181.356 43.18 0)
+		(at 180.848 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4243,6 +4243,18 @@
 		(uuid "35af42c6-e6a3-4ddd-b158-9a74dbc835e0")
 	)
 	(junction
+		(at 31.75 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3805a6af-f594-4f9c-b858-129486c585ae")
+	)
+	(junction
+		(at 219.71 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "48b64af3-1998-47da-8c05-b236435d30eb")
+	)
+	(junction
 		(at 50.8 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4354,18 +4366,6 @@
 		(at 101.6 63.5)
 		(uuid "2d4adc68-65c6-44d5-bc1b-a16f0052ddaa")
 	)
-	(no_connect
-		(at 222.25 81.28)
-		(uuid "625e9be6-174b-4579-acca-905e6c8f2394")
-	)
-	(no_connect
-		(at 222.25 55.88)
-		(uuid "9c50d55e-f564-4da1-9a1f-91d51011e81b")
-	)
-	(no_connect
-		(at 222.25 50.8)
-		(uuid "cedb83c7-c1c0-4fdc-b08c-8ba4238388bf")
-	)
 	(bus_entry
 		(at 212.09 71.12)
 		(size 2.54 -2.54)
@@ -4401,6 +4401,24 @@
 			(type default)
 		)
 		(uuid "6d885619-46d0-411e-8bd4-8ed2abebe68e")
+	)
+	(bus_entry
+		(at 212.09 53.34)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbb1b5f7-6a64-454b-a8fe-115ac801d5e7")
+	)
+	(bus_entry
+		(at 212.09 58.42)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbcfc4d5-cc22-4b4f-b0a9-7487e2938d70")
 	)
 	(wire
 		(pts
@@ -4441,6 +4459,16 @@
 			(type default)
 		)
 		(uuid "067a6ccc-c487-4ecb-8d28-8fa5d1fd1c90")
+	)
+	(wire
+		(pts
+			(xy 13.97 60.96) (xy 31.75 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06ba2d8b-c81d-40fc-86ab-9220e6fb3a3e")
 	)
 	(wire
 		(pts
@@ -4742,6 +4770,16 @@
 		)
 		(uuid "4d9d15be-5a3e-4ad3-8e47-10263ce516cc")
 	)
+	(wire
+		(pts
+			(xy 31.75 60.96) (xy 31.75 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e9ea0c0-a6ae-412b-8968-9ce5b9d0f223")
+	)
 	(bus
 		(pts
 			(xy 212.09 66.04) (xy 212.09 71.12)
@@ -4754,7 +4792,17 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 57.15) (xy 31.75 80.01)
+			(xy 219.71 86.36) (xy 219.71 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c309484-6917-4c01-af14-5a7492aa3fff")
+	)
+	(wire
+		(pts
+			(xy 31.75 80.01) (xy 31.75 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4771,6 +4819,16 @@
 			(type default)
 		)
 		(uuid "6566caad-b3b9-4fb8-a40e-2eb0b795a2fc")
+	)
+	(bus
+		(pts
+			(xy 209.55 58.42) (xy 212.09 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6741d467-befe-4d57-af19-ebfec3b06396")
 	)
 	(wire
 		(pts
@@ -4884,6 +4942,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 81.28) (xy 219.71 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af3f7cd-aee3-477e-8aab-d143d511903d")
+	)
+	(wire
+		(pts
 			(xy 123.19 80.01) (xy 135.89 80.01)
 		)
 		(stroke
@@ -4964,6 +5032,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 50.8) (xy 222.25 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b3279f8-3967-44c8-9e1d-0dc48bcf21de")
+	)
+	(wire
+		(pts
 			(xy 185.42 88.9) (xy 199.39 88.9)
 		)
 		(stroke
@@ -4971,6 +5049,16 @@
 			(type default)
 		)
 		(uuid "9c64d609-6aee-49e6-8974-c431b6928342")
+	)
+	(wire
+		(pts
+			(xy 219.71 81.28) (xy 222.25 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf5882c-14eb-45d2-a88a-88637245ba86")
 	)
 	(wire
 		(pts
@@ -5232,6 +5320,16 @@
 		)
 		(uuid "cba2b1fb-1f75-494c-97bd-d071e4a3b56c")
 	)
+	(bus
+		(pts
+			(xy 212.09 58.42) (xy 212.09 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbddd7e9-f5ae-4aee-b072-ccfb3787a992")
+	)
 	(wire
 		(pts
 			(xy 50.8 29.21) (xy 50.8 31.75)
@@ -5371,6 +5469,16 @@
 			(type default)
 		)
 		(uuid "e31cf88e-46ea-4592-91ff-ba5ec9d8124c")
+	)
+	(wire
+		(pts
+			(xy 214.63 55.88) (xy 222.25 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3f14325-600c-4690-8820-a77ae4d8d8c1")
 	)
 	(wire
 		(pts
@@ -5562,6 +5670,16 @@
 		)
 		(uuid "c7634aec-12bd-4f0c-9269-657d9609031a")
 	)
+	(label "usb.d-"
+		(at 222.25 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f159d91c-4a6c-461b-8a9a-37fb0dce8af5")
+	)
 	(label "thermistor"
 		(at 24.13 43.18 180)
 		(effects
@@ -5571,6 +5689,16 @@
 			(justify right bottom)
 		)
 		(uuid "f5972d2c-9569-44dc-85da-e3236fa885cb")
+	)
+	(label "usb.d+"
+		(at 222.25 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f79825b9-3a96-4a9c-b217-73d87dd18a94")
 	)
 	(hierarchical_label "i2c{sda scl}"
 		(shape bidirectional)
@@ -5593,6 +5721,17 @@
 			(justify right)
 		)
 		(uuid "21fb6f39-7b0f-4233-9f09-c592a0a5497d")
+	)
+	(hierarchical_label "usb{d+ d-}"
+		(shape bidirectional)
+		(at 209.55 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6df8abbe-6a3f-440c-a81d-dac91323a259")
 	)
 	(hierarchical_label "~{chg_int}"
 		(shape output)
@@ -6242,84 +6381,6 @@
 			(project "soc"
 				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3/79a765a1-cbe3-42f4-a49a-d6b5e5217595"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 13.97 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35990a10-bc65-4113-9fef-2afae9a678e0")
-		(property "Reference" "#PWR100"
-			(at 13.97 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 13.97 65.0999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 13.97 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 13.97 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 13.97 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3acef92a-d52a-4c31-90b8-ab70c618764d")
-		)
-		(instances
-			(project "soc"
-				(path "/f3a8877d-6656-4e9e-b626-9cb36798c6e8/27c8bcb2-e46d-4803-a310-c913eb3fc0f3/79a765a1-cbe3-42f4-a49a-d6b5e5217595"
-					(reference "#PWR100")
 					(unit 1)
 				)
 			)
@@ -7372,7 +7433,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 76.2 270)
+		(at 218.44 81.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7383,7 +7444,7 @@
 		(fields_autoplaced yes)
 		(uuid "7cb08869-31be-4f7d-b474-955138fc8924")
 		(property "Reference" "#PWR029"
-			(at 213.36 76.2 0)
+			(at 212.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7455,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 76.1999 90)
+			(at 214.63 81.2799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7405,7 +7466,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 76.2 0)
+			(at 218.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7416,7 +7477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 76.2 0)
+			(at 218.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7427,7 +7488,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 76.2 0)
+			(at 218.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7632,7 +7693,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "S2B-XH-A(LF)(SN)"
 			(at 35.56 54.0384 0)
 			(show_name no)
 			(do_not_autoplace no)

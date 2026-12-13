@@ -32,6 +32,8 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+# Fabrication outputs are tracked
+!production/**/*.csv
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
