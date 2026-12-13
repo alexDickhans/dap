@@ -1,0 +1,53 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag="${GITHUB_REF_NAME}"
+          notes="$(git tag -l --format='%(contents)' "$tag")"
+          title="$tag"
+          body="$notes"
+          if [ -n "$notes" ]; then
+            title="$(printf '%s\n' "$notes" | head -n 1)"
+            body="$(printf '%s\n' "$notes" | tail -n +2 | sed '/./,$!d')"
+          fi
+          assets=()
+          for f in \
+            production/io/io-gerbers.zip \
+            production/io/io-bom.csv \
+            production/io/io-pos.csv \
+            production/dac/dac-gerbers.zip \
+            production/dac/dac-bom.csv \
+            production/dac/dac-pos.csv \
+            production/soc/soc-gerbers.zip \
+            production/soc/soc-bom.csv \
+            production/soc/soc-pos.csv
+          do
+            if [ -f "$f" ]; then
+              assets+=("$f")
+            fi
+          done
+          gh release create "$tag" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "$title" \
+            --notes "$body" \
+            "${assets[@]}"
