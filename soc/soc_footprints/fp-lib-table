@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "soc_footprints")(type "KiCad")(uri "${KIPRJMOD}/soc_footprints/soc_footprints.pretty")(options "")(descr "Pocket DAP SoC, screen, USB path and power path footprints"))
+)
